@@ -1,0 +1,70 @@
+CellPhoneDB, human, version 5.0.0
+cellphonedb-human/5.0.0/cellphonedb-human.tsv.gz
+
+These terms hold for this folder only. Every folder of the library has its own.
+
+LICENCE: MIT (https://opensource.org/license/mit)
+
+The database of CellPhoneDB, v5.0.0, copyright (c) 2023 Wellcome Sanger Institute, by the authors of
+CellPhoneDB, licensed under the MIT License.
+
+WHAT THE TERMS SAY
+
+- CellPhoneDB: MIT (https://opensource.org/license/mit)
+  "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and
+  associated documentation files (the "Software"), to deal in the Software without restriction,
+  including without limitation the rights to use, copy, modify, merge, publish, distribute,
+  sublicense, and/or sell copies of the Software"
+  https://github.com/ventolab/CellphoneDB/blob/master/LICENSE, read on 2026-12-22
+  Allows: To copy, share and change the work for any purpose, with the copyright notice and the
+  licence kept with it.
+  The licence is that of CellPhoneDB's own repository. The repository of its database
+  (https://github.com/ventolab/cellphonedb-data) names none; OmniPath's record of CellPhoneDB
+  (https://omnipathdb.org/resources) says MIT.
+
+PLEASE CITE
+
+- Troulé K, et al. CellPhoneDB v5: inferring cell–cell communication from single-cell multiomics
+  data. Nat Protoc 20, 3412-3440 (2025). https://doi.org/10.1038/s41596-024-01137-1
+- Efremova M, Vento-Tormo M, Teichmann SA, Vento-Tormo R. CellPhoneDB: inferring cell–cell
+  communication from combined expression of multi-subunit ligand–receptor complexes. Nat Protoc 15,
+  1484-1506 (2020). https://doi.org/10.1038/s41596-020-0292-x
+
+MADE FROM
+
+- cellphonedb-v5.0.0.zip: CellPhoneDB's database, release v5.0.0
+  https://raw.githubusercontent.com/ventolab/cellphonedb-data/v5.0.0/cellphonedb.zip
+  115911 bytes, SHA-256 b726745421b6c8f091f9b464e1d20fc676908d18a6669a969eb08877f6dff07f
+
+WHAT WAS CHANGED
+
+- The 2,508 interactions whose direction is `Ligand-Receptor` are kept; the other 403, such as those
+  of two adhesion proteins, are left out.
+- Each partner is written by the names of its genes, a complex as its genes sorted with `_` between
+  them. A ligand that is no protein is written by the genes that make it, as CellPhoneDB itself
+  reads it. 2 interactions of the same genes as another are written once.
+
+The file is given as it is, without warranty of any kind. Its authors have not reviewed it and do
+not endorse this library or Cellucid.
+
+====================================================================================================
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

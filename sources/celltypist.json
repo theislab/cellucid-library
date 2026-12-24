@@ -1,0 +1,1883 @@
+{
+  "name": "CellTypist's models: cell types from gene expression",
+  "site": "https://www.celltypist.org/",
+  "about": "The models CellTypist publishes, each trained on one atlas or on several, as its list (https://celltypist.cog.sanger.ac.uk/models/models.json) names them on 2026-12-22. An address names its model's version and keeps its file.",
+  "terms": {
+    "celltypist": {
+      "name": "CellTypist models",
+      "license": "CC-BY-NC-ND-4.0",
+      "holder": "Genome Research Limited",
+      "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "page": "https://www.sanger.ac.uk/terms-of-use/",
+      "read": "2026-12-22",
+      "sentence": "Unless otherwise stated, all content created and hosted by Sanger on its websites is licensed under a Creative Commons Attribution-NonCommercial NoDerivatives 4.0 International License (CC BY-NC-ND 4.0). Content should be attributed to Genome Research Limited and include a link to the source website.",
+      "allows": "To copy and share a model, in any format, for purposes that are not commercial, with credit, a link to the licence and one to the source. A changed model may not be shared.",
+      "notice": "A model of CellTypist, attributed to Genome Research Limited, by the authors of CellTypist and of the data it was trained on, cited below. It is published at https://www.celltypist.org/models and licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License.",
+      "note": "The models, their list and https://www.celltypist.org/models name no licence of their own; the terms and conditions that site links to are these.",
+      "commercial": "CC BY-NC-ND 4.0 allows no commercial use, so a commercial user must ask the Wellcome Sanger Institute first."
+    }
+  },
+  "citations": {
+    "dominguez-conde-2022": {
+      "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022).",
+      "url": "https://doi.org/10.1126/science.abl5197"
+    },
+    "allen-mtg": {
+      "text": "Allen Institute for Brain Science. Cell Types Database: RNA-Seq Data, human middle temporal gyrus.",
+      "url": "https://celltypes.brain-map.org/rnaseq"
+    },
+    "not-named-yet": {
+      "text": "CellTypist's list names no source for this model yet (\"TBD\").",
+      "url": "https://www.celltypist.org/models"
+    },
+    "wilk-2020": {
+      "text": "Wilk AJ, et al. A single-cell atlas of the peripheral immune response in patients with severe COVID-19. Nat Med 26, 1070-1076 (2020).",
+      "url": "https://doi.org/10.1038/s41591-020-0944-y"
+    },
+    "hao-2022": {
+      "text": "Hao ZZ, et al. Single-cell transcriptomics of adult macaque hippocampus reveals neural precursor cell populations. Nat Neurosci 25, 805-817 (2022).",
+      "url": "https://doi.org/10.1038/s41593-022-01073-x"
+    },
+    "tritschler-2022": {
+      "text": "Tritschler S, et al. A transcriptional cross species map of pancreatic islet cells. Mol Metab 66, 101595 (2022).",
+      "url": "https://doi.org/10.1016/j.molmet.2022.101595"
+    },
+    "ma-2022": {
+      "text": "Ma S, et al. Molecular and cellular evolution of the primate dorsolateral prefrontal cortex. Science 377, eabo7257 (2022).",
+      "url": "https://doi.org/10.1126/science.abo7257"
+    },
+    "reynolds-2021": {
+      "text": "Reynolds G, et al. Developmental cell programs are co-opted in inflammatory skin disease. Science 371, eaba6500 (2021).",
+      "url": "https://doi.org/10.1126/science.aba6500"
+    },
+    "barnett-2024": {
+      "text": "Barnett SN, et al. An organotypic atlas of human vascular cells. Nat Med 30, 3468-3481 (2024).",
+      "url": "https://doi.org/10.1038/s41591-024-03376-x"
+    },
+    "gu-2024": {
+      "text": "Gu Y, et al. Immune microniches shape intestinal Treg function. Nature 628, 854-862 (2024).",
+      "url": "https://doi.org/10.1038/s41586-024-07251-0"
+    },
+    "tepe-2018": {
+      "text": "Tepe B, et al. Single-Cell RNA-Seq of Mouse Olfactory Bulb Reveals Cellular Heterogeneity and Activity-Dependent Molecular Census of Adult-Born Neurons. Cell Rep 25, 2689-2703.e3 (2018).",
+      "url": "https://doi.org/10.1016/j.celrep.2018.11.034"
+    },
+    "franjic-2022": {
+      "text": "Franjic D, et al. Transcriptomic taxonomy and neurogenic trajectories of adult human, macaque, and pig hippocampal and entorhinal cells. Neuron 110, 452-469.e14 (2022).",
+      "url": "https://doi.org/10.1016/j.neuron.2021.10.036"
+    },
+    "furer-2025": {
+      "text": "Furer N, et al. A reference model of circulating hematopoietic stem cells across the lifespan with applications to diagnostics. Nat Med 31, 2442-2451 (2025).",
+      "url": "https://doi.org/10.1038/s41591-025-03716-5"
+    },
+    "delorey-2021": {
+      "text": "Delorey TM, et al. COVID-19 tissue atlases reveal SARS-CoV-2 pathology and cellular targets. Nature 595, 107-113 (2021).",
+      "url": "https://doi.org/10.1038/s41586-021-03570-8"
+    },
+    "lindeboom-2024": {
+      "text": "Lindeboom RGH, et al. Human SARS-CoV-2 challenge uncovers local and systemic response dynamics. Nature 631, 189-198 (2024).",
+      "url": "https://doi.org/10.1038/s41586-024-07575-x"
+    },
+    "ren-2021": {
+      "text": "Ren X, et al. COVID-19 immune features revealed by a large-scale single-cell transcriptome atlas. Cell 184, 1895-1913.e19 (2021).",
+      "url": "https://doi.org/10.1016/j.cell.2021.01.053"
+    },
+    "kumar-2023": {
+      "text": "Kumar T, et al. A spatially resolved single-cell genomic atlas of the adult human breast. Nature 620, 181-191 (2023).",
+      "url": "https://doi.org/10.1038/s41586-023-06252-9"
+    },
+    "he-2022": {
+      "text": "He P, et al. A human fetal lung cell atlas uncovers proximal-distal gradients of differentiation and key regulators of epithelial fates. Cell 185, 4841-4860.e25 (2022).",
+      "url": "https://doi.org/10.1016/j.cell.2022.11.005"
+    },
+    "massoni-badosa-2024": {
+      "text": "Massoni-Badosa R, et al. An atlas of cells in the human tonsil. Immunity 57, 379-399.e18 (2024).",
+      "url": "https://doi.org/10.1016/j.immuni.2024.01.006"
+    },
+    "elmentaite-2021": {
+      "text": "Elmentaite R, et al. Cells of the human intestinal tract mapped across space and time. Nature 597, 250-255 (2021).",
+      "url": "https://doi.org/10.1038/s41586-021-03852-1"
+    },
+    "madissoon-2021": {
+      "text": "Madissoon E, et al. A spatial multi-omics atlas of the human lung reveals a novel immune cell survival niche. bioRxiv 2021.11.26.470108 (2021).",
+      "url": "https://doi.org/10.1101/2021.11.26.470108"
+    },
+    "braun-2023": {
+      "text": "Braun E, et al. Comprehensive cell atlas of the first-trimester developing human brain. Science 382, eadf1226 (2023).",
+      "url": "https://doi.org/10.1126/science.adf1226"
+    },
+    "garcia-alonso-2022": {
+      "text": "Garcia-Alonso L, et al. Single-cell roadmap of human gonadal development. Nature 607, 540-547 (2022).",
+      "url": "https://doi.org/10.1038/s41586-022-04918-4"
+    },
+    "zhong-2020": {
+      "text": "Zhong S, et al. Decoding the development of the human hippocampus. Nature 577, 531-536 (2020).",
+      "url": "https://doi.org/10.1038/s41586-019-1917-5"
+    },
+    "yu-2021": {
+      "text": "Yu Q, et al. Charting human development using a multi-endodermal organ atlas and organoid models. Cell 184, 3281-3298.e22 (2021).",
+      "url": "https://doi.org/10.1016/j.cell.2021.04.028"
+    },
+    "park-2020": {
+      "text": "Park JE, et al. A cell atlas of human thymic development defines T cell repertoire formation. Science 367, eaay3224 (2020).",
+      "url": "https://doi.org/10.1126/science.aay3224"
+    },
+    "la-manno-2021": {
+      "text": "La Manno G, et al. Molecular architecture of the developing mouse brain. Nature 596, 92-96 (2021).",
+      "url": "https://doi.org/10.1038/s41586-021-03775-x"
+    },
+    "joglekar-2021": {
+      "text": "Joglekar A, et al. A spatially resolved brain region- and cell type-specific isoform atlas of the postnatal mouse brain. Nat Commun 12, 463 (2021).",
+      "url": "https://doi.org/10.1038/s41467-020-20343-5"
+    },
+    "dong-2020": {
+      "text": "Dong R, et al. Single-Cell Characterization of Malignant Phenotypes and Developmental Trajectories of Adrenal Neuroblastoma. Cancer Cell 38, 716-733.e6 (2020).",
+      "url": "https://doi.org/10.1016/j.ccell.2020.08.014"
+    },
+    "yu-2021b": {
+      "text": "Yu XX, et al. Sequential progenitor states mark the generation of pancreatic endocrine lineages in mice and humans. Cell Res 31, 886-903 (2021).",
+      "url": "https://doi.org/10.1038/s41422-021-00486-w"
+    },
+    "zhang-2020": {
+      "text": "Zhang S, et al. Single-cell transcriptomics identifies divergent developmental lineage trajectories during human pituitary development. Nat Commun 11, 5275 (2020).",
+      "url": "https://doi.org/10.1038/s41467-020-19012-4"
+    },
+    "hu-2019": {
+      "text": "Hu Y, et al. Dissecting the transcriptome landscape of the human fetal neural retina and retinal pigment epithelium by single-cell RNA-seq analysis. PLoS Biol 17, e3000365 (2019).",
+      "url": "https://doi.org/10.1371/journal.pbio.3000365"
+    },
+    "kanemaru-2023": {
+      "text": "Kanemaru K, et al. Spatially resolved multiomics of human cardiac niches. Nature 619, 801-810 (2023).",
+      "url": "https://doi.org/10.1038/s41586-023-06311-1"
+    },
+    "stephenson-2021": {
+      "text": "Stephenson E, et al. Single-cell multi-omics analysis of the immune response in COVID-19. Nat Med 27, 904-916 (2021).",
+      "url": "https://doi.org/10.1038/s41591-021-01329-2"
+    },
+    "guilliams-2022": {
+      "text": "Guilliams M, et al. Spatial proteogenomics reveals distinct and evolutionarily conserved hepatic macrophage niches. Cell 185, 379-396.e38 (2022).",
+      "url": "https://doi.org/10.1016/j.cell.2021.12.018"
+    },
+    "zhou-2022": {
+      "text": "Zhou Y, et al. Molecular landscapes of human hippocampal immature neurons across lifespan. Nature 607, 527-533 (2022).",
+      "url": "https://doi.org/10.1038/s41586-022-04912-w"
+    },
+    "lee-2020": {
+      "text": "Lee HO, et al. Lineage-dependent gene expression programs influence the immune landscape of colorectal cancer. Nat Genet 52, 594-603 (2020).",
+      "url": "https://doi.org/10.1038/s41588-020-0636-z"
+    },
+    "sridhar-2020": {
+      "text": "Sridhar A, et al. Single-Cell Transcriptomic Comparison of Human Fetal Retina, hPSC-Derived Retinal Organoids, and Long-Term Retinal Cultures. Cell Rep 30, 1644-1659.e4 (2020).",
+      "url": "https://doi.org/10.1016/j.celrep.2020.01.007"
+    },
+    "goh-2023": {
+      "text": "Goh I, et al. Yolk sac cell atlas reveals multiorgan functions during human early development. Science 381, eadd7564 (2023).",
+      "url": "https://doi.org/10.1126/science.add7564"
+    },
+    "mareckova-2024": {
+      "text": "Marečková M, et al. An integrated single-cell reference atlas of the human endometrium. Nat Genet 56, 1925-1937 (2024).",
+      "url": "https://doi.org/10.1038/s41588-024-01873-w"
+    },
+    "adams-2020": {
+      "text": "Adams TS, et al. Single-cell RNA-seq reveals ectopic and aberrant lung-resident cell populations in idiopathic pulmonary fibrosis. Sci Adv 6, eaba1983 (2020).",
+      "url": "https://doi.org/10.1126/sciadv.aba1983"
+    },
+    "ayhan-2021": {
+      "text": "Ayhan F, et al. Resolving cellular and molecular diversity along the hippocampal anterior-to-posterior axis in humans. Neuron 109, 2091-2105.e6 (2021).",
+      "url": "https://doi.org/10.1016/j.neuron.2021.05.003"
+    },
+    "sikkema-2023": {
+      "text": "Sikkema L, et al. An integrated cell atlas of the lung in health and disease. Nat Med 29, 1563-1577 (2023).",
+      "url": "https://doi.org/10.1038/s41591-023-02327-2"
+    },
+    "habermann-2020": {
+      "text": "Habermann AC, et al. Single-cell RNA sequencing reveals profibrotic roles of distinct epithelial and mesenchymal lineages in pulmonary fibrosis. Sci Adv 6, eaba1972 (2020).",
+      "url": "https://doi.org/10.1126/sciadv.aba1972"
+    },
+    "vento-tormo-2018": {
+      "text": "Vento-Tormo R, et al. Single-cell reconstruction of the early maternal–fetal interface in humans. Nature 563, 347-353 (2018).",
+      "url": "https://doi.org/10.1038/s41586-018-0698-6"
+    },
+    "melms-2021": {
+      "text": "Melms JC, et al. A molecular single-cell lung atlas of lethal COVID-19. Nature 595, 114-119 (2021).",
+      "url": "https://doi.org/10.1038/s41586-021-03569-1"
+    },
+    "baber-2025": {
+      "text": "Baber RW, et al. Ontogenetic Diversification of Type 2 Conventional Dendritic Cells in the Bone Marrow: A Central Logic for Peripheral Immunity. Immunol Rev 336, e70077 (2025).",
+      "url": "https://doi.org/10.1111/imr.70077"
+    },
+    "hochgerner-2018": {
+      "text": "Hochgerner H, Zeisel A, Lönnerberg P, Linnarsson S. Conserved properties of dentate gyrus neurogenesis across postnatal development revealed by single-cell RNA sequencing. Nat Neurosci 21, 290-299 (2018).",
+      "url": "https://doi.org/10.1038/s41593-017-0056-2"
+    },
+    "yao-2021": {
+      "text": "Yao Z, et al. A taxonomy of transcriptomic cell types across the isocortex and hippocampal formation. Cell 184, 3222-3241.e26 (2021).",
+      "url": "https://doi.org/10.1016/j.cell.2021.04.021"
+    },
+    "yao-2023": {
+      "text": "Yao Z, et al. A high-resolution transcriptomic and spatial atlas of cell types in the whole mouse brain. Nature 624, 317-332 (2023).",
+      "url": "https://doi.org/10.1038/s41586-023-06812-z"
+    },
+    "van-der-valk-2023": {
+      "text": "van der Valk WH, et al. A single-cell level comparison of human inner ear organoids with the human cochlea and vestibular organs. Cell Rep 42, 112623 (2023).",
+      "url": "https://doi.org/10.1016/j.celrep.2023.112623"
+    },
+    "yoshida-2022": {
+      "text": "Yoshida M, et al. Local and systemic responses to SARS-CoV-2 infection in children and adults. Nature 602, 321-327 (2022).",
+      "url": "https://doi.org/10.1038/s41586-021-04345-x"
+    },
+    "suo-2022": {
+      "text": "Suo C, et al. Mapping the developing human immune system across organs. Science 376, eabo0510 (2022).",
+      "url": "https://doi.org/10.1126/science.abo0510"
+    }
+  },
+  "files": {
+    "Immune_All_Low.v2.pkl": {
+      "what": "The model Immune_All_Low, v2, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/Pan_Immune_CellTypist/v2/Immune_All_Low.pkl",
+      "bytes": 2824990,
+      "sha256": "290874d35dac039d4c9218c343fde4aac1077709b72a331ce7266f6828c36502"
+    },
+    "Immune_All_High.v2.pkl": {
+      "what": "The model Immune_All_High, v2, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/Pan_Immune_CellTypist/v2/Immune_All_High.pkl",
+      "bytes": 1070426,
+      "sha256": "a715fec36c2c421f7c4e31cf4cb4bea883eedab7fd7b20a4b76f091c22660448"
+    },
+    "Adult_COVID19_PBMC.v1.pkl": {
+      "what": "The model Adult_COVID19_PBMC, v1, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/COVID19_PBMC_Wilk/v1/Adult_COVID19_PBMC.pkl",
+      "bytes": 606519,
+      "sha256": "33139af58d2b51a08b664bd97418aa9913a143640ce4afdf0016f14ee24918c1"
+    },
+    "Adult_CynomolgusMacaque_Hippocampus.v1.pkl": {
+      "what": "The model Adult_CynomolgusMacaque_Hippocampus, v1, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/Cynomolgus_Hippocampus_Hao/v1/Adult_CynomolgusMacaque_Hippocampus.pkl",
+      "bytes": 595413,
+      "sha256": "37e1c9e9909119fad06f38784212e1378566562e6123338226a648990744a635"
+    },
+    "Adult_Human_MTG.v1.pkl": {
+      "what": "The model Adult_Human_MTG, v1, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/Human_MTG_Allen/v1/Adult_Human_MTG.pkl",
+      "bytes": 2846243,
+      "sha256": "35b48872ba892ae46a6105beec90ba965fe7db0210197831e05b887a5acd43e6"
+    },
+    "Adult_Human_PancreaticIslet.v1.pkl": {
+      "what": "The model Adult_Human_PancreaticIslet, v1, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/Human_Pancreas_Tritschler/v1/Adult_Human_PancreaticIslet.pkl",
+      "bytes": 250521,
+      "sha256": "08050c92fc5c1adec3935f1541d1631aa757257a8e5a062480f12831f238b2fb"
+    },
+    "Adult_Human_PrefrontalCortex.v1.pkl": {
+      "what": "The model Adult_Human_PrefrontalCortex, v1, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/Human_PFC_Ma/v1/Adult_Human_PrefrontalCortex.pkl",
+      "bytes": 2093082,
+      "sha256": "b465658c64e039e8baf52d21ed831840c8555dcc0e55b9258fb7117659b59198"
+    },
+    "Adult_Human_Skin.v1.pkl": {
+      "what": "The model Adult_Human_Skin, v1, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/Human_Skin_Reynolds/v1/Adult_Human_Skin.pkl",
+      "bytes": 556651,
+      "sha256": "65bbd15b3776f95412257c6ccdec540d5ce1574e0955ed3a349a166205860879"
+    },
+    "Adult_Human_Vascular.v1.pkl": {
+      "what": "The model Adult_Human_Vascular, v1, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/Pan_Vas_Barnett/v1/Adult_Human_Vascular.pkl",
+      "bytes": 1299863,
+      "sha256": "2d48aa8b14b23dc576576b3ee7b6e157de2c37dd208b92e8a003c9da1001f967"
+    },
+    "Adult_Mouse_Gut.v2.pkl": {
+      "what": "The model Adult_Mouse_Gut, v2, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/Mouse_Gut_Casado/v2/Adult_Mouse_Gut.pkl",
+      "bytes": 4436327,
+      "sha256": "b86ca946605bf8a631f421f61e92b69605e955c9a2ae4eafb82fb3ef24863263"
+    },
+    "Adult_Mouse_OlfactoryBulb.v1.pkl": {
+      "what": "The model Adult_Mouse_OlfactoryBulb, v1, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/Mouse_OB_Tepe/v1/Adult_Mouse_OlfactoryBulb.pkl",
+      "bytes": 927952,
+      "sha256": "9bd45e4cc7a5e403c1b3898b531dd4c7d5f7c964cc8a97bbc6bf5ffad428e0db"
+    },
+    "Adult_Pig_Hippocampus.v1.pkl": {
+      "what": "The model Adult_Pig_Hippocampus, v1, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/Pig_Hippocampus_Franjic/v1/Adult_Pig_Hippocampus.pkl",
+      "bytes": 355823,
+      "sha256": "ce638944df0a07e03406ad5c998c082628b00c29112193f642893d718fb3e900"
+    },
+    "Adult_RhesusMacaque_Hippocampus.v1.pkl": {
+      "what": "The model Adult_RhesusMacaque_Hippocampus, v1, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/Rhesus_Hippocampus_Franjic/v1/Adult_RhesusMacaque_Hippocampus.pkl",
+      "bytes": 357115,
+      "sha256": "a0c4249761d0cbf85763bd62608518d139897551d91421843522b1b740b71ca9"
+    },
+    "Adult_cHSPCs_Illumina.v1.pkl": {
+      "what": "The model Adult_cHSPCs_Illumina, v1, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/Adult_cHSPCs_Furer/v1/Adult_cHSPCs_Illumina.pkl",
+      "bytes": 263315,
+      "sha256": "0e12a88a634dbd0e6291adb2a3f927ebf7745b3fe8a89ed2fdcd9c7a08a09e9d"
+    },
+    "Adult_cHSPCs_Ultima.v1.pkl": {
+      "what": "The model Adult_cHSPCs_Ultima, v1, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/Adult_cHSPCs_Furer/v1/Adult_cHSPCs_Ultima.pkl",
+      "bytes": 272047,
+      "sha256": "2da1f841e94dd79afe19c155dcba71d55034c32d8a32f20cfabcd5b5cf65ef39"
+    },
+    "Autopsy_COVID19_Lung.v1.pkl": {
+      "what": "The model Autopsy_COVID19_Lung, v1, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/Autopsy_COVID19_Delorey/v1/Autopsy_COVID19_Lung.pkl",
+      "bytes": 630306,
+      "sha256": "35ff1b0f592c3f4157b901f291e6c73c716cc6a01367206e90ba08df126113c5"
+    },
+    "COVID19_HumanChallenge_Blood.v1.pkl": {
+      "what": "The model COVID19_HumanChallenge_Blood, v1, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/COVID19_HumanBlood_Dratva/v1/COVID19_HumanChallenge_Blood.pkl",
+      "bytes": 1574804,
+      "sha256": "a293767c8e988b456b1255e2104703777bee40f14e33045234ef12d63d36f21b"
+    },
+    "COVID19_Immune_Landscape.v1.pkl": {
+      "what": "The model COVID19_Immune_Landscape, v1, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/COVID19_Immune_Ren/v1/COVID19_Immune_Landscape.pkl",
+      "bytes": 878727,
+      "sha256": "434db515dd5deffb3dc9867f5602353235928fcae92f97784fa023d4ba8d1a56"
+    },
+    "Cells_Adult_Breast.v1.pkl": {
+      "what": "The model Cells_Adult_Breast, v1, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/Adult_Breast_Kumar/v1/Cells_Adult_Breast.pkl",
+      "bytes": 1070127,
+      "sha256": "9293ca6fcbabeec1aa92d72d10c7200b40b7689d70230c42f4b80fd10b5ac453"
+    },
+    "Cells_Fetal_Lung.v2.pkl": {
+      "what": "The model Cells_Fetal_Lung, v2, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/Fetal_Lung_He/v2/Cells_Fetal_Lung.pkl",
+      "bytes": 6238697,
+      "sha256": "4080c02eaaadd8581cc40482659c179b4ce9a34a792d3872c7a1a359be507698"
+    },
+    "Cells_Human_Tonsil.v1.pkl": {
+      "what": "The model Cells_Human_Tonsil, v1, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/Human_Tonsil_Badosa/v1/Cells_Human_Tonsil.pkl",
+      "bytes": 4852528,
+      "sha256": "ad6b6d70d8a63550d57d969f112e079f7a13f279d142237b7ce209875dd04953"
+    },
+    "Cells_Intestinal_Tract.v1.pkl": {
+      "what": "The model Cells_Intestinal_Tract, v1, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/Intestinal_Tract_Elmentaite/v1/Cells_Intestinal_Tract.pkl",
+      "bytes": 3831524,
+      "sha256": "36221f6465cefbe521bc4d1d31882b4311e6e563ad3d9bca87413c08dce2a1c2"
+    },
+    "Cells_Lung_Airway.v4.pkl": {
+      "what": "The model Cells_Lung_Airway, v4, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/Lung_Airway_Madissoon/v4/Cells_Lung_Airway.pkl",
+      "bytes": 1763664,
+      "sha256": "80cecf49cc9709f86b179904da77bcc5db4aa441923276cdc9471099e9eb4dff"
+    },
+    "Developing_Human_Brain.v1.pkl": {
+      "what": "The model Developing_Human_Brain, v1, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/Human_Devbrain_Braun/v1/Developing_Human_Brain.pkl",
+      "bytes": 553593,
+      "sha256": "84a468e4adec42513c58ca8df3592e64e20c5a2787bc79bd50fbd853d5aeff20"
+    },
+    "Developing_Human_Gonads.v1.pkl": {
+      "what": "The model Developing_Human_Gonads, v1, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/Human_Gonads_Alonso/v1/Developing_Human_Gonads.pkl",
+      "bytes": 935315,
+      "sha256": "f9e4e7a832858bad87c0ae26a2cb44860afb6019c7c68f38b5f5756fb03f3e49"
+    },
+    "Developing_Human_Hippocampus.v1.pkl": {
+      "what": "The model Developing_Human_Hippocampus, v1, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/Human_DevHIP_Zhong/v1/Developing_Human_Hippocampus.pkl",
+      "bytes": 408986,
+      "sha256": "ade23d6981747136a0e55a2a658a2e5c6696d034c50295b00304fc4fa73cbd69"
+    },
+    "Developing_Human_Organs.v1.pkl": {
+      "what": "The model Developing_Human_Organs, v1, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/Developing_Human_Yu/v1/Developing_Human_Organs.pkl",
+      "bytes": 486796,
+      "sha256": "7061ef607030ab8f0d842bd47342dd30ef76b2a836404ddc44ef778be8b99555"
+    },
+    "Developing_Human_Thymus.v1.pkl": {
+      "what": "The model Developing_Human_Thymus, v1, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/Human_Thymus_Park/v1/Developing_Human_Thymus.pkl",
+      "bytes": 2332065,
+      "sha256": "9d413a616c0735112ef01766592ea5b4fa562d2099a59223b5df85050af95fb6"
+    },
+    "Developing_Mouse_Brain.v1.pkl": {
+      "what": "The model Developing_Mouse_Brain, v1, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/Mouse_Devbrain_Manno/v1/Developing_Mouse_Brain.pkl",
+      "bytes": 5410811,
+      "sha256": "52d94194410d6ffeb3cfb750dff1654a3b3d612154c5a1b095f1ec859caa20a6"
+    },
+    "Developing_Mouse_Hippocampus.v1.pkl": {
+      "what": "The model Developing_Mouse_Hippocampus, v1, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/Mouse_DevHIP_Joglekar/v1/Developing_Mouse_Hippocampus.pkl",
+      "bytes": 322965,
+      "sha256": "441804085cbbca57c5fa6436f2a4355aa91cdd9274be99298aadd8b541c6d29c"
+    },
+    "Fetal_Human_AdrenalGlands.v1.pkl": {
+      "what": "The model Fetal_Human_AdrenalGlands, v1, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/Fetal_Adrenal_Dong/v1/Fetal_Human_AdrenalGlands.pkl",
+      "bytes": 197243,
+      "sha256": "d18e50bc547646f8d183f212ace826a7f82c600a4097580a788af5eff33f7353"
+    },
+    "Fetal_Human_Pancreas.v1.pkl": {
+      "what": "The model Fetal_Human_Pancreas, v1, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/Fetal_Pancreas_Yu/v1/Fetal_Human_Pancreas.pkl",
+      "bytes": 875133,
+      "sha256": "aa9bf567460da8a7a2a1d2e069649f760790c470c6e71379aa309188d7cfb401"
+    },
+    "Fetal_Human_Pituitary.v1.pkl": {
+      "what": "The model Fetal_Human_Pituitary, v1, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/Fetal_Pituitary_Zhang/v1/Fetal_Human_Pituitary.pkl",
+      "bytes": 524353,
+      "sha256": "3077d9bf459fd8184bc6e66bde6552987eec4dab5c8e9fcd1802980833be8d74"
+    },
+    "Fetal_Human_Retina.v1.pkl": {
+      "what": "The model Fetal_Human_Retina, v1, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/Fetal_Retina_Hu/v1/Fetal_Human_Retina.pkl",
+      "bytes": 1283313,
+      "sha256": "e534d58b92ba4e9ceb7ac81a9e29f65a77c4a398a00e2a2cb268599d20f382c7"
+    },
+    "Fetal_Human_Skin.v1.pkl": {
+      "what": "The model Fetal_Human_Skin, v1, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/Human_Skin_Reynolds/v1/Fetal_Human_Skin.pkl",
+      "bytes": 378828,
+      "sha256": "09f34d77022cfdd6238b3dcb35871729082725a164c05042b1a3d61b3473e63b"
+    },
+    "Healthy_Adult_Heart.v1.pkl": {
+      "what": "The model Healthy_Adult_Heart, v1, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/Human_Heart_Kanemaru/v1/Healthy_Adult_Heart.pkl",
+      "bytes": 1291832,
+      "sha256": "b62e39304a6bb5699a09f474defaf78b9313e2d88a8cdf624fb5e67548222035"
+    },
+    "Healthy_COVID19_PBMC.v1.pkl": {
+      "what": "The model Healthy_COVID19_PBMC, v1, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/COVID19_PBMC_Haniffa/v1/Healthy_COVID19_PBMC.pkl",
+      "bytes": 816569,
+      "sha256": "1eee68d23b4ac0f6999a0a92d6c950d671f31fcdb003ce0760c580b0bd6a3b79"
+    },
+    "Healthy_Human_Liver.v1.pkl": {
+      "what": "The model Healthy_Human_Liver, v1, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/Human_Liver_Guilliams/v1/Healthy_Human_Liver.pkl",
+      "bytes": 272086,
+      "sha256": "1b9999ba474e9423c583802a3482a900537c488d0e5973dbe20fa702446b8431"
+    },
+    "Healthy_Mouse_Liver.v1.pkl": {
+      "what": "The model Healthy_Mouse_Liver, v1, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/Mouse_Liver_Guilliams/v1/Healthy_Mouse_Liver.pkl",
+      "bytes": 337777,
+      "sha256": "0136f4a030cbdabc046f7414ba0eb30b8b0ff5459321a805299f43beb6564a15"
+    },
+    "Human_AdultAged_Hippocampus.v1.pkl": {
+      "what": "The model Human_AdultAged_Hippocampus, v1, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/Human_Hippocampus_Zhou/v1/Human_AdultAged_Hippocampus.pkl",
+      "bytes": 384532,
+      "sha256": "ffddad5349322f57a14089e8b16dc0184bc848eb893025177376ecc56952b84b"
+    },
+    "Human_Colorectal_Cancer.v1.pkl": {
+      "what": "The model Human_Colorectal_Cancer, v1, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/Colorectal_Cancer_Lee/v1/Human_Colorectal_Cancer.pkl",
+      "bytes": 761458,
+      "sha256": "d85910c56168e1312d6758a2427af3f388bb3dc2df9602f97c8afe8b8cdf7264"
+    },
+    "Human_Developmental_Retina.v1.pkl": {
+      "what": "The model Human_Developmental_Retina, v1, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/Fetal_Retina_Sridhar/v1/Human_Developmental_Retina.pkl",
+      "bytes": 361349,
+      "sha256": "ee4cdbbe003e553d32646407326b09e40a92f3fcdfc59afd7da1095b4e31c436"
+    },
+    "Human_Embryonic_YolkSac.v1.pkl": {
+      "what": "The model Human_Embryonic_YolkSac, v1, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/Human_YolkSac_Goh/v1/Human_Embryonic_YolkSac.pkl",
+      "bytes": 949425,
+      "sha256": "1f2898e27f5a30335159b1c75b4aaa4b47b93ef678bc9237b9993dd7bef3be1f"
+    },
+    "Human_Endometrium_Atlas.v1.pkl": {
+      "what": "The model Human_Endometrium_Atlas, v1, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/Human_Endometrium_Mareckova/v1/Human_Endometrium_Atlas.pkl",
+      "bytes": 660983,
+      "sha256": "daafe27a9c444fd2939b4d296dbc24e61223336b85278f9ae0dc95d9af500ede"
+    },
+    "Human_IPF_Lung.v1.pkl": {
+      "what": "The model Human_IPF_Lung, v1, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/IPF_HumanLung_Adams/v1/Human_IPF_Lung.pkl",
+      "bytes": 775306,
+      "sha256": "58b233018c3b0fe307e5849027b3b0badc0720214d610110053f740ae729d002"
+    },
+    "Human_Longitudinal_Hippocampus.v1.pkl": {
+      "what": "The model Human_Longitudinal_Hippocampus, v1, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/Human_Hippocampus_Ayhan/v1/Human_Longitudinal_Hippocampus.pkl",
+      "bytes": 346481,
+      "sha256": "7e56367e2000962d280759570f39a34b0468ad685f4750afca88e5c426152ace"
+    },
+    "Human_Lung_Atlas.v2.pkl": {
+      "what": "The model Human_Lung_Atlas, v2, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/Human_Lung_Sikkema/v2/Human_Lung_Atlas.pkl",
+      "bytes": 1389969,
+      "sha256": "6b0730537f4fee9f9a6195891a72635d1a3b9e21cade7a7481b2b14808070fdd"
+    },
+    "Human_PF_Lung.v1.pkl": {
+      "what": "The model Human_PF_Lung, v1, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/PF_HumanLung_Habermann/v1/Human_PF_Lung.pkl",
+      "bytes": 614142,
+      "sha256": "4a0fc75edccb5f8a1c5fc625fae8a26b3b32e4af172e8d5de16d738a4be2cb8f"
+    },
+    "Human_Placenta_Decidua.v1.pkl": {
+      "what": "The model Human_Placenta_Decidua, v1, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/Human_Placenta_VentoTormo/v1/Human_Placenta_Decidua.pkl",
+      "bytes": 684347,
+      "sha256": "eee0653dfab77228d359a5a8a5c395eb32969268bc762de9010454944e8dba9b"
+    },
+    "Lethal_COVID19_Lung.v1.pkl": {
+      "what": "The model Lethal_COVID19_Lung, v1, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/Lethal_COVID19_Melms/v1/Lethal_COVID19_Lung.pkl",
+      "bytes": 771643,
+      "sha256": "181f22bc40bd32d03de5b4156c82d0113a534fabd24ea1033f42b957bb730689"
+    },
+    "Mouse_Dendritic_Subtypes.v1.pkl": {
+      "what": "The model Mouse_Dendritic_Subtypes, v1, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/Mouse_DC_Baber/v1/Mouse_Dendritic_Subtypes.pkl",
+      "bytes": 314887,
+      "sha256": "baa3f8ed8e9dd8ea593b1191a9307a6076696446969f87f69ae3dce0ed13a619"
+    },
+    "Mouse_Dentate_Gyrus.v1.pkl": {
+      "what": "The model Mouse_Dentate_Gyrus, v1, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/Mouse_DG_Hochgerner/v1/Mouse_Dentate_Gyrus.pkl",
+      "bytes": 924205,
+      "sha256": "5ab5b2b4f47bdd30255189e4ba07c98645bdd76b47ee6290752619df7c27ebaf"
+    },
+    "Mouse_Isocortex_Hippocampus.v1.pkl": {
+      "what": "The model Mouse_Isocortex_Hippocampus, v1, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/Mouse_IsocortexHPF_Yao/v1/Mouse_Isocortex_Hippocampus.pkl",
+      "bytes": 680650,
+      "sha256": "22a4b0ebd7503f16a58056c0f6eded00acd0682be3f764056ef2e6d0f7bc68af"
+    },
+    "Mouse_Postnatal_DentateGyrus.v1.pkl": {
+      "what": "The model Mouse_Postnatal_DentateGyrus, v1, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/Mouse_DG_Hochgerner/v1/Mouse_Postnatal_DentateGyrus.pkl",
+      "bytes": 1044051,
+      "sha256": "1d97cfbd0fe277dd77309dbb4d92473a1ee9247cede5a59b62635341bf7c3bfb"
+    },
+    "Mouse_Whole_Brain.v1.pkl": {
+      "what": "The model Mouse_Whole_Brain, v1, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/Adult_MouseBrain_Yao/v1/Mouse_Whole_Brain.pkl",
+      "bytes": 7672163,
+      "sha256": "1e11d918da423015956341e68b56b585ae6e0887da2a23ab8005429e1267ca1f"
+    },
+    "Nuclei_Human_InnerEar.v1.pkl": {
+      "what": "The model Nuclei_Human_InnerEar, v1, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/Human_Ear_Valk/v1/Nuclei_Human_InnerEar.pkl",
+      "bytes": 639168,
+      "sha256": "d5071cc38094bcb84069c33dccde5856b00878f301ed3eaa2bff919144df83b5"
+    },
+    "Nuclei_Lung_Airway.v4.pkl": {
+      "what": "The model Nuclei_Lung_Airway, v4, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/Lung_Airway_Madissoon/v4/Nuclei_Lung_Airway.pkl",
+      "bytes": 2030097,
+      "sha256": "837cb018647aea584fee42a1529345c318023c4559af72755121999028f0760e"
+    },
+    "PaediatricAdult_COVID19_Airway.v1.pkl": {
+      "what": "The model PaediatricAdult_COVID19_Airway, v1, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/PaediatricAdult_COVID19_Yoshida/v1/PaediatricAdult_COVID19_Airway.pkl",
+      "bytes": 987152,
+      "sha256": "61f5307ecf9d66fb200a7c576acb202c26523092cdb961ab3e1ced724f510a11"
+    },
+    "PaediatricAdult_COVID19_PBMC.v1.pkl": {
+      "what": "The model PaediatricAdult_COVID19_PBMC, v1, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/PaediatricAdult_COVID19_Yoshida/v1/PaediatricAdult_COVID19_PBMC.pkl",
+      "bytes": 463060,
+      "sha256": "a52a69a487fadb606320a6553f33c346e3867d0d2307a230410873a30de4fd62"
+    },
+    "Pan_Fetal_Human.v2.pkl": {
+      "what": "The model Pan_Fetal_Human, v2, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/Pan_Fetal_Suo/v2/Pan_Fetal_Human.pkl",
+      "bytes": 4215218,
+      "sha256": "e7f001ff8dbec35ea715eccdbde03f5ce8832743c532ff5a749811ce6b355794"
+    },
+    "Thymus_Allograft_PBMC.v1.pkl": {
+      "what": "The model Thymus_Allograft_PBMC, v1, as CellTypist publishes it",
+      "url": "https://celltypist.cog.sanger.ac.uk/models/Thymus_Transplant_Suo/v1/Thymus_Allograft_PBMC.pkl",
+      "bytes": 3021627,
+      "sha256": "754722600a746837c4d05735b6da304859bb4e57049167e33aff80fd6fd1c0bb"
+    }
+  },
+  "entries": [
+    {
+      "id": "celltypist-immune-all-low",
+      "kind": "celltypist-model",
+      "title": "Immune_All_Low",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "v2",
+      "facts": {
+        "about": "immune sub-populations combined from 20 tissues of 18 studies"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "Immune_All_Low.v2.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-immune-all-high",
+      "kind": "celltypist-model",
+      "title": "Immune_All_High",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "v2",
+      "facts": {
+        "about": "immune populations combined from 20 tissues of 18 studies"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "Immune_All_High.v2.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-adult-covid19-pbmc",
+      "kind": "celltypist-model",
+      "title": "Adult_COVID19_PBMC",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "v1",
+      "facts": {
+        "about": "peripheral blood mononuclear cell types from COVID-19 patients and healthy controls"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "Adult_COVID19_PBMC.v1.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022",
+        "wilk-2020"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-adult-cynomolgusmacaque-hippocampus",
+      "kind": "celltypist-model",
+      "title": "Adult_CynomolgusMacaque_Hippocampus",
+      "organism": "macaque",
+      "genes": "symbol",
+      "version": "v1",
+      "facts": {
+        "about": "cell types from the hippocampus of adult cynomolgus monkeys (Macaca fascicularis)"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "Adult_CynomolgusMacaque_Hippocampus.v1.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022",
+        "hao-2022"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-adult-human-mtg",
+      "kind": "celltypist-model",
+      "title": "Adult_Human_MTG",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "v1",
+      "facts": {
+        "about": "cell types and subtypes (10x-based) from the adult human middle temporal gyrus"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "Adult_Human_MTG.v1.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022",
+        "allen-mtg"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-adult-human-pancreaticislet",
+      "kind": "celltypist-model",
+      "title": "Adult_Human_PancreaticIslet",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "v1",
+      "facts": {
+        "about": "cell types from pancreatic islets of healthy adult humans"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "Adult_Human_PancreaticIslet.v1.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022",
+        "tritschler-2022"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-adult-human-prefrontalcortex",
+      "kind": "celltypist-model",
+      "title": "Adult_Human_PrefrontalCortex",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "v1",
+      "facts": {
+        "about": "cell types and subtypes from the adult human dorsolateral prefrontal cortex"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "Adult_Human_PrefrontalCortex.v1.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022",
+        "ma-2022"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-adult-human-skin",
+      "kind": "celltypist-model",
+      "title": "Adult_Human_Skin",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "v1",
+      "facts": {
+        "about": "cell types from human healthy adult skin"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "Adult_Human_Skin.v1.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022",
+        "reynolds-2021"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-adult-human-vascular",
+      "kind": "celltypist-model",
+      "title": "Adult_Human_Vascular",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "v1",
+      "facts": {
+        "about": "vascular populations combined from multiple adult human organs"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "Adult_Human_Vascular.v1.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022",
+        "barnett-2024"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-adult-mouse-gut",
+      "kind": "celltypist-model",
+      "title": "Adult_Mouse_Gut",
+      "organism": "mouse",
+      "genes": "symbol",
+      "version": "v2",
+      "facts": {
+        "about": "cell types in the adult mouse gut combined from eight datasets"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "Adult_Mouse_Gut.v2.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022",
+        "gu-2024"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-adult-mouse-olfactorybulb",
+      "kind": "celltypist-model",
+      "title": "Adult_Mouse_OlfactoryBulb",
+      "organism": "mouse",
+      "genes": "symbol",
+      "version": "v1",
+      "facts": {
+        "about": "cell types from the olfactory bulb of adult mice"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "Adult_Mouse_OlfactoryBulb.v1.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022",
+        "tepe-2018"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-adult-pig-hippocampus",
+      "kind": "celltypist-model",
+      "title": "Adult_Pig_Hippocampus",
+      "organism": "pig",
+      "genes": "symbol",
+      "version": "v1",
+      "facts": {
+        "about": "cell types from the adult pig hippocampus"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "Adult_Pig_Hippocampus.v1.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022",
+        "franjic-2022"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-adult-rhesusmacaque-hippocampus",
+      "kind": "celltypist-model",
+      "title": "Adult_RhesusMacaque_Hippocampus",
+      "organism": "macaque",
+      "genes": "symbol",
+      "version": "v1",
+      "facts": {
+        "about": "cell types from the hippocampus of adult rhesus monkeys (Macaca mulatta)"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "Adult_RhesusMacaque_Hippocampus.v1.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022",
+        "franjic-2022"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-adult-chspcs-illumina",
+      "kind": "celltypist-model",
+      "title": "Adult_cHSPCs_Illumina",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "v1",
+      "facts": {
+        "about": "human circulating hematopoietic stem and progenitor cell types in aging, cytopenia, and myelodysplastic syndrome (Illumina)"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "Adult_cHSPCs_Illumina.v1.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022",
+        "furer-2025"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-adult-chspcs-ultima",
+      "kind": "celltypist-model",
+      "title": "Adult_cHSPCs_Ultima",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "v1",
+      "facts": {
+        "about": "human circulating hematopoietic stem and progenitor cell types in aging, cytopenia, and myelodysplastic syndrome (Ultima)"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "Adult_cHSPCs_Ultima.v1.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022",
+        "furer-2025"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-autopsy-covid19-lung",
+      "kind": "celltypist-model",
+      "title": "Autopsy_COVID19_Lung",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "v1",
+      "facts": {
+        "about": "cell types from the lungs of 16 SARS-CoV-2 infected COVID-19 autopsy adult donors"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "Autopsy_COVID19_Lung.v1.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022",
+        "delorey-2021"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-covid19-humanchallenge-blood",
+      "kind": "celltypist-model",
+      "title": "COVID19_HumanChallenge_Blood",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "v1",
+      "facts": {
+        "about": "detailed blood cell states from 16 individuals after being challenged with SARS-CoV-2"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "COVID19_HumanChallenge_Blood.v1.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022",
+        "lindeboom-2024"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-covid19-immune-landscape",
+      "kind": "celltypist-model",
+      "title": "COVID19_Immune_Landscape",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "v1",
+      "facts": {
+        "about": "immune subtypes from lung and blood of COVID-19 patients and healthy controls"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "COVID19_Immune_Landscape.v1.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022",
+        "ren-2021"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-cells-adult-breast",
+      "kind": "celltypist-model",
+      "title": "Cells_Adult_Breast",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "v1",
+      "facts": {
+        "about": "cell types from the adult human breast"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "Cells_Adult_Breast.v1.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022",
+        "kumar-2023"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-cells-fetal-lung",
+      "kind": "celltypist-model",
+      "title": "Cells_Fetal_Lung",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "v2",
+      "facts": {
+        "about": "cell types from human embryonic and fetal lungs"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "Cells_Fetal_Lung.v2.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022",
+        "he-2022"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-cells-human-tonsil",
+      "kind": "celltypist-model",
+      "title": "Cells_Human_Tonsil",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "v1",
+      "facts": {
+        "about": "tonsillar cell types from humans (3-65 years)"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "Cells_Human_Tonsil.v1.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022",
+        "massoni-badosa-2024"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-cells-intestinal-tract",
+      "kind": "celltypist-model",
+      "title": "Cells_Intestinal_Tract",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "v1",
+      "facts": {
+        "about": "intestinal cells from fetal, pediatric (healthy and Crohn's disease) and adult human gut"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "Cells_Intestinal_Tract.v1.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022",
+        "elmentaite-2021"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-cells-lung-airway",
+      "kind": "celltypist-model",
+      "title": "Cells_Lung_Airway",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "v4",
+      "facts": {
+        "about": "cell populations from scRNA-seq of five locations of the human lungs and airways"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "Cells_Lung_Airway.v4.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022",
+        "madissoon-2021"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-developing-human-brain",
+      "kind": "celltypist-model",
+      "title": "Developing_Human_Brain",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "v1",
+      "facts": {
+        "about": "cell types from the first-trimester developing human brain"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "Developing_Human_Brain.v1.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022",
+        "braun-2023"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-developing-human-gonads",
+      "kind": "celltypist-model",
+      "title": "Developing_Human_Gonads",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "v1",
+      "facts": {
+        "about": "cell types of human gonadal and adjacent extragonadal tissue from the first and second trimesters of gestation"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "Developing_Human_Gonads.v1.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022",
+        "garcia-alonso-2022"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-developing-human-hippocampus",
+      "kind": "celltypist-model",
+      "title": "Developing_Human_Hippocampus",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "v1",
+      "facts": {
+        "about": "cell types from the developing human hippocampus"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "Developing_Human_Hippocampus.v1.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022",
+        "zhong-2020"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-developing-human-organs",
+      "kind": "celltypist-model",
+      "title": "Developing_Human_Organs",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "v1",
+      "facts": {
+        "about": "cell types of five endoderm-derived organs in developing humans from 7–21 post-conception weeks"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "Developing_Human_Organs.v1.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022",
+        "yu-2021"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-developing-human-thymus",
+      "kind": "celltypist-model",
+      "title": "Developing_Human_Thymus",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "v1",
+      "facts": {
+        "about": "cell populations in embryonic, fetal, pediatric, and adult stages of the human thymus"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "Developing_Human_Thymus.v1.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022",
+        "park-2020"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-developing-mouse-brain",
+      "kind": "celltypist-model",
+      "title": "Developing_Mouse_Brain",
+      "organism": "mouse",
+      "genes": "symbol",
+      "version": "v1",
+      "facts": {
+        "about": "cell types from the embryonic mouse brain between gastrulation and birth"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "Developing_Mouse_Brain.v1.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022",
+        "la-manno-2021"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-developing-mouse-hippocampus",
+      "kind": "celltypist-model",
+      "title": "Developing_Mouse_Hippocampus",
+      "organism": "mouse",
+      "genes": "symbol",
+      "version": "v1",
+      "facts": {
+        "about": "cell types from the mouse hippocampus at postnatal day 7"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "Developing_Mouse_Hippocampus.v1.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022",
+        "joglekar-2021"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-fetal-human-adrenalglands",
+      "kind": "celltypist-model",
+      "title": "Fetal_Human_AdrenalGlands",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "v1",
+      "facts": {
+        "about": "cell types of human fetal adrenal glands from 8 to 14 post-conceptional weeks"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "Fetal_Human_AdrenalGlands.v1.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022",
+        "dong-2020"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-fetal-human-pancreas",
+      "kind": "celltypist-model",
+      "title": "Fetal_Human_Pancreas",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "v1",
+      "facts": {
+        "about": "pancreatic cell types from human embryos at 9-19 weeks post conception"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "Fetal_Human_Pancreas.v1.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022",
+        "yu-2021b"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-fetal-human-pituitary",
+      "kind": "celltypist-model",
+      "title": "Fetal_Human_Pituitary",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "v1",
+      "facts": {
+        "about": "cell types of human fetal pituitaries from 7 to 25 weeks postfertilization"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "Fetal_Human_Pituitary.v1.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022",
+        "zhang-2020"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-fetal-human-retina",
+      "kind": "celltypist-model",
+      "title": "Fetal_Human_Retina",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "v1",
+      "facts": {
+        "about": "cell types from human fetal neural retina and retinal pigment epithelium"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "Fetal_Human_Retina.v1.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022",
+        "hu-2019"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-fetal-human-skin",
+      "kind": "celltypist-model",
+      "title": "Fetal_Human_Skin",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "v1",
+      "facts": {
+        "about": "cell types from developing human fetal skin"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "Fetal_Human_Skin.v1.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022",
+        "reynolds-2021"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-healthy-adult-heart",
+      "kind": "celltypist-model",
+      "title": "Healthy_Adult_Heart",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "v1",
+      "facts": {
+        "about": "cell types from eight anatomical regions of the healthy adult human heart"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "Healthy_Adult_Heart.v1.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022",
+        "kanemaru-2023"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-healthy-covid19-pbmc",
+      "kind": "celltypist-model",
+      "title": "Healthy_COVID19_PBMC",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "v1",
+      "facts": {
+        "about": "peripheral blood mononuclear cell types from healthy and COVID-19 individuals"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "Healthy_COVID19_PBMC.v1.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022",
+        "stephenson-2021"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-healthy-human-liver",
+      "kind": "celltypist-model",
+      "title": "Healthy_Human_Liver",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "v1",
+      "facts": {
+        "about": "cell types from scRNA-seq and snRNA-seq of the adult human liver"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "Healthy_Human_Liver.v1.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022",
+        "guilliams-2022"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-healthy-mouse-liver",
+      "kind": "celltypist-model",
+      "title": "Healthy_Mouse_Liver",
+      "organism": "mouse",
+      "genes": "symbol",
+      "version": "v1",
+      "facts": {
+        "about": "cell types from scRNA-seq and snRNA-seq of the healthy murine liver"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "Healthy_Mouse_Liver.v1.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022",
+        "guilliams-2022"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-human-adultaged-hippocampus",
+      "kind": "celltypist-model",
+      "title": "Human_AdultAged_Hippocampus",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "v1",
+      "facts": {
+        "about": "cell types from the hippocampus of adult and aged humans"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "Human_AdultAged_Hippocampus.v1.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022",
+        "zhou-2022"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-human-colorectal-cancer",
+      "kind": "celltypist-model",
+      "title": "Human_Colorectal_Cancer",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "v1",
+      "facts": {
+        "about": "cell types of colon tissues from patients with colorectal cancer"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "Human_Colorectal_Cancer.v1.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022",
+        "lee-2020"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-human-developmental-retina",
+      "kind": "celltypist-model",
+      "title": "Human_Developmental_Retina",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "v1",
+      "facts": {
+        "about": "cell types from human fetal retina"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "Human_Developmental_Retina.v1.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022",
+        "sridhar-2020"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-human-embryonic-yolksac",
+      "kind": "celltypist-model",
+      "title": "Human_Embryonic_YolkSac",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "v1",
+      "facts": {
+        "about": "cell types of the human yolk sac from 4-8 post-conception weeks"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "Human_Embryonic_YolkSac.v1.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022",
+        "goh-2023"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-human-endometrium-atlas",
+      "kind": "celltypist-model",
+      "title": "Human_Endometrium_Atlas",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "v1",
+      "facts": {
+        "about": "endometrial cell types integrated from seven datasets across the menstrual cycle"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "Human_Endometrium_Atlas.v1.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022",
+        "mareckova-2024"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-human-ipf-lung",
+      "kind": "celltypist-model",
+      "title": "Human_IPF_Lung",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "v1",
+      "facts": {
+        "about": "cell types from idiopathic pulmonary fibrosis, chronic obstructive pulmonary disease, and healthy lungs of adult humans"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "Human_IPF_Lung.v1.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022",
+        "adams-2020"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-human-longitudinal-hippocampus",
+      "kind": "celltypist-model",
+      "title": "Human_Longitudinal_Hippocampus",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "v1",
+      "facts": {
+        "about": "cell types from the adult human anterior and posterior hippocampus"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "Human_Longitudinal_Hippocampus.v1.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022",
+        "ayhan-2021"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-human-lung-atlas",
+      "kind": "celltypist-model",
+      "title": "Human_Lung_Atlas",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "v2",
+      "facts": {
+        "about": "integrated Human Lung Cell Atlas (HLCA) combining multiple datasets of the healthy respiratory system"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "Human_Lung_Atlas.v2.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022",
+        "sikkema-2023"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-human-pf-lung",
+      "kind": "celltypist-model",
+      "title": "Human_PF_Lung",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "v1",
+      "facts": {
+        "about": "cell types from different forms of pulmonary fibrosis lungs of adult humans"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "Human_PF_Lung.v1.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022",
+        "habermann-2020"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-human-placenta-decidua",
+      "kind": "celltypist-model",
+      "title": "Human_Placenta_Decidua",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "v1",
+      "facts": {
+        "about": "cell types from first-trimester human placentas with matched maternal blood and decidua"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "Human_Placenta_Decidua.v1.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022",
+        "vento-tormo-2018"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-lethal-covid19-lung",
+      "kind": "celltypist-model",
+      "title": "Lethal_COVID19_Lung",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "v1",
+      "facts": {
+        "about": "cell types from the lungs of individuals who died of COVID-19 and control individuals"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "Lethal_COVID19_Lung.v1.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022",
+        "melms-2021"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-mouse-dendritic-subtypes",
+      "kind": "celltypist-model",
+      "title": "Mouse_Dendritic_Subtypes",
+      "organism": "mouse",
+      "genes": "symbol",
+      "version": "v1",
+      "facts": {
+        "about": "dendritic cell subtypes integrated from 9 datasets across murine spleen, bone marrow, blood, and lung tissue"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "Mouse_Dendritic_Subtypes.v1.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022",
+        "baber-2025"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-mouse-dentate-gyrus",
+      "kind": "celltypist-model",
+      "title": "Mouse_Dentate_Gyrus",
+      "organism": "mouse",
+      "genes": "symbol",
+      "version": "v1",
+      "facts": {
+        "about": "cell types from the dentate gyrus in perinatal, juvenile, and adult mice"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "Mouse_Dentate_Gyrus.v1.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022",
+        "hochgerner-2018"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-mouse-isocortex-hippocampus",
+      "kind": "celltypist-model",
+      "title": "Mouse_Isocortex_Hippocampus",
+      "organism": "mouse",
+      "genes": "symbol",
+      "version": "v1",
+      "facts": {
+        "about": "cell types from the adult mouse isocortex (neocortex) and hippocampal formation"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "Mouse_Isocortex_Hippocampus.v1.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022",
+        "yao-2021"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-mouse-postnatal-dentategyrus",
+      "kind": "celltypist-model",
+      "title": "Mouse_Postnatal_DentateGyrus",
+      "organism": "mouse",
+      "genes": "symbol",
+      "version": "v1",
+      "facts": {
+        "about": "cell types from the mouse dentate gyrus in postnatal days 12-35"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "Mouse_Postnatal_DentateGyrus.v1.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022",
+        "hochgerner-2018"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-mouse-whole-brain",
+      "kind": "celltypist-model",
+      "title": "Mouse_Whole_Brain",
+      "organism": "mouse",
+      "genes": "symbol",
+      "version": "v1",
+      "facts": {
+        "about": "cell types from the whole adult mouse brain"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "Mouse_Whole_Brain.v1.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022",
+        "yao-2023"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-nuclei-human-innerear",
+      "kind": "celltypist-model",
+      "title": "Nuclei_Human_InnerEar",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "v1",
+      "facts": {
+        "about": "cell types from human inner ear at fetal age weeks 7.5 and 9.2 as well as adult"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "Nuclei_Human_InnerEar.v1.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022",
+        "van-der-valk-2023"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-nuclei-lung-airway",
+      "kind": "celltypist-model",
+      "title": "Nuclei_Lung_Airway",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "v4",
+      "facts": {
+        "about": "cell populations from snRNA-seq of five locations of the human lungs and airways"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "Nuclei_Lung_Airway.v4.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022",
+        "madissoon-2021"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-paediatricadult-covid19-airway",
+      "kind": "celltypist-model",
+      "title": "PaediatricAdult_COVID19_Airway",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "v1",
+      "facts": {
+        "about": "cell types in the airway of paediatric and adult patients with COVID-19 and healthy controls"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "PaediatricAdult_COVID19_Airway.v1.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022",
+        "yoshida-2022"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-paediatricadult-covid19-pbmc",
+      "kind": "celltypist-model",
+      "title": "PaediatricAdult_COVID19_PBMC",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "v1",
+      "facts": {
+        "about": "peripheral blood mononuclear cell types of paediatric and adult patients with COVID-19 and healthy controls"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "PaediatricAdult_COVID19_PBMC.v1.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022",
+        "yoshida-2022"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-pan-fetal-human",
+      "kind": "celltypist-model",
+      "title": "Pan_Fetal_Human",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "v2",
+      "facts": {
+        "about": "stromal and immune populations from the human fetus"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "Pan_Fetal_Human.v2.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022",
+        "suo-2022"
+      ],
+      "source": "https://www.celltypist.org/models"
+    },
+    {
+      "id": "celltypist-thymus-allograft-pbmc",
+      "kind": "celltypist-model",
+      "title": "Thymus_Allograft_PBMC",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "v1",
+      "facts": {
+        "about": "cell types from cultured, transplanted and control thymus tissue, patient-derived longitudinal PBMC, and control PBMC"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "Thymus_Allograft_PBMC.v1.pkl"
+      },
+      "license": "celltypist",
+      "cite": [
+        "dominguez-conde-2022",
+        "not-named-yet"
+      ],
+      "source": "https://www.celltypist.org/models"
+    }
+  ]
+}

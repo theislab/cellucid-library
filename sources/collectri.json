@@ -1,0 +1,267 @@
+{
+  "name": "CollecTRI: signed transcription factor regulons",
+  "site": "https://github.com/saezlab/CollecTRI",
+  "about": "Which genes human transcription factors activate or repress, collected from twelve sources. The pairs that name a publication are taken, as decoupler does: 1,185 regulators, two of them (AP1, NFKB) complexes.",
+  "terms": {
+    "collectri": {
+      "name": "CollecTRI",
+      "license": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "page": "https://zenodo.org/records/8192729",
+      "read": "2026-12-22",
+      "sentence": "Creative Commons Attribution 4.0 International",
+      "allows": "To copy, share and change the material for any purpose, with credit, a link to the licence and a note of what was changed.",
+      "notice": "CollecTRI-derived regulons, version 2.0, by Sophia Müller-Dott, Eirini Tsirvouli, Miguel Vázquez, Ricardo O. Ramirez Flores, Pau Badia-i-Mompel, Robin Fallegger, Dénes Türei, Astrid Lægreid and Julio Saez-Rodriguez, licensed under the Creative Commons Attribution 4.0 International License (https://doi.org/10.5281/zenodo.8192729). The collection is made of twelve sources that carry licences of their own, each named below.",
+      "note": "The authors' page (https://github.com/saezlab/CollecTRI) says: \"The CollecTRI-derived regulons are freely available\", and points to OmniPath's records for the licences of the sources."
+    },
+    "extri": {
+      "name": "ExTRI",
+      "license": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "page": "https://omnipathdb.org/resources",
+      "read": "2026-12-22",
+      "sentence": "Creative Commons Attribution 4.0 International",
+      "allows": "To copy, share and change the material for any purpose, with credit, a link to the licence and a note of what was changed.",
+      "record": "OmniPath's record of ExTRI_CollecTRI"
+    },
+    "htri": {
+      "name": "HTRIdb",
+      "license": "LGPL-3.0",
+      "url": "https://www.gnu.org/licenses/lgpl-3.0.html",
+      "page": "https://omnipathdb.org/resources",
+      "read": "2026-12-22",
+      "sentence": "GNU Lesser General Public License version 3",
+      "allows": "To copy, share and change the work, the changed work under the same licence.",
+      "record": "OmniPath's record of HTRI_CollecTRI",
+      "note": "Its own site does not answer; the Web Archive's copy of 2014-05-30 (https://web.archive.org/web/20140530034106/http://www.lbbc.ibb.unesp.br/htri/) calls it an open-access database and names no licence."
+    },
+    "trrust": {
+      "name": "TRRUST",
+      "license": "CC-BY-SA-4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://www.grnpedia.org/trrust/",
+      "read": "2026-12-22",
+      "sentence": "TRRUST network data are freely available for both academic and commercial use under the Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) license.",
+      "allows": "To copy, share and change the data for any purpose, with credit, the changed data under the same licence.",
+      "note": "The pairs that come from TRRUST are offered here under the same licence."
+    },
+    "tfacts": {
+      "name": "TFactS",
+      "license": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "page": "https://omnipathdb.org/resources",
+      "read": "2026-12-22",
+      "sentence": "Creative Commons Attribution 4.0 International",
+      "allows": "To copy, share and change the material for any purpose, with credit, a link to the licence and a note of what was changed.",
+      "record": "OmniPath's record of TFactS_CollecTRI",
+      "note": "Its own site refuses the request.",
+      "commercial": "the paper of TFactS (https://doi.org/10.1093/nar/gkq149) is under CC BY-NC 2.5, which allows non-commercial use, so a commercial user must ask its authors first."
+    },
+    "goa": {
+      "name": "GOA",
+      "license": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "page": "https://omnipathdb.org/resources",
+      "read": "2026-12-22",
+      "sentence": "Creative Commons Attribution 4.0 International",
+      "allows": "To copy, share and change the material for any purpose, with credit, a link to the licence and a note of what was changed.",
+      "record": "OmniPath's record of GOA_CollecTRI"
+    },
+    "intact": {
+      "name": "IntAct",
+      "license": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "page": "https://omnipathdb.org/resources",
+      "read": "2026-12-22",
+      "sentence": "Creative Commons Attribution 4.0 International",
+      "allows": "To copy, share and change the material for any purpose, with credit, a link to the licence and a note of what was changed.",
+      "record": "OmniPath's record of IntAct_CollecTRI"
+    },
+    "signor": {
+      "name": "SIGNOR",
+      "license": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "page": "https://signor.uniroma2.it/",
+      "read": "2026-12-22",
+      "sentence": "SIGNOR 3.0 is now licensed under Creative Commons Attribution 4.0 International",
+      "allows": "To copy, share and change the material for any purpose, with credit, a link to the licence and a note of what was changed."
+    },
+    "cytreg": {
+      "name": "CytReg",
+      "license": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "page": "https://omnipathdb.org/resources",
+      "read": "2026-12-22",
+      "sentence": "Creative Commons Attribution 4.0 International",
+      "allows": "To copy, share and change the material for any purpose, with credit, a link to the licence and a note of what was changed.",
+      "record": "OmniPath's record of CytReg_CollecTRI",
+      "note": "Its own site does not answer.",
+      "commercial": "the paper of CytReg (https://doi.org/10.1093/nar/gkaa1055) is under CC BY-NC 4.0, which allows non-commercial use, so a commercial user must ask its authors first."
+    },
+    "geredb": {
+      "name": "GEREDB",
+      "license": "AFL-3.0",
+      "url": "https://spdx.org/licenses/AFL-3.0.html",
+      "page": "https://omnipathdb.org/resources",
+      "read": "2026-12-22",
+      "sentence": "Academic Free License v3.0",
+      "allows": "To copy, share and change the work with its notices; the record marks it for academic use, which this library is.",
+      "record": "OmniPath's record of GEREDB_CollecTRI",
+      "note": "Its own site does not answer; the Web Archive's copy of 2022-08-11 (https://www.thua45.cn/geredb-wp/) says \"GereDB and Gerea is can be downloaded freely for academic purpose\"."
+    },
+    "pavlidis-2021": {
+      "name": "Pavlidis2021",
+      "license": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "page": "https://omnipathdb.org/resources",
+      "read": "2026-12-22",
+      "sentence": "Creative Commons Attribution 4.0 International",
+      "allows": "To copy, share and change the material for any purpose, with credit, a link to the licence and a note of what was changed.",
+      "record": "OmniPath's record of Pavlidis2021_CollecTRI"
+    },
+    "dorothea-a": {
+      "name": "DoRothEA, confidence A",
+      "license": "Informal license",
+      "url": "https://omnipathdb.org/resources",
+      "page": "https://omnipathdb.org/resources",
+      "read": "2026-12-22",
+      "sentence": "Informal license",
+      "allows": "The record says: for any purpose, free to share, with credit.",
+      "record": "OmniPath's record of DoRothEA-A_CollecTRI"
+    },
+    "ntnu-curated": {
+      "name": "NTNU curation",
+      "license": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "page": "https://omnipathdb.org/resources",
+      "read": "2026-12-22",
+      "sentence": "Creative Commons Attribution 4.0 International",
+      "allows": "To copy, share and change the material for any purpose, with credit, a link to the licence and a note of what was changed.",
+      "record": "OmniPath's record of NTNU.Curated_CollecTRI"
+    }
+  },
+  "citations": {
+    "muller-dott-2023": {
+      "text": "Müller-Dott S, et al. Expanding the coverage of regulons from high-confidence prior knowledge for accurate estimation of transcription factor activities. Nucleic Acids Res 51, 10934-10949 (2023).",
+      "url": "https://doi.org/10.1093/nar/gkad841"
+    },
+    "han-2018": {
+      "text": "Han H, et al. TRRUST v2: an expanded reference database of human and mouse transcriptional regulatory interactions. Nucleic Acids Res 46, D380-D386 (2018).",
+      "url": "https://doi.org/10.1093/nar/gkx1013"
+    },
+    "bovolenta-2012": {
+      "text": "Bovolenta LA, Acencio ML, Lemke N. HTRIdb: an open-access database for experimentally verified human transcriptional regulation interactions. BMC Genomics 13, 405 (2012).",
+      "url": "https://doi.org/10.1186/1471-2164-13-405"
+    },
+    "huang-2019": {
+      "text": "Huang T, Huang X, Shi B, Yao M. GEREDB: Gene expression regulation database curated by mining abstracts from literature. J Bioinform Comput Biol 17, 1950024 (2019).",
+      "url": "https://doi.org/10.1142/S0219720019500240"
+    },
+    "lo-surdo-2023": {
+      "text": "Lo Surdo P, et al. SIGNOR 3.0, the SIGnaling network open resource 3.0: 2022 update. Nucleic Acids Res 51, D631-D637 (2023).",
+      "url": "https://doi.org/10.1093/nar/gkac883"
+    }
+  },
+  "files": {
+    "CollecTRI_regulons.csv": {
+      "what": "The CollecTRI-derived regulons, version 2.0",
+      "url": "https://zenodo.org/records/8192729/files/CollecTRI_regulons.csv?download=1",
+      "bytes": 4345649,
+      "sha256": "4473c9189dd53dacc80297709ad1452dda1086a1cc2185f9a56146c261668701"
+    }
+  },
+  "entries": [
+    {
+      "id": "collectri-human",
+      "kind": "network",
+      "title": "CollecTRI",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "2.0",
+      "recipe": "network",
+      "network": "collectri",
+      "inputs": {
+        "network": "CollecTRI_regulons.csv"
+      },
+      "license": "collectri",
+      "parts": [
+        "collectri",
+        "extri",
+        "htri",
+        "trrust",
+        "tfacts",
+        "goa",
+        "intact",
+        "signor",
+        "cytreg",
+        "geredb",
+        "pavlidis-2021",
+        "dorothea-a",
+        "ntnu-curated"
+      ],
+      "cite": [
+        "muller-dott-2023"
+      ],
+      "source": "https://zenodo.org/records/8192729",
+      "citeParts": [
+        "han-2018",
+        "bovolenta-2012",
+        "huang-2019",
+        "lo-surdo-2023"
+      ]
+    },
+    {
+      "id": "collectri-mouse",
+      "kind": "network",
+      "title": "CollecTRI",
+      "organism": "mouse",
+      "genes": "symbol",
+      "version": "2.0",
+      "recipe": "network",
+      "network": "collectri",
+      "inputs": {
+        "network": "CollecTRI_regulons.csv",
+        "orthologs": "human_mouse_hcop_fifteen_column.txt.gz"
+      },
+      "license": "collectri",
+      "parts": [
+        "collectri",
+        "extri",
+        "htri",
+        "trrust",
+        "tfacts",
+        "goa",
+        "intact",
+        "signor",
+        "cytreg",
+        "geredb",
+        "pavlidis-2021",
+        "dorothea-a",
+        "ntnu-curated"
+      ],
+      "uses": [
+        "hcop"
+      ],
+      "cite": [
+        "muller-dott-2023",
+        "yates-2021"
+      ],
+      "source": "https://zenodo.org/records/8192729",
+      "citeParts": [
+        "han-2018",
+        "bovolenta-2012",
+        "huang-2019",
+        "lo-surdo-2023"
+      ],
+      "madeFrom": {
+        "dataset": "The human network collectri-human, carried to mouse by the orthologs of HCOP",
+        "license": "CC-BY-4.0 (the network), CC0-1.0 (HCOP)",
+        "script": "scripts/build.py",
+        "versions": {
+          "collectri-human": "2.0",
+          "orthologs-human-mouse": "2026-10-01"
+        }
+      }
+    }
+  ]
+}

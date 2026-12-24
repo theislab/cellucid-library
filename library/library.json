@@ -1,0 +1,3439 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "id": "hallmark-human",
+      "kind": "gene-sets",
+      "title": "Hallmark",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "citation": {
+        "text": "Liberzon A, et al. The Molecular Signatures Database (MSigDB) hallmark gene set collection. Cell Syst 1, 417-425 (2015). https://doi.org/10.1016/j.cels.2015.12.004; Subramanian A, Tamayo P, et al. Gene set enrichment analysis: a knowledge-based approach for interpreting genome-wide expression profiles. Proc Natl Acad Sci U S A 102, 15545-15550 (2005). https://doi.org/10.1073/pnas.0506580102",
+        "url": "https://doi.org/10.1016/j.cels.2015.12.004"
+      },
+      "source": "https://www.gsea-msigdb.org/gsea/msigdb/human/collections.jsp",
+      "versions": [
+        {
+          "version": "2026.2",
+          "path": "hallmark-human/2026.2/hallmark-human.gmt.gz",
+          "bytes": 20546,
+          "sha256": "56bba1300555fb6302844fc8cdca63406eb50fa1a2472ec86468747efb3fb89b",
+          "counts": {
+            "sets": 50,
+            "genes": 4384
+          }
+        }
+      ]
+    },
+    {
+      "id": "hallmark-mouse",
+      "kind": "gene-sets",
+      "title": "Hallmark",
+      "organism": "mouse",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "citation": {
+        "text": "Liberzon A, et al. The Molecular Signatures Database (MSigDB) hallmark gene set collection. Cell Syst 1, 417-425 (2015). https://doi.org/10.1016/j.cels.2015.12.004; Subramanian A, Tamayo P, et al. Gene set enrichment analysis: a knowledge-based approach for interpreting genome-wide expression profiles. Proc Natl Acad Sci U S A 102, 15545-15550 (2005). https://doi.org/10.1073/pnas.0506580102; Castanza AS, et al. Extending support for mouse data in the Molecular Signatures Database (MSigDB). Nat Methods 20, 1619-1620 (2023). https://doi.org/10.1038/s41592-023-02014-7",
+        "url": "https://doi.org/10.1016/j.cels.2015.12.004"
+      },
+      "source": "https://www.gsea-msigdb.org/gsea/msigdb/mouse/collections.jsp",
+      "versions": [
+        {
+          "version": "2026.2",
+          "path": "hallmark-mouse/2026.2/hallmark-mouse.gmt.gz",
+          "bytes": 20743,
+          "sha256": "a3068abd9d5cba5c4415109dbe5233de27e5e51b027ad7d1e8451251ce67491f",
+          "counts": {
+            "sets": 50,
+            "genes": 4291
+          }
+        }
+      ]
+    },
+    {
+      "id": "reactome-human",
+      "kind": "gene-sets",
+      "title": "Reactome",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "parts": [
+          {
+            "name": "MSigDB",
+            "license": "CC-BY-4.0",
+            "url": "https://www.gsea-msigdb.org/gsea/msigdb_license_terms.jsp"
+          },
+          {
+            "name": "Reactome 97",
+            "license": "CC0-1.0",
+            "url": "https://reactome.org/license"
+          }
+        ]
+      },
+      "citation": {
+        "text": "Milacic M, et al. The Reactome Pathway Knowledgebase 2024. Nucleic Acids Res 52, D672-D678 (2024). https://doi.org/10.1093/nar/gkad1025; Liberzon A, et al. Molecular signatures database (MSigDB) 3.0. Bioinformatics 27, 1739-1740 (2011). https://doi.org/10.1093/bioinformatics/btr260; Subramanian A, Tamayo P, et al. Gene set enrichment analysis: a knowledge-based approach for interpreting genome-wide expression profiles. Proc Natl Acad Sci U S A 102, 15545-15550 (2005). https://doi.org/10.1073/pnas.0506580102",
+        "url": "https://doi.org/10.1093/nar/gkad1025"
+      },
+      "source": "https://www.gsea-msigdb.org/gsea/msigdb/human/collections.jsp",
+      "versions": [
+        {
+          "version": "2026.2",
+          "path": "reactome-human/2026.2/reactome-human.gmt.gz",
+          "bytes": 220699,
+          "sha256": "a54f00e2016a90dfbfb33569ee45fed81633eaa2cac6da36be10ac4c3c106708",
+          "counts": {
+            "sets": 1867,
+            "genes": 11490
+          }
+        }
+      ]
+    },
+    {
+      "id": "reactome-mouse",
+      "kind": "gene-sets",
+      "title": "Reactome",
+      "organism": "mouse",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "parts": [
+          {
+            "name": "MSigDB",
+            "license": "CC-BY-4.0",
+            "url": "https://www.gsea-msigdb.org/gsea/msigdb_license_terms.jsp"
+          },
+          {
+            "name": "Reactome 97",
+            "license": "CC0-1.0",
+            "url": "https://reactome.org/license"
+          }
+        ]
+      },
+      "citation": {
+        "text": "Milacic M, et al. The Reactome Pathway Knowledgebase 2024. Nucleic Acids Res 52, D672-D678 (2024). https://doi.org/10.1093/nar/gkad1025; Liberzon A, et al. Molecular signatures database (MSigDB) 3.0. Bioinformatics 27, 1739-1740 (2011). https://doi.org/10.1093/bioinformatics/btr260; Subramanian A, Tamayo P, et al. Gene set enrichment analysis: a knowledge-based approach for interpreting genome-wide expression profiles. Proc Natl Acad Sci U S A 102, 15545-15550 (2005). https://doi.org/10.1073/pnas.0506580102; Castanza AS, et al. Extending support for mouse data in the Molecular Signatures Database (MSigDB). Nat Methods 20, 1619-1620 (2023). https://doi.org/10.1038/s41592-023-02014-7",
+        "url": "https://doi.org/10.1093/nar/gkad1025"
+      },
+      "source": "https://www.gsea-msigdb.org/gsea/msigdb/mouse/collections.jsp",
+      "versions": [
+        {
+          "version": "2026.2",
+          "path": "reactome-mouse/2026.2/reactome-mouse.gmt.gz",
+          "bytes": 164921,
+          "sha256": "1b0ced661fa12a2400379a8c0c1247349414bf9b9b88f983e2f4ff795bc5c9ec",
+          "counts": {
+            "sets": 1350,
+            "genes": 9301
+          }
+        }
+      ]
+    },
+    {
+      "id": "wikipathways-human",
+      "kind": "gene-sets",
+      "title": "WikiPathways",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "parts": [
+          {
+            "name": "MSigDB",
+            "license": "CC-BY-4.0",
+            "url": "https://www.gsea-msigdb.org/gsea/msigdb_license_terms.jsp"
+          },
+          {
+            "name": "WikiPathways of 2026-10-10",
+            "license": "CC0-1.0",
+            "url": "https://www.wikipathways.org/terms.html"
+          }
+        ]
+      },
+      "citation": {
+        "text": "Agrawal A, et al. WikiPathways 2024: next generation pathway database. Nucleic Acids Res 52, D679-D689 (2024). https://doi.org/10.1093/nar/gkad960; Liberzon A, et al. Molecular signatures database (MSigDB) 3.0. Bioinformatics 27, 1739-1740 (2011). https://doi.org/10.1093/bioinformatics/btr260; Subramanian A, Tamayo P, et al. Gene set enrichment analysis: a knowledge-based approach for interpreting genome-wide expression profiles. Proc Natl Acad Sci U S A 102, 15545-15550 (2005). https://doi.org/10.1073/pnas.0506580102",
+        "url": "https://doi.org/10.1093/nar/gkad960"
+      },
+      "source": "https://www.gsea-msigdb.org/gsea/msigdb/human/collections.jsp",
+      "versions": [
+        {
+          "version": "2026.2",
+          "path": "wikipathways-human/2026.2/wikipathways-human.gmt.gz",
+          "bytes": 108026,
+          "sha256": "7d395b64048ce34be2c77897c2d2c7ebc0fefbb90bb2f1d2f62c4f822d0031c5",
+          "counts": {
+            "sets": 927,
+            "genes": 8958
+          }
+        }
+      ]
+    },
+    {
+      "id": "wikipathways-mouse",
+      "kind": "gene-sets",
+      "title": "WikiPathways",
+      "organism": "mouse",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "parts": [
+          {
+            "name": "MSigDB",
+            "license": "CC-BY-4.0",
+            "url": "https://www.gsea-msigdb.org/gsea/msigdb_license_terms.jsp"
+          },
+          {
+            "name": "WikiPathways of 2026-10-10",
+            "license": "CC0-1.0",
+            "url": "https://www.wikipathways.org/terms.html"
+          }
+        ]
+      },
+      "citation": {
+        "text": "Agrawal A, et al. WikiPathways 2024: next generation pathway database. Nucleic Acids Res 52, D679-D689 (2024). https://doi.org/10.1093/nar/gkad960; Liberzon A, et al. Molecular signatures database (MSigDB) 3.0. Bioinformatics 27, 1739-1740 (2011). https://doi.org/10.1093/bioinformatics/btr260; Subramanian A, Tamayo P, et al. Gene set enrichment analysis: a knowledge-based approach for interpreting genome-wide expression profiles. Proc Natl Acad Sci U S A 102, 15545-15550 (2005). https://doi.org/10.1073/pnas.0506580102; Castanza AS, et al. Extending support for mouse data in the Molecular Signatures Database (MSigDB). Nat Methods 20, 1619-1620 (2023). https://doi.org/10.1038/s41592-023-02014-7",
+        "url": "https://doi.org/10.1093/nar/gkad960"
+      },
+      "source": "https://www.gsea-msigdb.org/gsea/msigdb/mouse/collections.jsp",
+      "versions": [
+        {
+          "version": "2026.2",
+          "path": "wikipathways-mouse/2026.2/wikipathways-mouse.gmt.gz",
+          "bytes": 28227,
+          "sha256": "99cfa352bee1142c0ea58c39c1bd5cca4ac45551e434c85b826d09a139b30958",
+          "counts": {
+            "sets": 200,
+            "genes": 4801
+          }
+        }
+      ]
+    },
+    {
+      "id": "kegg-medicus-human",
+      "kind": "gene-sets",
+      "title": "KEGG MEDICUS",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "parts": [
+          {
+            "name": "MSigDB's KEGG MEDICUS sets",
+            "license": "CC-BY-SA-4.0",
+            "url": "https://www.gsea-msigdb.org/gsea/msigdb_license_terms.jsp"
+          },
+          {
+            "name": "KEGG MEDICUS, the free subset on GenomeNet",
+            "license": "CC-BY-SA-4.0",
+            "url": "https://www.genome.jp/ftp/kegg/medicus/LICENSE"
+          },
+          {
+            "name": "MSigDB",
+            "license": "CC-BY-4.0",
+            "url": "https://www.gsea-msigdb.org/gsea/msigdb_license_terms.jsp"
+          }
+        ]
+      },
+      "citation": {
+        "text": "Kanehisa M, Furumichi M, Sato Y, Matsuura Y, Ishiguro-Watanabe M. KEGG for characterizing genomes and pathways in the biosphere. Nucleic Acids Res 55, gkag1042 (2027). https://doi.org/10.1093/nar/gkag1042; Kanehisa M, Furumichi M, Sato Y, Matsuura Y, Ishiguro-Watanabe M. KEGG: biological systems database as a model of the real world. Nucleic Acids Res 53, D672-D677 (2025). https://doi.org/10.1093/nar/gkae909; Kanehisa M, Goto S. KEGG: Kyoto Encyclopedia of Genes and Genomes. Nucleic Acids Res 28, 27-30 (2000). https://doi.org/10.1093/nar/28.1.27; Liberzon A, et al. Molecular signatures database (MSigDB) 3.0. Bioinformatics 27, 1739-1740 (2011). https://doi.org/10.1093/bioinformatics/btr260; Subramanian A, Tamayo P, et al. Gene set enrichment analysis: a knowledge-based approach for interpreting genome-wide expression profiles. Proc Natl Acad Sci U S A 102, 15545-15550 (2005). https://doi.org/10.1073/pnas.0506580102",
+        "url": "https://doi.org/10.1093/nar/gkag1042"
+      },
+      "source": "https://www.gsea-msigdb.org/gsea/msigdb/human/collections.jsp",
+      "versions": [
+        {
+          "version": "2026.2",
+          "path": "kegg-medicus-human/2026.2/kegg-medicus-human.gmt.gz",
+          "bytes": 31714,
+          "sha256": "b979a38886510032f310f735b44c78545d578de7d8d3d074ece378cd6e15a906",
+          "counts": {
+            "sets": 790,
+            "genes": 3858
+          }
+        }
+      ]
+    },
+    {
+      "id": "go-process-human",
+      "kind": "gene-sets",
+      "title": "GO biological process",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "parts": [
+          {
+            "name": "MSigDB",
+            "license": "CC-BY-4.0",
+            "url": "https://www.gsea-msigdb.org/gsea/msigdb_license_terms.jsp"
+          },
+          {
+            "name": "Gene Ontology of 2026-07-26",
+            "license": "CC-BY-4.0",
+            "url": "https://geneontology.org/docs/go-citation-policy/"
+          }
+        ]
+      },
+      "citation": {
+        "text": "Ashburner M, et al. Gene ontology: tool for the unification of biology. Nat Genet 25, 25-29 (2000). https://doi.org/10.1038/75556; The Gene Ontology Consortium. The Gene Ontology knowledgebase in 2026. Nucleic Acids Res 54, D1779-D1792 (2026); release of 2026-07-26. https://doi.org/10.1093/nar/gkaf1292; Liberzon A, et al. Molecular signatures database (MSigDB) 3.0. Bioinformatics 27, 1739-1740 (2011). https://doi.org/10.1093/bioinformatics/btr260; Subramanian A, Tamayo P, et al. Gene set enrichment analysis: a knowledge-based approach for interpreting genome-wide expression profiles. Proc Natl Acad Sci U S A 102, 15545-15550 (2005). https://doi.org/10.1073/pnas.0506580102",
+        "url": "https://doi.org/10.1038/75556"
+      },
+      "source": "https://www.gsea-msigdb.org/gsea/msigdb/human/collections.jsp",
+      "versions": [
+        {
+          "version": "2026.2",
+          "path": "go-process-human/2026.2/go-process-human.gmt.gz",
+          "bytes": 1208547,
+          "sha256": "c52dedc2e3aa722406a2a0829b29e11d22deb962714a90b763a0f8cc45c17c9e",
+          "counts": {
+            "sets": 6905,
+            "genes": 17376
+          }
+        }
+      ]
+    },
+    {
+      "id": "go-process-mouse",
+      "kind": "gene-sets",
+      "title": "GO biological process",
+      "organism": "mouse",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "parts": [
+          {
+            "name": "MSigDB",
+            "license": "CC-BY-4.0",
+            "url": "https://www.gsea-msigdb.org/gsea/msigdb_license_terms.jsp"
+          },
+          {
+            "name": "Gene Ontology of 2026-07-26",
+            "license": "CC-BY-4.0",
+            "url": "https://geneontology.org/docs/go-citation-policy/"
+          }
+        ]
+      },
+      "citation": {
+        "text": "Ashburner M, et al. Gene ontology: tool for the unification of biology. Nat Genet 25, 25-29 (2000). https://doi.org/10.1038/75556; The Gene Ontology Consortium. The Gene Ontology knowledgebase in 2026. Nucleic Acids Res 54, D1779-D1792 (2026); release of 2026-07-26. https://doi.org/10.1093/nar/gkaf1292; Liberzon A, et al. Molecular signatures database (MSigDB) 3.0. Bioinformatics 27, 1739-1740 (2011). https://doi.org/10.1093/bioinformatics/btr260; Subramanian A, Tamayo P, et al. Gene set enrichment analysis: a knowledge-based approach for interpreting genome-wide expression profiles. Proc Natl Acad Sci U S A 102, 15545-15550 (2005). https://doi.org/10.1073/pnas.0506580102; Castanza AS, et al. Extending support for mouse data in the Molecular Signatures Database (MSigDB). Nat Methods 20, 1619-1620 (2023). https://doi.org/10.1038/s41592-023-02014-7",
+        "url": "https://doi.org/10.1038/75556"
+      },
+      "source": "https://www.gsea-msigdb.org/gsea/msigdb/mouse/collections.jsp",
+      "versions": [
+        {
+          "version": "2026.2",
+          "path": "go-process-mouse/2026.2/go-process-mouse.gmt.gz",
+          "bytes": 1517373,
+          "sha256": "9f81390893bed8e0ad838c1c0cac8f27ff71583c99b73cc9277ab31b94fea73e",
+          "counts": {
+            "sets": 7738,
+            "genes": 19300
+          }
+        }
+      ]
+    },
+    {
+      "id": "go-function-human",
+      "kind": "gene-sets",
+      "title": "GO molecular function",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "parts": [
+          {
+            "name": "MSigDB",
+            "license": "CC-BY-4.0",
+            "url": "https://www.gsea-msigdb.org/gsea/msigdb_license_terms.jsp"
+          },
+          {
+            "name": "Gene Ontology of 2026-07-26",
+            "license": "CC-BY-4.0",
+            "url": "https://geneontology.org/docs/go-citation-policy/"
+          }
+        ]
+      },
+      "citation": {
+        "text": "Ashburner M, et al. Gene ontology: tool for the unification of biology. Nat Genet 25, 25-29 (2000). https://doi.org/10.1038/75556; The Gene Ontology Consortium. The Gene Ontology knowledgebase in 2026. Nucleic Acids Res 54, D1779-D1792 (2026); release of 2026-07-26. https://doi.org/10.1093/nar/gkaf1292; Liberzon A, et al. Molecular signatures database (MSigDB) 3.0. Bioinformatics 27, 1739-1740 (2011). https://doi.org/10.1093/bioinformatics/btr260; Subramanian A, Tamayo P, et al. Gene set enrichment analysis: a knowledge-based approach for interpreting genome-wide expression profiles. Proc Natl Acad Sci U S A 102, 15545-15550 (2005). https://doi.org/10.1073/pnas.0506580102",
+        "url": "https://doi.org/10.1038/75556"
+      },
+      "source": "https://www.gsea-msigdb.org/gsea/msigdb/human/collections.jsp",
+      "versions": [
+        {
+          "version": "2026.2",
+          "path": "go-function-human/2026.2/go-function-human.gmt.gz",
+          "bytes": 278846,
+          "sha256": "67c014068818cdbf2bc2ee9f450df761675de981b1c87279227281a739a3d719",
+          "counts": {
+            "sets": 1918,
+            "genes": 16225
+          }
+        }
+      ]
+    },
+    {
+      "id": "go-function-mouse",
+      "kind": "gene-sets",
+      "title": "GO molecular function",
+      "organism": "mouse",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "parts": [
+          {
+            "name": "MSigDB",
+            "license": "CC-BY-4.0",
+            "url": "https://www.gsea-msigdb.org/gsea/msigdb_license_terms.jsp"
+          },
+          {
+            "name": "Gene Ontology of 2026-07-26",
+            "license": "CC-BY-4.0",
+            "url": "https://geneontology.org/docs/go-citation-policy/"
+          }
+        ]
+      },
+      "citation": {
+        "text": "Ashburner M, et al. Gene ontology: tool for the unification of biology. Nat Genet 25, 25-29 (2000). https://doi.org/10.1038/75556; The Gene Ontology Consortium. The Gene Ontology knowledgebase in 2026. Nucleic Acids Res 54, D1779-D1792 (2026); release of 2026-07-26. https://doi.org/10.1093/nar/gkaf1292; Liberzon A, et al. Molecular signatures database (MSigDB) 3.0. Bioinformatics 27, 1739-1740 (2011). https://doi.org/10.1093/bioinformatics/btr260; Subramanian A, Tamayo P, et al. Gene set enrichment analysis: a knowledge-based approach for interpreting genome-wide expression profiles. Proc Natl Acad Sci U S A 102, 15545-15550 (2005). https://doi.org/10.1073/pnas.0506580102; Castanza AS, et al. Extending support for mouse data in the Molecular Signatures Database (MSigDB). Nat Methods 20, 1619-1620 (2023). https://doi.org/10.1038/s41592-023-02014-7",
+        "url": "https://doi.org/10.1038/75556"
+      },
+      "source": "https://www.gsea-msigdb.org/gsea/msigdb/mouse/collections.jsp",
+      "versions": [
+        {
+          "version": "2026.2",
+          "path": "go-function-mouse/2026.2/go-function-mouse.gmt.gz",
+          "bytes": 287633,
+          "sha256": "82c6375aad9f3953acef17e97bb2a753949c2393079736bec4ac5417d49e4788",
+          "counts": {
+            "sets": 1945,
+            "genes": 17602
+          }
+        }
+      ]
+    },
+    {
+      "id": "go-component-human",
+      "kind": "gene-sets",
+      "title": "GO cellular component",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "parts": [
+          {
+            "name": "MSigDB",
+            "license": "CC-BY-4.0",
+            "url": "https://www.gsea-msigdb.org/gsea/msigdb_license_terms.jsp"
+          },
+          {
+            "name": "Gene Ontology of 2026-07-26",
+            "license": "CC-BY-4.0",
+            "url": "https://geneontology.org/docs/go-citation-policy/"
+          }
+        ]
+      },
+      "citation": {
+        "text": "Ashburner M, et al. Gene ontology: tool for the unification of biology. Nat Genet 25, 25-29 (2000). https://doi.org/10.1038/75556; The Gene Ontology Consortium. The Gene Ontology knowledgebase in 2026. Nucleic Acids Res 54, D1779-D1792 (2026); release of 2026-07-26. https://doi.org/10.1093/nar/gkaf1292; Liberzon A, et al. Molecular signatures database (MSigDB) 3.0. Bioinformatics 27, 1739-1740 (2011). https://doi.org/10.1093/bioinformatics/btr260; Subramanian A, Tamayo P, et al. Gene set enrichment analysis: a knowledge-based approach for interpreting genome-wide expression profiles. Proc Natl Acad Sci U S A 102, 15545-15550 (2005). https://doi.org/10.1073/pnas.0506580102",
+        "url": "https://doi.org/10.1038/75556"
+      },
+      "source": "https://www.gsea-msigdb.org/gsea/msigdb/human/collections.jsp",
+      "versions": [
+        {
+          "version": "2026.2",
+          "path": "go-component-human/2026.2/go-component-human.gmt.gz",
+          "bytes": 233068,
+          "sha256": "96f1e50b7c7779eaf5f2f17d5734dcf834b7eb26a8b0b4955dc37804ec2b364c",
+          "counts": {
+            "sets": 1094,
+            "genes": 14321
+          }
+        }
+      ]
+    },
+    {
+      "id": "go-component-mouse",
+      "kind": "gene-sets",
+      "title": "GO cellular component",
+      "organism": "mouse",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "parts": [
+          {
+            "name": "MSigDB",
+            "license": "CC-BY-4.0",
+            "url": "https://www.gsea-msigdb.org/gsea/msigdb_license_terms.jsp"
+          },
+          {
+            "name": "Gene Ontology of 2026-07-26",
+            "license": "CC-BY-4.0",
+            "url": "https://geneontology.org/docs/go-citation-policy/"
+          }
+        ]
+      },
+      "citation": {
+        "text": "Ashburner M, et al. Gene ontology: tool for the unification of biology. Nat Genet 25, 25-29 (2000). https://doi.org/10.1038/75556; The Gene Ontology Consortium. The Gene Ontology knowledgebase in 2026. Nucleic Acids Res 54, D1779-D1792 (2026); release of 2026-07-26. https://doi.org/10.1093/nar/gkaf1292; Liberzon A, et al. Molecular signatures database (MSigDB) 3.0. Bioinformatics 27, 1739-1740 (2011). https://doi.org/10.1093/bioinformatics/btr260; Subramanian A, Tamayo P, et al. Gene set enrichment analysis: a knowledge-based approach for interpreting genome-wide expression profiles. Proc Natl Acad Sci U S A 102, 15545-15550 (2005). https://doi.org/10.1073/pnas.0506580102; Castanza AS, et al. Extending support for mouse data in the Molecular Signatures Database (MSigDB). Nat Methods 20, 1619-1620 (2023). https://doi.org/10.1038/s41592-023-02014-7",
+        "url": "https://doi.org/10.1038/75556"
+      },
+      "source": "https://www.gsea-msigdb.org/gsea/msigdb/mouse/collections.jsp",
+      "versions": [
+        {
+          "version": "2026.2",
+          "path": "go-component-mouse/2026.2/go-component-mouse.gmt.gz",
+          "bytes": 254808,
+          "sha256": "2337033076858da5eb1671a20aef06d43bfaa4bc65c3cf8cd40fa09f3e1b60bf",
+          "counts": {
+            "sets": 1088,
+            "genes": 15022
+          }
+        }
+      ]
+    },
+    {
+      "id": "progeny-human",
+      "kind": "network",
+      "title": "PROGENy",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      },
+      "citation": {
+        "text": "Schubert M, et al. Perturbation-response genes reveal signaling footprints in cancer gene expression. Nat Commun 9, 20 (2018). https://doi.org/10.1038/s41467-017-02391-6; Türei D, et al. Integrated intra- and intercellular signaling knowledge for multicellular omics analysis. Mol Syst Biol 17, e9923 (2021). https://doi.org/10.15252/msb.20209923",
+        "url": "https://doi.org/10.1038/s41467-017-02391-6"
+      },
+      "source": "https://saezlab.github.io/progeny/",
+      "versions": [
+        {
+          "version": "2026-12-22",
+          "path": "progeny-human/2026-12-22/progeny-human.tsv.gz",
+          "bytes": 1445524,
+          "sha256": "bfb0a06569a408f4d81256e7a8dca408fd2084b99049ef11a02b2e0d95033827",
+          "counts": {
+            "sources": 14,
+            "genes": 17610,
+            "edges": 62421
+          }
+        }
+      ]
+    },
+    {
+      "id": "progeny-mouse",
+      "kind": "network",
+      "title": "PROGENy",
+      "organism": "mouse",
+      "genes": "symbol",
+      "license": {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      },
+      "citation": {
+        "text": "Schubert M, et al. Perturbation-response genes reveal signaling footprints in cancer gene expression. Nat Commun 9, 20 (2018). https://doi.org/10.1038/s41467-017-02391-6; Holland CH, Szalai B, Saez-Rodriguez J. Transfer of regulatory knowledge from human to mouse for functional genomics analysis. Biochim Biophys Acta Gene Regul Mech 1863, 194431 (2020). https://doi.org/10.1016/j.bbagrm.2019.194431; Türei D, et al. Integrated intra- and intercellular signaling knowledge for multicellular omics analysis. Mol Syst Biol 17, e9923 (2021). https://doi.org/10.15252/msb.20209923; Yates B, Gray KA, Jones TEM, Bruford EA. Updates to HCOP: the HGNC comparison of orthology predictions tool. Brief Bioinform 22, bbab155 (2021). https://doi.org/10.1093/bib/bbab155",
+        "url": "https://doi.org/10.1038/s41467-017-02391-6"
+      },
+      "source": "https://saezlab.github.io/progeny/",
+      "madeFrom": {
+        "dataset": "The human network progeny-human, carried to mouse by the orthologs of HCOP",
+        "license": "Apache-2.0 (the network), CC0-1.0 (HCOP)",
+        "script": "scripts/build.py",
+        "versions": {
+          "progeny-human": "2026-12-22",
+          "orthologs-human-mouse": "2026-10-01"
+        }
+      },
+      "versions": [
+        {
+          "version": "2026-12-22",
+          "path": "progeny-mouse/2026-12-22/progeny-mouse.tsv.gz",
+          "bytes": 1380114,
+          "sha256": "10f19404395696497a61f92c177609cb3ffd10ff994079736efdc4312c6c1123",
+          "counts": {
+            "sources": 14,
+            "genes": 16706,
+            "edges": 60721
+          }
+        }
+      ]
+    },
+    {
+      "id": "collectri-human",
+      "kind": "network",
+      "title": "CollecTRI",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "parts": [
+          {
+            "name": "CollecTRI",
+            "license": "CC-BY-4.0",
+            "url": "https://zenodo.org/records/8192729"
+          },
+          {
+            "name": "ExTRI",
+            "license": "CC-BY-4.0",
+            "url": "https://omnipathdb.org/resources"
+          },
+          {
+            "name": "HTRIdb",
+            "license": "LGPL-3.0",
+            "url": "https://omnipathdb.org/resources"
+          },
+          {
+            "name": "TRRUST",
+            "license": "CC-BY-SA-4.0",
+            "url": "https://www.grnpedia.org/trrust/"
+          },
+          {
+            "name": "TFactS",
+            "license": "CC-BY-4.0",
+            "url": "https://omnipathdb.org/resources"
+          },
+          {
+            "name": "GOA",
+            "license": "CC-BY-4.0",
+            "url": "https://omnipathdb.org/resources"
+          },
+          {
+            "name": "IntAct",
+            "license": "CC-BY-4.0",
+            "url": "https://omnipathdb.org/resources"
+          },
+          {
+            "name": "SIGNOR",
+            "license": "CC-BY-4.0",
+            "url": "https://signor.uniroma2.it/"
+          },
+          {
+            "name": "CytReg",
+            "license": "CC-BY-4.0",
+            "url": "https://omnipathdb.org/resources"
+          },
+          {
+            "name": "GEREDB",
+            "license": "AFL-3.0",
+            "url": "https://omnipathdb.org/resources"
+          },
+          {
+            "name": "Pavlidis2021",
+            "license": "CC-BY-4.0",
+            "url": "https://omnipathdb.org/resources"
+          },
+          {
+            "name": "DoRothEA, confidence A",
+            "license": "Informal license",
+            "url": "https://omnipathdb.org/resources"
+          },
+          {
+            "name": "NTNU curation",
+            "license": "CC-BY-4.0",
+            "url": "https://omnipathdb.org/resources"
+          }
+        ]
+      },
+      "citation": {
+        "text": "Müller-Dott S, et al. Expanding the coverage of regulons from high-confidence prior knowledge for accurate estimation of transcription factor activities. Nucleic Acids Res 51, 10934-10949 (2023). https://doi.org/10.1093/nar/gkad841",
+        "url": "https://doi.org/10.1093/nar/gkad841"
+      },
+      "source": "https://zenodo.org/records/8192729",
+      "versions": [
+        {
+          "version": "2.0",
+          "path": "collectri-human/2.0/collectri-human.tsv.gz",
+          "bytes": 155065,
+          "sha256": "5c8f095dbfc32f625f9334bd7376fbd6f685f43ee870ef5ef45244cc8df1e934",
+          "counts": {
+            "sources": 1185,
+            "genes": 6675,
+            "edges": 42990
+          }
+        }
+      ]
+    },
+    {
+      "id": "collectri-mouse",
+      "kind": "network",
+      "title": "CollecTRI",
+      "organism": "mouse",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "parts": [
+          {
+            "name": "CollecTRI",
+            "license": "CC-BY-4.0",
+            "url": "https://zenodo.org/records/8192729"
+          },
+          {
+            "name": "ExTRI",
+            "license": "CC-BY-4.0",
+            "url": "https://omnipathdb.org/resources"
+          },
+          {
+            "name": "HTRIdb",
+            "license": "LGPL-3.0",
+            "url": "https://omnipathdb.org/resources"
+          },
+          {
+            "name": "TRRUST",
+            "license": "CC-BY-SA-4.0",
+            "url": "https://www.grnpedia.org/trrust/"
+          },
+          {
+            "name": "TFactS",
+            "license": "CC-BY-4.0",
+            "url": "https://omnipathdb.org/resources"
+          },
+          {
+            "name": "GOA",
+            "license": "CC-BY-4.0",
+            "url": "https://omnipathdb.org/resources"
+          },
+          {
+            "name": "IntAct",
+            "license": "CC-BY-4.0",
+            "url": "https://omnipathdb.org/resources"
+          },
+          {
+            "name": "SIGNOR",
+            "license": "CC-BY-4.0",
+            "url": "https://signor.uniroma2.it/"
+          },
+          {
+            "name": "CytReg",
+            "license": "CC-BY-4.0",
+            "url": "https://omnipathdb.org/resources"
+          },
+          {
+            "name": "GEREDB",
+            "license": "AFL-3.0",
+            "url": "https://omnipathdb.org/resources"
+          },
+          {
+            "name": "Pavlidis2021",
+            "license": "CC-BY-4.0",
+            "url": "https://omnipathdb.org/resources"
+          },
+          {
+            "name": "DoRothEA, confidence A",
+            "license": "Informal license",
+            "url": "https://omnipathdb.org/resources"
+          },
+          {
+            "name": "NTNU curation",
+            "license": "CC-BY-4.0",
+            "url": "https://omnipathdb.org/resources"
+          }
+        ]
+      },
+      "citation": {
+        "text": "Müller-Dott S, et al. Expanding the coverage of regulons from high-confidence prior knowledge for accurate estimation of transcription factor activities. Nucleic Acids Res 51, 10934-10949 (2023). https://doi.org/10.1093/nar/gkad841; Yates B, Gray KA, Jones TEM, Bruford EA. Updates to HCOP: the HGNC comparison of orthology predictions tool. Brief Bioinform 22, bbab155 (2021). https://doi.org/10.1093/bib/bbab155",
+        "url": "https://doi.org/10.1093/nar/gkad841"
+      },
+      "source": "https://zenodo.org/records/8192729",
+      "madeFrom": {
+        "dataset": "The human network collectri-human, carried to mouse by the orthologs of HCOP",
+        "license": "CC-BY-4.0 (the network), CC0-1.0 (HCOP)",
+        "script": "scripts/build.py",
+        "versions": {
+          "collectri-human": "2.0",
+          "orthologs-human-mouse": "2026-10-01"
+        }
+      },
+      "versions": [
+        {
+          "version": "2.0",
+          "path": "collectri-mouse/2.0/collectri-mouse.tsv.gz",
+          "bytes": 156843,
+          "sha256": "7cbd0a6112c72b77cee21f625f5d43e7812a49a44633db808e7eb096ed5b56b7",
+          "counts": {
+            "sources": 1165,
+            "genes": 6582,
+            "edges": 43226
+          }
+        }
+      ]
+    },
+    {
+      "id": "liana-consensus-human",
+      "kind": "ligand-receptor",
+      "title": "LIANA consensus",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "GPL-3.0",
+        "url": "https://www.gnu.org/licenses/gpl-3.0.html",
+        "parts": [
+          {
+            "name": "CellChatDB",
+            "license": "GPL-3.0",
+            "url": "https://github.com/jinworks/CellChat/blob/main/LICENSE"
+          },
+          {
+            "name": "ICELLNET",
+            "license": "GPL-3.0",
+            "url": "https://github.com/soumelis-lab/ICELLNET/blob/master/icellnet/DESCRIPTION"
+          },
+          {
+            "name": "CellTalkDB",
+            "license": "GPL-3.0",
+            "url": "https://github.com/ZJUFanLab/CellTalkDB/blob/master/LICENSE"
+          },
+          {
+            "name": "CellPhoneDB",
+            "license": "MIT",
+            "url": "https://github.com/ventolab/CellphoneDB/blob/master/LICENSE"
+          },
+          {
+            "name": "connectomeDB2020",
+            "license": "MIT",
+            "url": "https://github.com/asrhou/NATMI/blob/master/LICENSE"
+          }
+        ]
+      },
+      "citation": {
+        "text": "Dimitrov D, et al. LIANA+ provides an all-in-one framework for cell–cell communication inference. Nat Cell Biol 26, 1613-1622 (2024). https://doi.org/10.1038/s41556-024-01469-w; Dimitrov D, et al. Comparison of methods and resources for cell-cell communication inference from single-cell RNA-Seq data. Nat Commun 13, 3224 (2022). https://doi.org/10.1038/s41467-022-30755-0",
+        "url": "https://doi.org/10.1038/s41556-024-01469-w"
+      },
+      "source": "https://github.com/scverse/liana",
+      "versions": [
+        {
+          "version": "2.1.2",
+          "path": "liana-consensus-human/2.1.2/liana-consensus-human.tsv.gz",
+          "bytes": 16152,
+          "sha256": "78712e27264839cba76e92719c2ae357939fd1ea2ec528bf25b646e9ce0082b3",
+          "counts": {
+            "pairs": 4620,
+            "genes": 1876,
+            "members": 10379
+          }
+        }
+      ]
+    },
+    {
+      "id": "liana-consensus-mouse",
+      "kind": "ligand-receptor",
+      "title": "LIANA consensus",
+      "organism": "mouse",
+      "genes": "symbol",
+      "license": {
+        "name": "GPL-3.0",
+        "url": "https://www.gnu.org/licenses/gpl-3.0.html",
+        "parts": [
+          {
+            "name": "CellChatDB",
+            "license": "GPL-3.0",
+            "url": "https://github.com/jinworks/CellChat/blob/main/LICENSE"
+          },
+          {
+            "name": "ICELLNET",
+            "license": "GPL-3.0",
+            "url": "https://github.com/soumelis-lab/ICELLNET/blob/master/icellnet/DESCRIPTION"
+          },
+          {
+            "name": "CellTalkDB",
+            "license": "GPL-3.0",
+            "url": "https://github.com/ZJUFanLab/CellTalkDB/blob/master/LICENSE"
+          },
+          {
+            "name": "CellPhoneDB",
+            "license": "MIT",
+            "url": "https://github.com/ventolab/CellphoneDB/blob/master/LICENSE"
+          },
+          {
+            "name": "connectomeDB2020",
+            "license": "MIT",
+            "url": "https://github.com/asrhou/NATMI/blob/master/LICENSE"
+          }
+        ]
+      },
+      "citation": {
+        "text": "Dimitrov D, et al. LIANA+ provides an all-in-one framework for cell–cell communication inference. Nat Cell Biol 26, 1613-1622 (2024). https://doi.org/10.1038/s41556-024-01469-w; Dimitrov D, et al. Comparison of methods and resources for cell-cell communication inference from single-cell RNA-Seq data. Nat Commun 13, 3224 (2022). https://doi.org/10.1038/s41467-022-30755-0",
+        "url": "https://doi.org/10.1038/s41556-024-01469-w"
+      },
+      "source": "https://github.com/scverse/liana",
+      "versions": [
+        {
+          "version": "2.1.2",
+          "path": "liana-consensus-mouse/2.1.2/liana-consensus-mouse.tsv.gz",
+          "bytes": 14196,
+          "sha256": "9fe9aa8c43c6a29cdab74290fd2886e58f993987806a04767af26a434563cebc",
+          "counts": {
+            "pairs": 3989,
+            "genes": 1615,
+            "members": 9047
+          }
+        }
+      ]
+    },
+    {
+      "id": "cellphonedb-human",
+      "kind": "ligand-receptor",
+      "title": "CellPhoneDB",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "MIT",
+        "url": "https://opensource.org/license/mit"
+      },
+      "citation": {
+        "text": "Troulé K, et al. CellPhoneDB v5: inferring cell–cell communication from single-cell multiomics data. Nat Protoc 20, 3412-3440 (2025). https://doi.org/10.1038/s41596-024-01137-1; Efremova M, Vento-Tormo M, Teichmann SA, Vento-Tormo R. CellPhoneDB: inferring cell–cell communication from combined expression of multi-subunit ligand–receptor complexes. Nat Protoc 15, 1484-1506 (2020). https://doi.org/10.1038/s41596-020-0292-x",
+        "url": "https://doi.org/10.1038/s41596-024-01137-1"
+      },
+      "source": "https://github.com/ventolab/cellphonedb-data",
+      "versions": [
+        {
+          "version": "5.0.0",
+          "path": "cellphonedb-human/5.0.0/cellphonedb-human.tsv.gz",
+          "bytes": 8748,
+          "sha256": "334795debe98dda1e7e45d3824259c0b6ec99c5837f28547ad7a26bbb2e048f2",
+          "counts": {
+            "pairs": 2506,
+            "genes": 1253,
+            "members": 7270
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-immune-all-low",
+      "kind": "celltypist-model",
+      "title": "Immune_All_Low",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "immune sub-populations combined from 20 tissues of 18 studies"
+      },
+      "versions": [
+        {
+          "version": "v2",
+          "path": "celltypist-immune-all-low/v2/celltypist-immune-all-low.json.gz",
+          "bytes": 2577561,
+          "sha256": "be7696a26c90735c794c1ab6f26824b14266fee77ed45aadc91ed45dc8eefcd6",
+          "counts": {
+            "types": 98,
+            "genes": 6639,
+            "cells": 675608
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-immune-all-high",
+      "kind": "celltypist-model",
+      "title": "Immune_All_High",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "immune populations combined from 20 tissues of 18 studies"
+      },
+      "versions": [
+        {
+          "version": "v2",
+          "path": "celltypist-immune-all-high/v2/celltypist-immune-all-high.json.gz",
+          "bytes": 926432,
+          "sha256": "122d38a46aa0dddd09879033d41d17b8102db69202a3a036a8a41c8f0775c585",
+          "counts": {
+            "types": 32,
+            "genes": 6639,
+            "cells": 675608
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-adult-covid19-pbmc",
+      "kind": "celltypist-model",
+      "title": "Adult_COVID19_PBMC",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197; Wilk AJ, et al. A single-cell atlas of the peripheral immune response in patients with severe COVID-19. Nat Med 26, 1070-1076 (2020). https://doi.org/10.1038/s41591-020-0944-y",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "peripheral blood mononuclear cell types from COVID-19 patients and healthy controls"
+      },
+      "versions": [
+        {
+          "version": "v1",
+          "path": "celltypist-adult-covid19-pbmc/v1/celltypist-adult-covid19-pbmc.json.gz",
+          "bytes": 569148,
+          "sha256": "e5115b25211e0887896d76624e3d514aa7641cd40849b680b19983624a463a58",
+          "counts": {
+            "types": 20,
+            "genes": 3141,
+            "cells": 44721
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-adult-cynomolgusmacaque-hippocampus",
+      "kind": "celltypist-model",
+      "title": "Adult_CynomolgusMacaque_Hippocampus",
+      "organism": "macaque",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197; Hao ZZ, et al. Single-cell transcriptomics of adult macaque hippocampus reveals neural precursor cell populations. Nat Neurosci 25, 805-817 (2022). https://doi.org/10.1038/s41593-022-01073-x",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "cell types from the hippocampus of adult cynomolgus monkeys (Macaca fascicularis)"
+      },
+      "versions": [
+        {
+          "version": "v1",
+          "path": "celltypist-adult-cynomolgusmacaque-hippocampus/v1/celltypist-adult-cynomolgusmacaque-hippocampus.json.gz",
+          "bytes": 529780,
+          "sha256": "b7aead2240aac7ca04fb003bf4209be6bb987d01d2e811084cc6f1519acbf467",
+          "counts": {
+            "types": 34,
+            "genes": 3506,
+            "cells": 207785
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-adult-human-mtg",
+      "kind": "celltypist-model",
+      "title": "Adult_Human_MTG",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197; Allen Institute for Brain Science. Cell Types Database: RNA-Seq Data, human middle temporal gyrus. https://celltypes.brain-map.org/rnaseq",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "cell types and subtypes (10x-based) from the adult human middle temporal gyrus"
+      },
+      "versions": [
+        {
+          "version": "v1",
+          "path": "celltypist-adult-human-mtg/v1/celltypist-adult-human-mtg.json.gz",
+          "bytes": 2657484,
+          "sha256": "e51d124633f45fa26a0d79e64a7a605d8a381f5c0c830592b82bafc5e569a9f4",
+          "counts": {
+            "types": 127,
+            "genes": 5251,
+            "cells": 137303
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-adult-human-pancreaticislet",
+      "kind": "celltypist-model",
+      "title": "Adult_Human_PancreaticIslet",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197; Tritschler S, et al. A transcriptional cross species map of pancreatic islet cells. Mol Metab 66, 101595 (2022). https://doi.org/10.1016/j.molmet.2022.101595",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "cell types from pancreatic islets of healthy adult humans"
+      },
+      "versions": [
+        {
+          "version": "v1",
+          "path": "celltypist-adult-human-pancreaticislet/v1/celltypist-adult-human-pancreaticislet.json.gz",
+          "bytes": 226764,
+          "sha256": "0ccffb9d48c21f589dcd12c7163671c463ee54c86b072b2bbad011bbd255249f",
+          "counts": {
+            "types": 12,
+            "genes": 1937,
+            "cells": 26474
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-adult-human-prefrontalcortex",
+      "kind": "celltypist-model",
+      "title": "Adult_Human_PrefrontalCortex",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197; Ma S, et al. Molecular and cellular evolution of the primate dorsolateral prefrontal cortex. Science 377, eabo7257 (2022). https://doi.org/10.1126/science.abo7257",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "cell types and subtypes from the adult human dorsolateral prefrontal cortex"
+      },
+      "versions": [
+        {
+          "version": "v1",
+          "path": "celltypist-adult-human-prefrontalcortex/v1/celltypist-adult-human-prefrontalcortex.json.gz",
+          "bytes": 1941622,
+          "sha256": "72f555c86097b98398082e034676eb25d184a962287d17d9be664d2a86db440a",
+          "counts": {
+            "types": 113,
+            "genes": 4304,
+            "cells": 172120
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-adult-human-skin",
+      "kind": "celltypist-model",
+      "title": "Adult_Human_Skin",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197; Reynolds G, et al. Developmental cell programs are co-opted in inflammatory skin disease. Science 371, eaba6500 (2021). https://doi.org/10.1126/science.aba6500",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "cell types from human healthy adult skin"
+      },
+      "versions": [
+        {
+          "version": "v1",
+          "path": "celltypist-adult-human-skin/v1/celltypist-adult-human-skin.json.gz",
+          "bytes": 497230,
+          "sha256": "1e8c9c9e8d14ee172f82a32a752603c4760c5854d0cfb7622a22a76902a26819",
+          "counts": {
+            "types": 34,
+            "genes": 3295,
+            "cells": 195739
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-adult-human-vascular",
+      "kind": "celltypist-model",
+      "title": "Adult_Human_Vascular",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197; Barnett SN, et al. An organotypic atlas of human vascular cells. Nat Med 30, 3468-3481 (2024). https://doi.org/10.1038/s41591-024-03376-x",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "vascular populations combined from multiple adult human organs"
+      },
+      "versions": [
+        {
+          "version": "v1",
+          "path": "celltypist-adult-human-vascular/v1/celltypist-adult-human-vascular.json.gz",
+          "bytes": 1261375,
+          "sha256": "e6d7f31e2a3220c073143af087680fbe18622ce270df98d569395a28f59b56cb",
+          "counts": {
+            "types": 42,
+            "genes": 3521,
+            "cells": 66623
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-adult-mouse-gut",
+      "kind": "celltypist-model",
+      "title": "Adult_Mouse_Gut",
+      "organism": "mouse",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197; Gu Y, et al. Immune microniches shape intestinal Treg function. Nature 628, 854-862 (2024). https://doi.org/10.1038/s41586-024-07251-0",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "cell types in the adult mouse gut combined from eight datasets"
+      },
+      "versions": [
+        {
+          "version": "v2",
+          "path": "celltypist-adult-mouse-gut/v2/celltypist-adult-mouse-gut.json.gz",
+          "bytes": 4109899,
+          "sha256": "00f126504e2598eda6d6b0bea4de9ca92c951b12b2a198f769581d4de22090cf",
+          "counts": {
+            "types": 126,
+            "genes": 8258,
+            "cells": 171271
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-adult-mouse-olfactorybulb",
+      "kind": "celltypist-model",
+      "title": "Adult_Mouse_OlfactoryBulb",
+      "organism": "mouse",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197; Tepe B, et al. Single-Cell RNA-Seq of Mouse Olfactory Bulb Reveals Cellular Heterogeneity and Activity-Dependent Molecular Census of Adult-Born Neurons. Cell Rep 25, 2689-2703.e3 (2018). https://doi.org/10.1016/j.celrep.2018.11.034",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "cell types from the olfactory bulb of adult mice"
+      },
+      "versions": [
+        {
+          "version": "v1",
+          "path": "celltypist-adult-mouse-olfactorybulb/v1/celltypist-adult-mouse-olfactorybulb.json.gz",
+          "bytes": 842342,
+          "sha256": "7174274563edae81823f04c703099fdca5954675822c572d7437a5b304d6d18a",
+          "counts": {
+            "types": 40,
+            "genes": 4810,
+            "cells": 50671
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-adult-pig-hippocampus",
+      "kind": "celltypist-model",
+      "title": "Adult_Pig_Hippocampus",
+      "organism": "pig",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197; Franjic D, et al. Transcriptomic taxonomy and neurogenic trajectories of adult human, macaque, and pig hippocampal and entorhinal cells. Neuron 110, 452-469.e14 (2022). https://doi.org/10.1016/j.neuron.2021.10.036",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "cell types from the adult pig hippocampus"
+      },
+      "versions": [
+        {
+          "version": "v1",
+          "path": "celltypist-adult-pig-hippocampus/v1/celltypist-adult-pig-hippocampus.json.gz",
+          "bytes": 322027,
+          "sha256": "3e4b2fe655f4d6369edc1578a83bef230db7facf0ed3aa078818491964d9f0db",
+          "counts": {
+            "types": 13,
+            "genes": 2576,
+            "cells": 36851
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-adult-rhesusmacaque-hippocampus",
+      "kind": "celltypist-model",
+      "title": "Adult_RhesusMacaque_Hippocampus",
+      "organism": "macaque",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197; Franjic D, et al. Transcriptomic taxonomy and neurogenic trajectories of adult human, macaque, and pig hippocampal and entorhinal cells. Neuron 110, 452-469.e14 (2022). https://doi.org/10.1016/j.neuron.2021.10.036",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "cell types from the hippocampus of adult rhesus monkeys (Macaca mulatta)"
+      },
+      "versions": [
+        {
+          "version": "v1",
+          "path": "celltypist-adult-rhesusmacaque-hippocampus/v1/celltypist-adult-rhesusmacaque-hippocampus.json.gz",
+          "bytes": 325445,
+          "sha256": "f7a8274e7bae6e6749b5bbba05986e5e3431c1b74968b1ad2bedf6ae150c4d2e",
+          "counts": {
+            "types": 14,
+            "genes": 2445,
+            "cells": 36107
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-adult-chspcs-illumina",
+      "kind": "celltypist-model",
+      "title": "Adult_cHSPCs_Illumina",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197; Furer N, et al. A reference model of circulating hematopoietic stem cells across the lifespan with applications to diagnostics. Nat Med 31, 2442-2451 (2025). https://doi.org/10.1038/s41591-025-03716-5",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "human circulating hematopoietic stem and progenitor cell types in aging, cytopenia, and myelodysplastic syndrome (Illumina)"
+      },
+      "versions": [
+        {
+          "version": "v1",
+          "path": "celltypist-adult-chspcs-illumina/v1/celltypist-adult-chspcs-illumina.json.gz",
+          "bytes": 228297,
+          "sha256": "eb9aa5a5e623be6afc47d9cb050fe3afc5680ea7d91c9132e2216a51984a832c",
+          "counts": {
+            "types": 20,
+            "genes": 2326,
+            "cells": 495763
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-adult-chspcs-ultima",
+      "kind": "celltypist-model",
+      "title": "Adult_cHSPCs_Ultima",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197; Furer N, et al. A reference model of circulating hematopoietic stem cells across the lifespan with applications to diagnostics. Nat Med 31, 2442-2451 (2025). https://doi.org/10.1038/s41591-025-03716-5",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "human circulating hematopoietic stem and progenitor cell types in aging, cytopenia, and myelodysplastic syndrome (Ultima)"
+      },
+      "versions": [
+        {
+          "version": "v1",
+          "path": "celltypist-adult-chspcs-ultima/v1/celltypist-adult-chspcs-ultima.json.gz",
+          "bytes": 235160,
+          "sha256": "f8db8e5fc8443a5ea303a4b3fad5345a074e6eb79ec4916b9ed4b73e7a56bf80",
+          "counts": {
+            "types": 20,
+            "genes": 2404,
+            "cells": 516121
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-autopsy-covid19-lung",
+      "kind": "celltypist-model",
+      "title": "Autopsy_COVID19_Lung",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197; Delorey TM, et al. COVID-19 tissue atlases reveal SARS-CoV-2 pathology and cellular targets. Nature 595, 107-113 (2021). https://doi.org/10.1038/s41586-021-03570-8",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "cell types from the lungs of 16 SARS-CoV-2 infected COVID-19 autopsy adult donors"
+      },
+      "versions": [
+        {
+          "version": "v1",
+          "path": "celltypist-autopsy-covid19-lung/v1/celltypist-autopsy-covid19-lung.json.gz",
+          "bytes": 565744,
+          "sha256": "fac106326ba7b19ecfe58925333d56a68a0ad7f69b4e438ecfee698539b6c0b4",
+          "counts": {
+            "types": 34,
+            "genes": 3725,
+            "cells": 94200
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-covid19-humanchallenge-blood",
+      "kind": "celltypist-model",
+      "title": "COVID19_HumanChallenge_Blood",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197; Lindeboom RGH, et al. Human SARS-CoV-2 challenge uncovers local and systemic response dynamics. Nature 631, 189-198 (2024). https://doi.org/10.1038/s41586-024-07575-x",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "detailed blood cell states from 16 individuals after being challenged with SARS-CoV-2"
+      },
+      "versions": [
+        {
+          "version": "v1",
+          "path": "celltypist-covid19-humanchallenge-blood/v1/celltypist-covid19-humanchallenge-blood.json.gz",
+          "bytes": 1465860,
+          "sha256": "b2b2e582a66fa27be1171a36abe3b8b0370d7f838a5dcd0e213a776bafaaa029",
+          "counts": {
+            "types": 83,
+            "genes": 4310,
+            "cells": 371892
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-covid19-immune-landscape",
+      "kind": "celltypist-model",
+      "title": "COVID19_Immune_Landscape",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197; Ren X, et al. COVID-19 immune features revealed by a large-scale single-cell transcriptome atlas. Cell 184, 1895-1913.e19 (2021). https://doi.org/10.1016/j.cell.2021.01.053",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "immune subtypes from lung and blood of COVID-19 patients and healthy controls"
+      },
+      "versions": [
+        {
+          "version": "v1",
+          "path": "celltypist-covid19-immune-landscape/v1/celltypist-covid19-immune-landscape.json.gz",
+          "bytes": 801110,
+          "sha256": "b93d646452055855fe76e4b11fac6bdbc2e88e11de42eb1746bde72b7d5c7126",
+          "counts": {
+            "types": 64,
+            "genes": 3036,
+            "cells": 619658
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-cells-adult-breast",
+      "kind": "celltypist-model",
+      "title": "Cells_Adult_Breast",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197; Kumar T, et al. A spatially resolved single-cell genomic atlas of the adult human breast. Nature 620, 181-191 (2023). https://doi.org/10.1038/s41586-023-06252-9",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "cell types from the adult human breast"
+      },
+      "versions": [
+        {
+          "version": "v1",
+          "path": "celltypist-cells-adult-breast/v1/celltypist-cells-adult-breast.json.gz",
+          "bytes": 958670,
+          "sha256": "7afa4e8386886e6f1114d43526426b60c92f99a397da9df51d847c7dec42ec74",
+          "counts": {
+            "types": 58,
+            "genes": 4038,
+            "cells": 714331
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-cells-fetal-lung",
+      "kind": "celltypist-model",
+      "title": "Cells_Fetal_Lung",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197; He P, et al. A human fetal lung cell atlas uncovers proximal-distal gradients of differentiation and key regulators of epithelial fates. Cell 185, 4841-4860.e25 (2022). https://doi.org/10.1016/j.cell.2022.11.005",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "cell types from human embryonic and fetal lungs"
+      },
+      "versions": [
+        {
+          "version": "v2",
+          "path": "celltypist-cells-fetal-lung/v2/celltypist-cells-fetal-lung.json.gz",
+          "bytes": 5779037,
+          "sha256": "a4b4fa80f30bb36c13d4e7a9a40c594cf140bd400e106f93e4fe13fbb85fcb4e",
+          "counts": {
+            "types": 144,
+            "genes": 10240,
+            "cells": 71752
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-cells-human-tonsil",
+      "kind": "celltypist-model",
+      "title": "Cells_Human_Tonsil",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197; Massoni-Badosa R, et al. An atlas of cells in the human tonsil. Immunity 57, 379-399.e18 (2024). https://doi.org/10.1016/j.immuni.2024.01.006",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "tonsillar cell types from humans (3-65 years)"
+      },
+      "versions": [
+        {
+          "version": "v1",
+          "path": "celltypist-cells-human-tonsil/v1/celltypist-cells-human-tonsil.json.gz",
+          "bytes": 4814184,
+          "sha256": "8875feaf31e7735216a14bc888357eb2b26473ffc8e058c2ff24d2f66d0d6b6c",
+          "counts": {
+            "types": 117,
+            "genes": 5005,
+            "cells": 262966
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-cells-intestinal-tract",
+      "kind": "celltypist-model",
+      "title": "Cells_Intestinal_Tract",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197; Elmentaite R, et al. Cells of the human intestinal tract mapped across space and time. Nature 597, 250-255 (2021). https://doi.org/10.1038/s41586-021-03852-1",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "intestinal cells from fetal, pediatric (healthy and Crohn's disease) and adult human gut"
+      },
+      "versions": [
+        {
+          "version": "v1",
+          "path": "celltypist-cells-intestinal-tract/v1/celltypist-cells-intestinal-tract.json.gz",
+          "bytes": 3569327,
+          "sha256": "247e7585b03951f32fb6c4381dfec424d2ec7589c5a2cbbcd04e85c5cad309d5",
+          "counts": {
+            "types": 134,
+            "genes": 6712,
+            "cells": 428469
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-cells-lung-airway",
+      "kind": "celltypist-model",
+      "title": "Cells_Lung_Airway",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197; Madissoon E, et al. A spatial multi-omics atlas of the human lung reveals a novel immune cell survival niche. bioRxiv 2021.11.26.470108 (2021). https://doi.org/10.1101/2021.11.26.470108",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "cell populations from scRNA-seq of five locations of the human lungs and airways"
+      },
+      "versions": [
+        {
+          "version": "v4",
+          "path": "celltypist-cells-lung-airway/v4/celltypist-cells-lung-airway.json.gz",
+          "bytes": 1633399,
+          "sha256": "a40e5e719e2bdb71f62cf8029d8b48f127cf4a8d4b698377c6bfb32bf643088a",
+          "counts": {
+            "types": 78,
+            "genes": 5112,
+            "cells": 129340
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-developing-human-brain",
+      "kind": "celltypist-model",
+      "title": "Developing_Human_Brain",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197; Braun E, et al. Comprehensive cell atlas of the first-trimester developing human brain. Science 382, eadf1226 (2023). https://doi.org/10.1126/science.adf1226",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "cell types from the first-trimester developing human brain"
+      },
+      "versions": [
+        {
+          "version": "v1",
+          "path": "celltypist-developing-human-brain/v1/celltypist-developing-human-brain.json.gz",
+          "bytes": 505451,
+          "sha256": "0c0494ac26d7bac18a797e32082d91be794623b71e8d25c92ef8033b31d41cc9",
+          "counts": {
+            "types": 129,
+            "genes": 1000,
+            "cells": 637653
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-developing-human-gonads",
+      "kind": "celltypist-model",
+      "title": "Developing_Human_Gonads",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197; Garcia-Alonso L, et al. Single-cell roadmap of human gonadal development. Nature 607, 540-547 (2022). https://doi.org/10.1038/s41586-022-04918-4",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "cell types of human gonadal and adjacent extragonadal tissue from the first and second trimesters of gestation"
+      },
+      "versions": [
+        {
+          "version": "v1",
+          "path": "celltypist-developing-human-gonads/v1/celltypist-developing-human-gonads.json.gz",
+          "bytes": 843289,
+          "sha256": "add885775efed2a10b5d46c03a1f372f1809c17a1e3d3222cd67c14bd6334c77",
+          "counts": {
+            "types": 53,
+            "genes": 3817,
+            "cells": 362591
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-developing-human-hippocampus",
+      "kind": "celltypist-model",
+      "title": "Developing_Human_Hippocampus",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197; Zhong S, et al. Decoding the development of the human hippocampus. Nature 577, 531-536 (2020). https://doi.org/10.1038/s41586-019-1917-5",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "cell types from the developing human hippocampus"
+      },
+      "versions": [
+        {
+          "version": "v1",
+          "path": "celltypist-developing-human-hippocampus/v1/celltypist-developing-human-hippocampus.json.gz",
+          "bytes": 376502,
+          "sha256": "b36d840798f11f0ee851fc42cedb8379627d732d48abb804cfb4641a55106dcc",
+          "counts": {
+            "types": 15,
+            "genes": 2670,
+            "cells": 30940
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-developing-human-organs",
+      "kind": "celltypist-model",
+      "title": "Developing_Human_Organs",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197; Yu Q, et al. Charting human development using a multi-endodermal organ atlas and organoid models. Cell 184, 3281-3298.e22 (2021). https://doi.org/10.1016/j.cell.2021.04.028",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "cell types of five endoderm-derived organs in developing humans from 7–21 post-conception weeks"
+      },
+      "versions": [
+        {
+          "version": "v1",
+          "path": "celltypist-developing-human-organs/v1/celltypist-developing-human-organs.json.gz",
+          "bytes": 429749,
+          "sha256": "78d3ef3d6643e271ac9ece632c235378559df2020f35d556c918ebcab5600f9b",
+          "counts": {
+            "types": 27,
+            "genes": 3451,
+            "cells": 155232
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-developing-human-thymus",
+      "kind": "celltypist-model",
+      "title": "Developing_Human_Thymus",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197; Park JE, et al. A cell atlas of human thymic development defines T cell repertoire formation. Science 367, eaay3224 (2020). https://doi.org/10.1126/science.aay3224",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "cell populations in embryonic, fetal, pediatric, and adult stages of the human thymus"
+      },
+      "versions": [
+        {
+          "version": "v1",
+          "path": "celltypist-developing-human-thymus/v1/celltypist-developing-human-thymus.json.gz",
+          "bytes": 2281337,
+          "sha256": "f1a8d4c78025720d7084923b8b2ef2722a2c23729cd428ca75b8dbfe9904af2b",
+          "counts": {
+            "types": 55,
+            "genes": 4930,
+            "cells": 255901
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-developing-mouse-brain",
+      "kind": "celltypist-model",
+      "title": "Developing_Mouse_Brain",
+      "organism": "mouse",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197; La Manno G, et al. Molecular architecture of the developing mouse brain. Nature 596, 92-96 (2021). https://doi.org/10.1038/s41586-021-03775-x",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "cell types from the embryonic mouse brain between gastrulation and birth"
+      },
+      "versions": [
+        {
+          "version": "v1",
+          "path": "celltypist-developing-mouse-brain/v1/celltypist-developing-mouse-brain.json.gz",
+          "bytes": 5121895,
+          "sha256": "bf1314aceef00951d5c7f67f7273b273cd857c8daa7527dab6661f536585f566",
+          "counts": {
+            "types": 174,
+            "genes": 7416,
+            "cells": 292495
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-developing-mouse-hippocampus",
+      "kind": "celltypist-model",
+      "title": "Developing_Mouse_Hippocampus",
+      "organism": "mouse",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197; Joglekar A, et al. A spatially resolved brain region- and cell type-specific isoform atlas of the postnatal mouse brain. Nat Commun 12, 463 (2021). https://doi.org/10.1038/s41467-020-20343-5",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "cell types from the mouse hippocampus at postnatal day 7"
+      },
+      "versions": [
+        {
+          "version": "v1",
+          "path": "celltypist-developing-mouse-hippocampus/v1/celltypist-developing-mouse-hippocampus.json.gz",
+          "bytes": 290123,
+          "sha256": "ad93f399885aefdff55c29f2808d61c92624350da7d74829374b1e0996ce2b56",
+          "counts": {
+            "types": 11,
+            "genes": 2666,
+            "cells": 6892
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-fetal-human-adrenalglands",
+      "kind": "celltypist-model",
+      "title": "Fetal_Human_AdrenalGlands",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197; Dong R, et al. Single-Cell Characterization of Malignant Phenotypes and Developmental Trajectories of Adrenal Neuroblastoma. Cancer Cell 38, 716-733.e6 (2020). https://doi.org/10.1016/j.ccell.2020.08.014",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "cell types of human fetal adrenal glands from 8 to 14 post-conceptional weeks"
+      },
+      "versions": [
+        {
+          "version": "v1",
+          "path": "celltypist-fetal-human-adrenalglands/v1/celltypist-fetal-human-adrenalglands.json.gz",
+          "bytes": 172960,
+          "sha256": "c159093b344518fb02fd8259805f0b05a2e9503387e2a50622d7c8b91e406c55",
+          "counts": {
+            "types": 9,
+            "genes": 1875,
+            "cells": 49209
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-fetal-human-pancreas",
+      "kind": "celltypist-model",
+      "title": "Fetal_Human_Pancreas",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197; Yu XX, et al. Sequential progenitor states mark the generation of pancreatic endocrine lineages in mice and humans. Cell Res 31, 886-903 (2021). https://doi.org/10.1038/s41422-021-00486-w",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "pancreatic cell types from human embryos at 9-19 weeks post conception"
+      },
+      "versions": [
+        {
+          "version": "v1",
+          "path": "celltypist-fetal-human-pancreas/v1/celltypist-fetal-human-pancreas.json.gz",
+          "bytes": 816174,
+          "sha256": "f88213aa810be4b8318e392eb1740643d94b773607c3fd9de733828859905b9c",
+          "counts": {
+            "types": 19,
+            "genes": 4712,
+            "cells": 4041
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-fetal-human-pituitary",
+      "kind": "celltypist-model",
+      "title": "Fetal_Human_Pituitary",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197; Zhang S, et al. Single-cell transcriptomics identifies divergent developmental lineage trajectories during human pituitary development. Nat Commun 11, 5275 (2020). https://doi.org/10.1038/s41467-020-19012-4",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "cell types of human fetal pituitaries from 7 to 25 weeks postfertilization"
+      },
+      "versions": [
+        {
+          "version": "v1",
+          "path": "celltypist-fetal-human-pituitary/v1/celltypist-fetal-human-pituitary.json.gz",
+          "bytes": 477736,
+          "sha256": "ce832f6b158c244eb8e74dedea2cb0c0ff0d2cc1f9b2fd1638418353788c9ee1",
+          "counts": {
+            "types": 14,
+            "genes": 3613,
+            "cells": 4113
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-fetal-human-retina",
+      "kind": "celltypist-model",
+      "title": "Fetal_Human_Retina",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197; Hu Y, et al. Dissecting the transcriptome landscape of the human fetal neural retina and retinal pigment epithelium by single-cell RNA-seq analysis. PLoS Biol 17, e3000365 (2019). https://doi.org/10.1371/journal.pbio.3000365",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "cell types from human fetal neural retina and retinal pigment epithelium"
+      },
+      "versions": [
+        {
+          "version": "v1",
+          "path": "celltypist-fetal-human-retina/v1/celltypist-fetal-human-retina.json.gz",
+          "bytes": 1210728,
+          "sha256": "7a94a4ceffabd46c53624af0215f748ed3d4580aa6a2f385eaa950b22eeed54b",
+          "counts": {
+            "types": 25,
+            "genes": 5482,
+            "cells": 2134
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-fetal-human-skin",
+      "kind": "celltypist-model",
+      "title": "Fetal_Human_Skin",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197; Reynolds G, et al. Developmental cell programs are co-opted in inflammatory skin disease. Science 371, eaba6500 (2021). https://doi.org/10.1126/science.aba6500",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "cell types from developing human fetal skin"
+      },
+      "versions": [
+        {
+          "version": "v1",
+          "path": "celltypist-fetal-human-skin/v1/celltypist-fetal-human-skin.json.gz",
+          "bytes": 347285,
+          "sha256": "77c474fd2dd9bf396b2c3e735348013abbfe0328c01661ae3c8a715e938a8c82",
+          "counts": {
+            "types": 14,
+            "genes": 2611,
+            "cells": 44298
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-healthy-adult-heart",
+      "kind": "celltypist-model",
+      "title": "Healthy_Adult_Heart",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197; Kanemaru K, et al. Spatially resolved multiomics of human cardiac niches. Nature 619, 801-810 (2023). https://doi.org/10.1038/s41586-023-06311-1",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "cell types from eight anatomical regions of the healthy adult human heart"
+      },
+      "versions": [
+        {
+          "version": "v1",
+          "path": "celltypist-healthy-adult-heart/v1/celltypist-healthy-adult-heart.json.gz",
+          "bytes": 1177353,
+          "sha256": "6f7c591b10f49eb7a81709b0cbd89e8c69ff82ffbe8362743401ce2b53471d5a",
+          "counts": {
+            "types": 75,
+            "genes": 3874,
+            "cells": 690558
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-healthy-covid19-pbmc",
+      "kind": "celltypist-model",
+      "title": "Healthy_COVID19_PBMC",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197; Stephenson E, et al. Single-cell multi-omics analysis of the immune response in COVID-19. Nat Med 27, 904-916 (2021). https://doi.org/10.1038/s41591-021-01329-2",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "peripheral blood mononuclear cell types from healthy and COVID-19 individuals"
+      },
+      "versions": [
+        {
+          "version": "v1",
+          "path": "celltypist-healthy-covid19-pbmc/v1/celltypist-healthy-covid19-pbmc.json.gz",
+          "bytes": 740373,
+          "sha256": "320d656a18197876f48568971af075af38df0872d3f0f3c8daf0948818ebf1df",
+          "counts": {
+            "types": 51,
+            "genes": 3443,
+            "cells": 647366
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-healthy-human-liver",
+      "kind": "celltypist-model",
+      "title": "Healthy_Human_Liver",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197; Guilliams M, et al. Spatial proteogenomics reveals distinct and evolutionarily conserved hepatic macrophage niches. Cell 185, 379-396.e38 (2022). https://doi.org/10.1016/j.cell.2021.12.018",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "cell types from scRNA-seq and snRNA-seq of the adult human liver"
+      },
+      "versions": [
+        {
+          "version": "v1",
+          "path": "celltypist-healthy-human-liver/v1/celltypist-healthy-human-liver.json.gz",
+          "bytes": 228932,
+          "sha256": "8048c11eeb18a753ed6a3ad80cf38870c97a0a42d04ccd8db5197669f7303278",
+          "counts": {
+            "types": 17,
+            "genes": 2691,
+            "cells": 167598
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-healthy-mouse-liver",
+      "kind": "celltypist-model",
+      "title": "Healthy_Mouse_Liver",
+      "organism": "mouse",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197; Guilliams M, et al. Spatial proteogenomics reveals distinct and evolutionarily conserved hepatic macrophage niches. Cell 185, 379-396.e38 (2022). https://doi.org/10.1016/j.cell.2021.12.018",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "cell types from scRNA-seq and snRNA-seq of the healthy murine liver"
+      },
+      "versions": [
+        {
+          "version": "v1",
+          "path": "celltypist-healthy-mouse-liver/v1/celltypist-healthy-mouse-liver.json.gz",
+          "bytes": 313018,
+          "sha256": "b3b3ae5a53cc82e1469376ce5b46236ad0c382368c2bb969654f3e16520248f5",
+          "counts": {
+            "types": 17,
+            "genes": 1988,
+            "cells": 148715
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-human-adultaged-hippocampus",
+      "kind": "celltypist-model",
+      "title": "Human_AdultAged_Hippocampus",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197; Zhou Y, et al. Molecular landscapes of human hippocampal immature neurons across lifespan. Nature 607, 527-533 (2022). https://doi.org/10.1038/s41586-022-04912-w",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "cell types from the hippocampus of adult and aged humans"
+      },
+      "versions": [
+        {
+          "version": "v1",
+          "path": "celltypist-human-adultaged-hippocampus/v1/celltypist-human-adultaged-hippocampus.json.gz",
+          "bytes": 351467,
+          "sha256": "46c4e877d049347cb66b8dc945939b275c9bd462897f7594cad0c16355dcb4dc",
+          "counts": {
+            "types": 15,
+            "genes": 2501,
+            "cells": 45858
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-human-colorectal-cancer",
+      "kind": "celltypist-model",
+      "title": "Human_Colorectal_Cancer",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197; Lee HO, et al. Lineage-dependent gene expression programs influence the immune landscape of colorectal cancer. Nat Genet 52, 594-603 (2020). https://doi.org/10.1038/s41588-020-0636-z",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "cell types of colon tissues from patients with colorectal cancer"
+      },
+      "versions": [
+        {
+          "version": "v1",
+          "path": "celltypist-human-colorectal-cancer/v1/celltypist-human-colorectal-cancer.json.gz",
+          "bytes": 678168,
+          "sha256": "5369ab941a12f1b87594b8ff0c408e9cb213e106f48fe6351cf33913f4bcde9a",
+          "counts": {
+            "types": 36,
+            "genes": 4301,
+            "cells": 63689
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-human-developmental-retina",
+      "kind": "celltypist-model",
+      "title": "Human_Developmental_Retina",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197; Sridhar A, et al. Single-Cell Transcriptomic Comparison of Human Fetal Retina, hPSC-Derived Retinal Organoids, and Long-Term Retinal Cultures. Cell Rep 30, 1644-1659.e4 (2020). https://doi.org/10.1016/j.celrep.2020.01.007",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "cell types from human fetal retina"
+      },
+      "versions": [
+        {
+          "version": "v1",
+          "path": "celltypist-human-developmental-retina/v1/celltypist-human-developmental-retina.json.gz",
+          "bytes": 334353,
+          "sha256": "26849a3ccfaf6197741e1844ee9e9fe57e70be1ec4ce23fcc27e40c194a08e04",
+          "counts": {
+            "types": 16,
+            "genes": 2243,
+            "cells": 36966
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-human-embryonic-yolksac",
+      "kind": "celltypist-model",
+      "title": "Human_Embryonic_YolkSac",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197; Goh I, et al. Yolk sac cell atlas reveals multiorgan functions during human early development. Science 381, eadd7564 (2023). https://doi.org/10.1126/science.add7564",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "cell types of the human yolk sac from 4-8 post-conception weeks"
+      },
+      "versions": [
+        {
+          "version": "v1",
+          "path": "celltypist-human-embryonic-yolksac/v1/celltypist-human-embryonic-yolksac.json.gz",
+          "bytes": 856410,
+          "sha256": "df56ea7b05109ce63bba3fa175d17c67961e91001c3cd9f31334c08c29c52911",
+          "counts": {
+            "types": 49,
+            "genes": 4142,
+            "cells": 169494
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-human-endometrium-atlas",
+      "kind": "celltypist-model",
+      "title": "Human_Endometrium_Atlas",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197; Marečková M, et al. An integrated single-cell reference atlas of the human endometrium. Nat Genet 56, 1925-1937 (2024). https://doi.org/10.1038/s41588-024-01873-w",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "endometrial cell types integrated from seven datasets across the menstrual cycle"
+      },
+      "versions": [
+        {
+          "version": "v1",
+          "path": "celltypist-human-endometrium-atlas/v1/celltypist-human-endometrium-atlas.json.gz",
+          "bytes": 584328,
+          "sha256": "cabdcc5b776dc601cf373d31e37cd585afbf0ac5bdaef25f6fb41f0c0ddd3429",
+          "counts": {
+            "types": 36,
+            "genes": 3736,
+            "cells": 313527
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-human-ipf-lung",
+      "kind": "celltypist-model",
+      "title": "Human_IPF_Lung",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197; Adams TS, et al. Single-cell RNA-seq reveals ectopic and aberrant lung-resident cell populations in idiopathic pulmonary fibrosis. Sci Adv 6, eaba1983 (2020). https://doi.org/10.1126/sciadv.aba1983",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "cell types from idiopathic pulmonary fibrosis, chronic obstructive pulmonary disease, and healthy lungs of adult humans"
+      },
+      "versions": [
+        {
+          "version": "v1",
+          "path": "celltypist-human-ipf-lung/v1/celltypist-human-ipf-lung.json.gz",
+          "bytes": 690151,
+          "sha256": "1659b44fda478c5871dbfa3ea2de43743021343903cb2087628399dc35f240c1",
+          "counts": {
+            "types": 38,
+            "genes": 4182,
+            "cells": 307650
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-human-longitudinal-hippocampus",
+      "kind": "celltypist-model",
+      "title": "Human_Longitudinal_Hippocampus",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197; Ayhan F, et al. Resolving cellular and molecular diversity along the hippocampal anterior-to-posterior axis in humans. Neuron 109, 2091-2105.e6 (2021). https://doi.org/10.1016/j.neuron.2021.05.003",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "cell types from the adult human anterior and posterior hippocampus"
+      },
+      "versions": [
+        {
+          "version": "v1",
+          "path": "celltypist-human-longitudinal-hippocampus/v1/celltypist-human-longitudinal-hippocampus.json.gz",
+          "bytes": 307151,
+          "sha256": "931eff1e58d863aef5856f62f3dc27d3b63d360c0b6baec4b28d9b7c2b7c6e75",
+          "counts": {
+            "types": 24,
+            "genes": 2684,
+            "cells": 129905
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-human-lung-atlas",
+      "kind": "celltypist-model",
+      "title": "Human_Lung_Atlas",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197; Sikkema L, et al. An integrated cell atlas of the lung in health and disease. Nat Med 29, 1563-1577 (2023). https://doi.org/10.1038/s41591-023-02327-2",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "integrated Human Lung Cell Atlas (HLCA) combining multiple datasets of the healthy respiratory system"
+      },
+      "versions": [
+        {
+          "version": "v2",
+          "path": "celltypist-human-lung-atlas/v2/celltypist-human-lung-atlas.json.gz",
+          "bytes": 1248683,
+          "sha256": "c63b579b688885450a42e50e403a6445813d0b6989ac560dae6a29d532300d64",
+          "counts": {
+            "types": 61,
+            "genes": 5017,
+            "cells": 584944
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-human-pf-lung",
+      "kind": "celltypist-model",
+      "title": "Human_PF_Lung",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197; Habermann AC, et al. Single-cell RNA sequencing reveals profibrotic roles of distinct epithelial and mesenchymal lineages in pulmonary fibrosis. Sci Adv 6, eaba1972 (2020). https://doi.org/10.1126/sciadv.aba1972",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "cell types from different forms of pulmonary fibrosis lungs of adult humans"
+      },
+      "versions": [
+        {
+          "version": "v1",
+          "path": "celltypist-human-pf-lung/v1/celltypist-human-pf-lung.json.gz",
+          "bytes": 541205,
+          "sha256": "6841ffbd4af1aa37e76295578595cd38ce78db566e546abe5e49e2adab051299",
+          "counts": {
+            "types": 31,
+            "genes": 3909,
+            "cells": 114396
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-human-placenta-decidua",
+      "kind": "celltypist-model",
+      "title": "Human_Placenta_Decidua",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197; Vento-Tormo R, et al. Single-cell reconstruction of the early maternal–fetal interface in humans. Nature 563, 347-353 (2018). https://doi.org/10.1038/s41586-018-0698-6",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "cell types from first-trimester human placentas with matched maternal blood and decidua"
+      },
+      "versions": [
+        {
+          "version": "v1",
+          "path": "celltypist-human-placenta-decidua/v1/celltypist-human-placenta-decidua.json.gz",
+          "bytes": 604672,
+          "sha256": "4e05800bd14309db8010be2b54be846d54b9be52b80dddc4f9d2924d85574208",
+          "counts": {
+            "types": 32,
+            "genes": 4251,
+            "cells": 70325
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-lethal-covid19-lung",
+      "kind": "celltypist-model",
+      "title": "Lethal_COVID19_Lung",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197; Melms JC, et al. A molecular single-cell lung atlas of lethal COVID-19. Nature 595, 114-119 (2021). https://doi.org/10.1038/s41586-021-03569-1",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "cell types from the lungs of individuals who died of COVID-19 and control individuals"
+      },
+      "versions": [
+        {
+          "version": "v1",
+          "path": "celltypist-lethal-covid19-lung/v1/celltypist-lethal-covid19-lung.json.gz",
+          "bytes": 705761,
+          "sha256": "c1105aee279a621cf29dd889621ec7582ef0fea9a8bbca89d834a118b1400e2d",
+          "counts": {
+            "types": 41,
+            "genes": 3910,
+            "cells": 116313
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-mouse-dendritic-subtypes",
+      "kind": "celltypist-model",
+      "title": "Mouse_Dendritic_Subtypes",
+      "organism": "mouse",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197; Baber RW, et al. Ontogenetic Diversification of Type 2 Conventional Dendritic Cells in the Bone Marrow: A Central Logic for Peripheral Immunity. Immunol Rev 336, e70077 (2025). https://doi.org/10.1111/imr.70077",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "dendritic cell subtypes integrated from 9 datasets across murine spleen, bone marrow, blood, and lung tissue"
+      },
+      "versions": [
+        {
+          "version": "v1",
+          "path": "celltypist-mouse-dendritic-subtypes/v1/celltypist-mouse-dendritic-subtypes.json.gz",
+          "bytes": 278947,
+          "sha256": "efa49d7aed39d23c37008f7d3c49be813108cd4b758b105a1de20066dcda2efe",
+          "counts": {
+            "types": 10,
+            "genes": 2787,
+            "cells": 32176
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-mouse-dentate-gyrus",
+      "kind": "celltypist-model",
+      "title": "Mouse_Dentate_Gyrus",
+      "organism": "mouse",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197; Hochgerner H, Zeisel A, Lönnerberg P, Linnarsson S. Conserved properties of dentate gyrus neurogenesis across postnatal development revealed by single-cell RNA sequencing. Nat Neurosci 21, 290-299 (2018). https://doi.org/10.1038/s41593-017-0056-2",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "cell types from the dentate gyrus in perinatal, juvenile, and adult mice"
+      },
+      "versions": [
+        {
+          "version": "v1",
+          "path": "celltypist-mouse-dentate-gyrus/v1/celltypist-mouse-dentate-gyrus.json.gz",
+          "bytes": 873309,
+          "sha256": "3c702f124043bfd57159248398f062d880098444f98fb68c6cdabe6f96035a85",
+          "counts": {
+            "types": 24,
+            "genes": 4108,
+            "cells": 24185
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-mouse-isocortex-hippocampus",
+      "kind": "celltypist-model",
+      "title": "Mouse_Isocortex_Hippocampus",
+      "organism": "mouse",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197; Yao Z, et al. A taxonomy of transcriptomic cell types across the isocortex and hippocampal formation. Cell 184, 3222-3241.e26 (2021). https://doi.org/10.1016/j.cell.2021.04.021",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "cell types from the adult mouse isocortex (neocortex) and hippocampal formation"
+      },
+      "versions": [
+        {
+          "version": "v1",
+          "path": "celltypist-mouse-isocortex-hippocampus/v1/celltypist-mouse-isocortex-hippocampus.json.gz",
+          "bytes": 594976,
+          "sha256": "b29a48fc3ea6ed7e9fee77b79c40a7186193f26644aa1cea2a3ec45a99b7e68d",
+          "counts": {
+            "types": 42,
+            "genes": 3383,
+            "cells": 755491
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-mouse-postnatal-dentategyrus",
+      "kind": "celltypist-model",
+      "title": "Mouse_Postnatal_DentateGyrus",
+      "organism": "mouse",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197; Hochgerner H, Zeisel A, Lönnerberg P, Linnarsson S. Conserved properties of dentate gyrus neurogenesis across postnatal development revealed by single-cell RNA sequencing. Nat Neurosci 21, 290-299 (2018). https://doi.org/10.1038/s41593-017-0056-2",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "cell types from the mouse dentate gyrus in postnatal days 12-35"
+      },
+      "versions": [
+        {
+          "version": "v1",
+          "path": "celltypist-mouse-postnatal-dentategyrus/v1/celltypist-mouse-postnatal-dentategyrus.json.gz",
+          "bytes": 980243,
+          "sha256": "8185f925b3e67424671501112ab2ec4a0bcd844a3ed324d90da8352ff8e98f3f",
+          "counts": {
+            "types": 22,
+            "genes": 4995,
+            "cells": 5454
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-mouse-whole-brain",
+      "kind": "celltypist-model",
+      "title": "Mouse_Whole_Brain",
+      "organism": "mouse",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197; Yao Z, et al. A high-resolution transcriptomic and spatial atlas of cell types in the whole mouse brain. Nature 624, 317-332 (2023). https://doi.org/10.1038/s41586-023-06812-z",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "cell types from the whole adult mouse brain"
+      },
+      "versions": [
+        {
+          "version": "v1",
+          "path": "celltypist-mouse-whole-brain/v1/celltypist-mouse-whole-brain.json.gz",
+          "bytes": 7040197,
+          "sha256": "346b5f659907077aacd9a996cb1a7b9c9131d571be366d2f555ba7782058f5fe",
+          "counts": {
+            "types": 334,
+            "genes": 5596,
+            "cells": 652243
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-nuclei-human-innerear",
+      "kind": "celltypist-model",
+      "title": "Nuclei_Human_InnerEar",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197; van der Valk WH, et al. A single-cell level comparison of human inner ear organoids with the human cochlea and vestibular organs. Cell Rep 42, 112623 (2023). https://doi.org/10.1016/j.celrep.2023.112623",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "cell types from human inner ear at fetal age weeks 7.5 and 9.2 as well as adult"
+      },
+      "versions": [
+        {
+          "version": "v1",
+          "path": "celltypist-nuclei-human-innerear/v1/celltypist-nuclei-human-innerear.json.gz",
+          "bytes": 592964,
+          "sha256": "bf3fd35fe32a0c62140776944f023141e926b14dade98098decff12cda5c11f3",
+          "counts": {
+            "types": 18,
+            "genes": 3609,
+            "cells": 15399
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-nuclei-lung-airway",
+      "kind": "celltypist-model",
+      "title": "Nuclei_Lung_Airway",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197; Madissoon E, et al. A spatial multi-omics atlas of the human lung reveals a novel immune cell survival niche. bioRxiv 2021.11.26.470108 (2021). https://doi.org/10.1101/2021.11.26.470108",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "cell populations from snRNA-seq of five locations of the human lungs and airways"
+      },
+      "versions": [
+        {
+          "version": "v4",
+          "path": "celltypist-nuclei-lung-airway/v4/celltypist-nuclei-lung-airway.json.gz",
+          "bytes": 1887601,
+          "sha256": "515778b9550a3de7cc6e9390109b31465b51b8d4dc2b80b3d0eff65671d5e6a0",
+          "counts": {
+            "types": 78,
+            "genes": 5883,
+            "cells": 63768
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-paediatricadult-covid19-airway",
+      "kind": "celltypist-model",
+      "title": "PaediatricAdult_COVID19_Airway",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197; Yoshida M, et al. Local and systemic responses to SARS-CoV-2 infection in children and adults. Nature 602, 321-327 (2022). https://doi.org/10.1038/s41586-021-04345-x",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "cell types in the airway of paediatric and adult patients with COVID-19 and healthy controls"
+      },
+      "versions": [
+        {
+          "version": "v1",
+          "path": "celltypist-paediatricadult-covid19-airway/v1/celltypist-paediatricadult-covid19-airway.json.gz",
+          "bytes": 902882,
+          "sha256": "a20aa02f9e3bae133935965441731761a0bb40e3560f552b20d3710e2e1d3576",
+          "counts": {
+            "types": 59,
+            "genes": 3667,
+            "cells": 236977
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-paediatricadult-covid19-pbmc",
+      "kind": "celltypist-model",
+      "title": "PaediatricAdult_COVID19_PBMC",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197; Yoshida M, et al. Local and systemic responses to SARS-CoV-2 infection in children and adults. Nature 602, 321-327 (2022). https://doi.org/10.1038/s41586-021-04345-x",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "peripheral blood mononuclear cell types of paediatric and adult patients with COVID-19 and healthy controls"
+      },
+      "versions": [
+        {
+          "version": "v1",
+          "path": "celltypist-paediatricadult-covid19-pbmc/v1/celltypist-paediatricadult-covid19-pbmc.json.gz",
+          "bytes": 416221,
+          "sha256": "bc9d8890c201325944e208c43776f723a0faa0c54fd603810374481994b898f9",
+          "counts": {
+            "types": 42,
+            "genes": 2298,
+            "cells": 422220
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-pan-fetal-human",
+      "kind": "celltypist-model",
+      "title": "Pan_Fetal_Human",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197; Suo C, et al. Mapping the developing human immune system across organs. Science 376, eabo0510 (2022). https://doi.org/10.1126/science.abo0510",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "stromal and immune populations from the human fetus"
+      },
+      "versions": [
+        {
+          "version": "v2",
+          "path": "celltypist-pan-fetal-human/v2/celltypist-pan-fetal-human.json.gz",
+          "bytes": 3823902,
+          "sha256": "47c6b8db9a16c4c0f45d5b40681fa104efedd580bc864e16928a9fc7e3134c22",
+          "counts": {
+            "types": 138,
+            "genes": 7204,
+            "cells": 908178
+          }
+        }
+      ]
+    },
+    {
+      "id": "celltypist-thymus-allograft-pbmc",
+      "kind": "celltypist-model",
+      "title": "Thymus_Allograft_PBMC",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-NC-ND-4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "holder": "Genome Research Limited"
+      },
+      "citation": {
+        "text": "Domínguez Conde C, et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197; CellTypist's list names no source for this model yet (\"TBD\"). https://www.celltypist.org/models",
+        "url": "https://doi.org/10.1126/science.abl5197"
+      },
+      "source": "https://www.celltypist.org/models",
+      "facts": {
+        "about": "cell types from cultured, transplanted and control thymus tissue, patient-derived longitudinal PBMC, and control PBMC"
+      },
+      "versions": [
+        {
+          "version": "v1",
+          "path": "celltypist-thymus-allograft-pbmc/v1/celltypist-thymus-allograft-pbmc.json.gz",
+          "bytes": 2981637,
+          "sha256": "28e52b1d0b6f24ed72cf532914e2e9553083a894f3247cfefb1cb7c3d7e2c53b",
+          "counts": {
+            "types": 82,
+            "genes": 4384,
+            "cells": 1059138
+          }
+        }
+      ]
+    },
+    {
+      "id": "ihbca-reed",
+      "kind": "celltypist-model",
+      "title": "iHBCA breast (Reed)",
+      "organism": "human",
+      "genes": "ensembl",
+      "license": {
+        "name": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "citation": {
+        "text": "Reed AD. Human breast cell atlas - single cell RNA cell type annotation/integration models and singularity. Zenodo (2024). https://doi.org/10.5281/zenodo.13735853; Reed AD, et al. A single-cell atlas enables mapping of homeostatic cellular shifts in the adult human breast. Nat Genet 56, 652-662 (2024). https://doi.org/10.1038/s41588-024-01688-9",
+        "url": "https://doi.org/10.5281/zenodo.13735853"
+      },
+      "source": "https://zenodo.org/records/13735853",
+      "facts": {
+        "about": "cell types of the adult human breast as Reed et al. name them, from the integrated Human Breast Cell Atlas"
+      },
+      "versions": [
+        {
+          "version": "2024-03-28",
+          "path": "ihbca-reed/2024-03-28/ihbca-reed.json.gz",
+          "bytes": 836995,
+          "sha256": "73036d8c4461bff5481b634e4329fa872631b75c4be83304c4a1d6f78158a286",
+          "counts": {
+            "types": 44,
+            "genes": 4388,
+            "cells": 67964
+          }
+        }
+      ]
+    },
+    {
+      "id": "ihbca-kumar",
+      "kind": "celltypist-model",
+      "title": "iHBCA breast (Kumar)",
+      "organism": "human",
+      "genes": "ensembl",
+      "license": {
+        "name": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "citation": {
+        "text": "Reed AD. Human breast cell atlas - single cell RNA cell type annotation/integration models and singularity. Zenodo (2024). https://doi.org/10.5281/zenodo.13735853; Reed AD, et al. A single-cell atlas enables mapping of homeostatic cellular shifts in the adult human breast. Nat Genet 56, 652-662 (2024). https://doi.org/10.1038/s41588-024-01688-9; Kumar T, et al. A spatially resolved single-cell genomic atlas of the adult human breast. Nature 620, 181-191 (2023). https://doi.org/10.1038/s41586-023-06252-9",
+        "url": "https://doi.org/10.5281/zenodo.13735853"
+      },
+      "source": "https://zenodo.org/records/13735853",
+      "facts": {
+        "about": "cell types of the adult human breast as Kumar et al. name them, from the integrated Human Breast Cell Atlas"
+      },
+      "versions": [
+        {
+          "version": "2024-03-28",
+          "path": "ihbca-kumar/2024-03-28/ihbca-kumar.json.gz",
+          "bytes": 1153976,
+          "sha256": "5bbd44bc18a9fd7a2a7f9fbb531e8951fde2d1cbb8c7710f28314341c591f2ed",
+          "counts": {
+            "types": 58,
+            "genes": 4713,
+            "cells": 87371
+          }
+        }
+      ]
+    },
+    {
+      "id": "ihbca-gray",
+      "kind": "celltypist-model",
+      "title": "iHBCA breast (Gray)",
+      "organism": "human",
+      "genes": "ensembl",
+      "license": {
+        "name": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "citation": {
+        "text": "Reed AD. Human breast cell atlas - single cell RNA cell type annotation/integration models and singularity. Zenodo (2024). https://doi.org/10.5281/zenodo.13735853; Reed AD, et al. A single-cell atlas enables mapping of homeostatic cellular shifts in the adult human breast. Nat Genet 56, 652-662 (2024). https://doi.org/10.1038/s41588-024-01688-9; Gray GK, et al. A human breast atlas integrating single-cell proteomics and transcriptomics. Dev Cell 57, 1400-1420.e7 (2022). https://doi.org/10.1016/j.devcel.2022.05.003",
+        "url": "https://doi.org/10.5281/zenodo.13735853"
+      },
+      "source": "https://zenodo.org/records/13735853",
+      "facts": {
+        "about": "cell types of the adult human breast as Gray et al. name them, from the integrated Human Breast Cell Atlas"
+      },
+      "versions": [
+        {
+          "version": "2024-03-28",
+          "path": "ihbca-gray/2024-03-28/ihbca-gray.json.gz",
+          "bytes": 580129,
+          "sha256": "ca59bd9e3ea21720f81efaaedbdc85c57a2ef21c93ac0afbb8da7983b4ee6f96",
+          "counts": {
+            "types": 20,
+            "genes": 3206,
+            "cells": 23078
+          }
+        }
+      ]
+    },
+    {
+      "id": "ihbca-nee",
+      "kind": "celltypist-model",
+      "title": "iHBCA breast (Nee)",
+      "organism": "human",
+      "genes": "ensembl",
+      "license": {
+        "name": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "citation": {
+        "text": "Reed AD. Human breast cell atlas - single cell RNA cell type annotation/integration models and singularity. Zenodo (2024). https://doi.org/10.5281/zenodo.13735853; Reed AD, et al. A single-cell atlas enables mapping of homeostatic cellular shifts in the adult human breast. Nat Genet 56, 652-662 (2024). https://doi.org/10.1038/s41588-024-01688-9; Nee K, et al. Preneoplastic stromal cells promote BRCA1-mediated breast tumorigenesis. Nat Genet 55, 595-606 (2023). https://doi.org/10.1038/s41588-023-01298-x",
+        "url": "https://doi.org/10.5281/zenodo.13735853"
+      },
+      "source": "https://zenodo.org/records/13735853",
+      "facts": {
+        "about": "cell types of the adult human breast as Nee et al. name them, from the integrated Human Breast Cell Atlas"
+      },
+      "versions": [
+        {
+          "version": "2024-03-28",
+          "path": "ihbca-nee/2024-03-28/ihbca-nee.json.gz",
+          "bytes": 250166,
+          "sha256": "76b7a12041418702cef58f582a37c3e9ad42b654ced2df2b62057590cfbfb6d7",
+          "counts": {
+            "types": 12,
+            "genes": 2141,
+            "cells": 22767
+          }
+        }
+      ]
+    },
+    {
+      "id": "ihbca-murrow",
+      "kind": "celltypist-model",
+      "title": "iHBCA breast (Murrow)",
+      "organism": "human",
+      "genes": "ensembl",
+      "license": {
+        "name": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "citation": {
+        "text": "Reed AD. Human breast cell atlas - single cell RNA cell type annotation/integration models and singularity. Zenodo (2024). https://doi.org/10.5281/zenodo.13735853; Reed AD, et al. A single-cell atlas enables mapping of homeostatic cellular shifts in the adult human breast. Nat Genet 56, 652-662 (2024). https://doi.org/10.1038/s41588-024-01688-9; Murrow LM, et al. Mapping hormone-regulated cell-cell interaction networks in the human breast at single-cell resolution. Cell Syst 13, 644-664.e8 (2022). https://doi.org/10.1016/j.cels.2022.06.005",
+        "url": "https://doi.org/10.5281/zenodo.13735853"
+      },
+      "source": "https://zenodo.org/records/13735853",
+      "facts": {
+        "about": "cell types of the adult human breast as Murrow et al. name them, from the integrated Human Breast Cell Atlas"
+      },
+      "versions": [
+        {
+          "version": "2024-03-28",
+          "path": "ihbca-murrow/2024-03-28/ihbca-murrow.json.gz",
+          "bytes": 189311,
+          "sha256": "fbe20fcd442f76519574c89e924c420541b25666c12dcfda85a8d38ce1196d31",
+          "counts": {
+            "types": 9,
+            "genes": 2042,
+            "cells": 15053
+          }
+        }
+      ]
+    },
+    {
+      "id": "ihbca-twigger",
+      "kind": "celltypist-model",
+      "title": "iHBCA breast (Twigger)",
+      "organism": "human",
+      "genes": "ensembl",
+      "license": {
+        "name": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "citation": {
+        "text": "Reed AD. Human breast cell atlas - single cell RNA cell type annotation/integration models and singularity. Zenodo (2024). https://doi.org/10.5281/zenodo.13735853; Reed AD, et al. A single-cell atlas enables mapping of homeostatic cellular shifts in the adult human breast. Nat Genet 56, 652-662 (2024). https://doi.org/10.1038/s41588-024-01688-9; Twigger AJ, et al. Transcriptional changes in the mammary gland during lactation revealed by single cell sequencing of cells from human milk. Nat Commun 13, 562 (2022). https://doi.org/10.1038/s41467-021-27895-0",
+        "url": "https://doi.org/10.5281/zenodo.13735853"
+      },
+      "source": "https://zenodo.org/records/13735853",
+      "facts": {
+        "about": "cell types of the adult human breast as Twigger et al. name them, from the integrated Human Breast Cell Atlas"
+      },
+      "versions": [
+        {
+          "version": "2024-03-28",
+          "path": "ihbca-twigger/2024-03-28/ihbca-twigger.json.gz",
+          "bytes": 195569,
+          "sha256": "0861ed831f90013cdcd8a6673f82bf729f42ce5b237139a41ea6697666c341f7",
+          "counts": {
+            "types": 9,
+            "genes": 2112,
+            "cells": 18000
+          }
+        }
+      ]
+    },
+    {
+      "id": "ihbca-pal",
+      "kind": "celltypist-model",
+      "title": "iHBCA breast (Pal)",
+      "organism": "human",
+      "genes": "ensembl",
+      "license": {
+        "name": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "citation": {
+        "text": "Reed AD. Human breast cell atlas - single cell RNA cell type annotation/integration models and singularity. Zenodo (2024). https://doi.org/10.5281/zenodo.13735853; Reed AD, et al. A single-cell atlas enables mapping of homeostatic cellular shifts in the adult human breast. Nat Genet 56, 652-662 (2024). https://doi.org/10.1038/s41588-024-01688-9; Pal B, et al. A single-cell RNA expression atlas of normal, preneoplastic and tumorigenic states in the human breast. EMBO J 40, e107333 (2021). https://doi.org/10.15252/embj.2020107333",
+        "url": "https://doi.org/10.5281/zenodo.13735853"
+      },
+      "source": "https://zenodo.org/records/13735853",
+      "facts": {
+        "about": "cell types of the adult human breast as Pal et al. name them, from the integrated Human Breast Cell Atlas"
+      },
+      "versions": [
+        {
+          "version": "2024-03-28",
+          "path": "ihbca-pal/2024-03-28/ihbca-pal.json.gz",
+          "bytes": 95993,
+          "sha256": "87a69ebfaff52c3ef699424189902546e8894ccded051dcd13742292c688d697",
+          "counts": {
+            "types": 6,
+            "genes": 1396,
+            "cells": 10817
+          }
+        }
+      ]
+    },
+    {
+      "id": "bts-developing-brain",
+      "kind": "celltypist-model",
+      "title": "BTS developing brain",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "citation": {
+        "text": "Kim S, Lee J. Brain Transcriptome Single-cell (BTS) Atlas: Anndata, Seurat Object, CellTypist model, and Disorder Risk Geneplot. Version 1.0.1. Zenodo (2024). https://doi.org/10.5281/zenodo.14177002; Kim S, et al. An integrative single-cell atlas for exploring the cellular and temporal specificity of genes related to neurological disorders during human brain development. Exp Mol Med 56, 2271-2282 (2024). https://doi.org/10.1038/s12276-024-01328-6",
+        "url": "https://doi.org/10.5281/zenodo.14177002"
+      },
+      "source": "https://zenodo.org/records/14177002",
+      "facts": {
+        "about": "the 41 clusters of the developing human brain, called C0 to C40: their paper says what each is"
+      },
+      "versions": [
+        {
+          "version": "1.0.1",
+          "path": "bts-developing-brain/1.0.1/bts-developing-brain.json.gz",
+          "bytes": 297577,
+          "sha256": "6ec13d29db4c698a965727f9c05c7eb51fc0ed023b1fc029dc552135bd424f45",
+          "counts": {
+            "types": 41,
+            "genes": 1650,
+            "cells": 393060
+          }
+        }
+      ]
+    },
+    {
+      "id": "maer-alveoli",
+      "kind": "celltypist-model",
+      "title": "Alveolar epithelium (MAER)",
+      "organism": "mouse",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "citation": {
+        "text": "Pohang University of Science and Technology, Cho S. AT2-MHC2. Zenodo (2026). https://doi.org/10.5281/zenodo.24066916",
+        "url": "https://doi.org/10.5281/zenodo.24066916"
+      },
+      "source": "https://zenodo.org/records/24066916",
+      "facts": {
+        "about": "epithelial cells of the mouse lung's alveoli, from type 2 to type 1 cells and between"
+      },
+      "versions": [
+        {
+          "version": "2026-11-09",
+          "path": "maer-alveoli/2026-11-09/maer-alveoli.json.gz",
+          "bytes": 129832,
+          "sha256": "82c51807f7ecfb4658822a40e82dcf4f519349c026cb00190b1e07b2ec62f5ab",
+          "counts": {
+            "types": 8,
+            "genes": 1540,
+            "cells": 30039
+          }
+        }
+      ]
+    },
+    {
+      "id": "gene-names-human",
+      "kind": "gene-names",
+      "title": "Gene names",
+      "organism": "human",
+      "genes": "ensembl",
+      "license": {
+        "name": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "parts": [
+          {
+            "name": "HGNC",
+            "license": "CC0-1.0",
+            "url": "https://www.genenames.org/about/license/"
+          },
+          {
+            "name": "Ensembl release 109",
+            "license": "No restrictions",
+            "url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+          }
+        ]
+      },
+      "citation": {
+        "text": "Seal RL, et al. Genenames.org: the HGNC and PGNC resources in 2026. Nucleic Acids Res 54, D1098-D1107 (2026). https://doi.org/10.1093/nar/gkaf1229; Martin FJ, et al. Ensembl 2023. Nucleic Acids Res 51, D933-D941 (2023); release 109. https://doi.org/10.1093/nar/gkac958",
+        "url": "https://doi.org/10.1093/nar/gkaf1229"
+      },
+      "source": "https://www.genenames.org/download/",
+      "versions": [
+        {
+          "version": "2026-12-01",
+          "path": "gene-names-human/2026-12-01/gene-names-human.tsv.gz",
+          "bytes": 392996,
+          "sha256": "1456a280de156af914a3bb90f72e389cb3d727ca4463814265b804ea75ae4643",
+          "counts": {
+            "genes": 49573,
+            "former": 14530
+          }
+        }
+      ]
+    },
+    {
+      "id": "gene-names-mouse",
+      "kind": "gene-names",
+      "title": "Gene names",
+      "organism": "mouse",
+      "genes": "ensembl",
+      "license": {
+        "name": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "parts": [
+          {
+            "name": "Mouse Genome Informatics (MGI)",
+            "license": "CC-BY-4.0",
+            "url": "https://www.informatics.jax.org/mgihome/other/copyright.shtml"
+          },
+          {
+            "name": "Ensembl release 109",
+            "license": "No restrictions",
+            "url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+          }
+        ]
+      },
+      "citation": {
+        "text": "Baldarelli RM, et al. Mouse Genome Informatics: an integrated knowledgebase system for the laboratory mouse. Genetics 227, iyae031 (2024); reports of 2026-12-21. https://doi.org/10.1093/genetics/iyae031; Martin FJ, et al. Ensembl 2023. Nucleic Acids Res 51, D933-D941 (2023); release 109. https://doi.org/10.1093/nar/gkac958",
+        "url": "https://doi.org/10.1093/genetics/iyae031"
+      },
+      "source": "https://www.informatics.jax.org/downloads/reports/index.html",
+      "versions": [
+        {
+          "version": "2026-12-21",
+          "path": "gene-names-mouse/2026-12-21/gene-names-mouse.tsv.gz",
+          "bytes": 728289,
+          "sha256": "082feb634bc97390ff35a303ece7d1e0e99dcbd36cfd8930297c141a93aa42a3",
+          "counts": {
+            "genes": 78239,
+            "former": 51645
+          }
+        }
+      ]
+    },
+    {
+      "id": "gene-aliases-human",
+      "kind": "gene-aliases",
+      "title": "Common names of genes",
+      "organism": "human",
+      "genes": "symbol",
+      "license": {
+        "name": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "citation": {
+        "text": "Seal RL, et al. Genenames.org: the HGNC and PGNC resources in 2026. Nucleic Acids Res 54, D1098-D1107 (2026). https://doi.org/10.1093/nar/gkaf1229",
+        "url": "https://doi.org/10.1093/nar/gkaf1229"
+      },
+      "source": "https://www.genenames.org/download/",
+      "versions": [
+        {
+          "version": "2026-12-01",
+          "path": "gene-aliases-human/2026-12-01/gene-aliases-human.tsv.gz",
+          "bytes": 576742,
+          "sha256": "ff18078e69fbd2c904c08c9cb9fa5f3c4da9d33dc3a6f4c89ab4bdf312054be2",
+          "counts": {
+            "genes": 27595,
+            "aliases": 68099
+          }
+        }
+      ]
+    },
+    {
+      "id": "gene-aliases-mouse",
+      "kind": "gene-aliases",
+      "title": "Common names of genes",
+      "organism": "mouse",
+      "genes": "symbol",
+      "license": {
+        "name": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "citation": {
+        "text": "Baldarelli RM, et al. Mouse Genome Informatics: an integrated knowledgebase system for the laboratory mouse. Genetics 227, iyae031 (2024); reports of 2026-12-21. https://doi.org/10.1093/genetics/iyae031",
+        "url": "https://doi.org/10.1093/genetics/iyae031"
+      },
+      "source": "https://www.informatics.jax.org/downloads/reports/index.html",
+      "versions": [
+        {
+          "version": "2026-12-21",
+          "path": "gene-aliases-mouse/2026-12-21/gene-aliases-mouse.tsv.gz",
+          "bytes": 482696,
+          "sha256": "7089bc6d6fdabf80780973b448a725b8b462588af1cc958e988b6ac2f25e37c8",
+          "counts": {
+            "genes": 26833,
+            "aliases": 51114
+          }
+        }
+      ]
+    },
+    {
+      "id": "gene-positions-human",
+      "kind": "gene-positions",
+      "title": "Gene positions",
+      "organism": "human",
+      "genes": "ensembl",
+      "license": {
+        "name": "No restrictions",
+        "url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+      },
+      "citation": {
+        "text": "Martin FJ, et al. Ensembl 2023. Nucleic Acids Res 51, D933-D941 (2023); release 109. https://doi.org/10.1093/nar/gkac958",
+        "url": "https://doi.org/10.1093/nar/gkac958"
+      },
+      "source": "https://ftp.ensembl.org/pub/release-109/",
+      "versions": [
+        {
+          "version": "GRCh38.109",
+          "path": "gene-positions-human/GRCh38.109/gene-positions-human.tsv.gz",
+          "bytes": 988648,
+          "sha256": "d32414881a245c15f521c1ace7c319ce55a2c26e7b009b39e81184614a08c6ad",
+          "counts": {
+            "genes": 62619,
+            "chromosomes": 24,
+            "arms": 46
+          }
+        }
+      ]
+    },
+    {
+      "id": "gene-positions-mouse",
+      "kind": "gene-positions",
+      "title": "Gene positions",
+      "organism": "mouse",
+      "genes": "ensembl",
+      "license": {
+        "name": "No restrictions",
+        "url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+      },
+      "citation": {
+        "text": "Martin FJ, et al. Ensembl 2023. Nucleic Acids Res 51, D933-D941 (2023); release 109. https://doi.org/10.1093/nar/gkac958",
+        "url": "https://doi.org/10.1093/nar/gkac958"
+      },
+      "source": "https://ftp.ensembl.org/pub/release-109/",
+      "versions": [
+        {
+          "version": "GRCm39.109",
+          "path": "gene-positions-mouse/GRCm39.109/gene-positions-mouse.tsv.gz",
+          "bytes": 947436,
+          "sha256": "1ab39846d605558cbb59a4da3b24482dd96052ba246917b57bd3b883517f1b41",
+          "counts": {
+            "genes": 56916,
+            "chromosomes": 21,
+            "arms": 21
+          }
+        }
+      ]
+    },
+    {
+      "id": "orthologs-human-mouse",
+      "kind": "orthologs",
+      "title": "Orthologs (HCOP)",
+      "organism": "human-mouse",
+      "genes": "symbol",
+      "license": {
+        "name": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "citation": {
+        "text": "Yates B, Gray KA, Jones TEM, Bruford EA. Updates to HCOP: the HGNC comparison of orthology predictions tool. Brief Bioinform 22, bbab155 (2021). https://doi.org/10.1093/bib/bbab155; Seal RL, et al. Genenames.org: the HGNC and PGNC resources in 2026. Nucleic Acids Res 54, D1098-D1107 (2026). https://doi.org/10.1093/nar/gkaf1229",
+        "url": "https://doi.org/10.1093/bib/bbab155"
+      },
+      "source": "https://www.genenames.org/tools/hcop/",
+      "versions": [
+        {
+          "version": "2026-10-01",
+          "path": "orthologs-human-mouse/2026-10-01/orthologs-human-mouse.tsv.gz",
+          "bytes": 285357,
+          "sha256": "84bcbbb2f55e2adec460a51b64e71807eec32a946175439aea0b88adfc1941aa",
+          "counts": {
+            "pairs": 21880,
+            "human": 18353,
+            "mouse": 19039
+          }
+        }
+      ]
+    }
+  ]
+}

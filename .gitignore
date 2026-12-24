@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.pyc
+
+# What scripts/build.py downloads: each source's address and digest are in sources/
+/.downloads/
+
+# Tool caches
+.pytest_cache/
+.ruff_cache/

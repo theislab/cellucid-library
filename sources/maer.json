@@ -1,0 +1,53 @@
+{
+  "name": "Mouse Alveolar Epithelium Reference: a CellTypist model",
+  "site": "https://zenodo.org/records/24066916",
+  "about": "A CellTypist model of the alveolar epithelium of the mouse lung, of the merged data GSE145031, GSE204787, GSE261793 and GSE262927. A Zenodo record keeps its files.",
+  "terms": {
+    "maer": {
+      "name": "The reference's model",
+      "license": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "page": "https://zenodo.org/records/24066916",
+      "read": "2026-12-22",
+      "sentence": "Creative Commons Attribution 4.0 International",
+      "allows": "To copy, share and change the material for any purpose, with credit, a link to the licence and a note of what was changed.",
+      "notice": "The CellTypist model of the Mouse Alveolar Epithelium Reference (MAER), by Seongju Cho, Pohang University of Science and Technology, licensed under the Creative Commons Attribution 4.0 International License (https://doi.org/10.5281/zenodo.24066916)."
+    }
+  },
+  "citations": {
+    "maer-models": {
+      "text": "Pohang University of Science and Technology, Cho S. AT2-MHC2. Zenodo (2026).",
+      "url": "https://doi.org/10.5281/zenodo.24066916"
+    }
+  },
+  "files": {
+    "Celltypist_trained_on_MAER.pkl": {
+      "what": "The model of the reference MAER",
+      "url": "https://zenodo.org/records/24066916/files/Celltypist_trained_on_MAER.pkl?download=1",
+      "bytes": 149769,
+      "sha256": "c482f97fd7a208d505b8c74cd4143ef117e3ca718df496d3f37ca174b42eb1cd"
+    }
+  },
+  "entries": [
+    {
+      "id": "maer-alveoli",
+      "kind": "celltypist-model",
+      "title": "Alveolar epithelium (MAER)",
+      "organism": "mouse",
+      "genes": "symbol",
+      "version": "2026-11-09",
+      "facts": {
+        "about": "epithelial cells of the mouse lung's alveoli, from type 2 to type 1 cells and between"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "Celltypist_trained_on_MAER.pkl"
+      },
+      "license": "maer",
+      "cite": [
+        "maer-models"
+      ],
+      "source": "https://zenodo.org/records/24066916"
+    }
+  ]
+}

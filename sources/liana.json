@@ -1,0 +1,158 @@
+{
+  "name": "LIANA consensus: ligand and receptor pairs",
+  "site": "https://liana.scverse.org/",
+  "about": "The pairs LIANA uses when none are named, joined from five curated databases, for human and, by orthologs, for mouse. They are a table in LIANA's package, which the Python Package Index keeps under a fixed address.",
+  "terms": {
+    "liana-consensus": {
+      "name": "LIANA consensus",
+      "license": "GPL-3.0",
+      "url": "https://www.gnu.org/licenses/gpl-3.0.html",
+      "page": "https://github.com/jinworks/CellChat/blob/main/LICENSE",
+      "read": "2026-12-22",
+      "sentence": "GNU GENERAL PUBLIC LICENSE, Version 3, 29 June 2007",
+      "allows": "To copy, share and change the work for any purpose, the changed work under the same licence.",
+      "record": "The licence of its parts CellChatDB, CellTalkDB and ICELLNET",
+      "notice": "LIANA's consensus of ligand and receptor pairs, from LIANA 2.1.2, copyright (c) 2025 Daniel Dimitrov, by Daniel Dimitrov and the authors of the five databases it is made of: CellPhoneDB, CellChatDB, ICELLNET, connectomeDB2020 and CellTalkDB, each named below. Three of them are under the GNU General Public License, version 3, so the pairs of this folder are offered under it too.",
+      "note": "LIANA's own package is under the BSD 3-Clause License (https://github.com/scverse/liana/blob/main/LICENSE); its table of pairs names no licence of its own. Its guide says of the consensus: \"composed by multiple expert-curated ligand-receptor resources, including CellPhoneDB, CellChat, ICELLNET, connectomeDB2020, and CellTalkDB\" (https://github.com/saezlab/liana-py/blob/v1.5.0/docs/source/notebooks/prior_knowledge.ipynb)."
+    },
+    "cellchatdb": {
+      "name": "CellChatDB",
+      "license": "GPL-3.0",
+      "url": "https://www.gnu.org/licenses/gpl-3.0.html",
+      "page": "https://github.com/jinworks/CellChat/blob/main/LICENSE",
+      "read": "2026-12-22",
+      "sentence": "GNU GENERAL PUBLIC LICENSE, Version 3, 29 June 2007",
+      "allows": "To copy, share and change the work for any purpose, the changed work under the same licence."
+    },
+    "icellnet": {
+      "name": "ICELLNET",
+      "license": "GPL-3.0",
+      "url": "https://www.gnu.org/licenses/gpl-3.0.html",
+      "page": "https://github.com/soumelis-lab/ICELLNET/blob/master/icellnet/DESCRIPTION",
+      "read": "2026-12-22",
+      "sentence": "License: GPL-3",
+      "allows": "To copy, share and change the work for any purpose, the changed work under the same licence."
+    },
+    "celltalkdb": {
+      "name": "CellTalkDB",
+      "license": "GPL-3.0",
+      "url": "https://www.gnu.org/licenses/gpl-3.0.html",
+      "page": "https://github.com/ZJUFanLab/CellTalkDB/blob/master/LICENSE",
+      "read": "2026-12-22",
+      "sentence": "GNU GENERAL PUBLIC LICENSE, Version 3, 29 June 2007",
+      "allows": "To copy, share and change the work for any purpose, the changed work under the same licence."
+    },
+    "connectomedb2020": {
+      "name": "connectomeDB2020",
+      "license": "MIT",
+      "url": "https://opensource.org/license/mit",
+      "page": "https://github.com/asrhou/NATMI/blob/master/LICENSE",
+      "read": "2026-12-22",
+      "sentence": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software",
+      "allows": "To copy, share and change the work for any purpose, with the copyright notice and the licence kept with it.",
+      "note": "Copyright (c) 2019 Rui Hou."
+    }
+  },
+  "citations": {
+    "dimitrov-2024": {
+      "text": "Dimitrov D, et al. LIANA+ provides an all-in-one framework for cell–cell communication inference. Nat Cell Biol 26, 1613-1622 (2024).",
+      "url": "https://doi.org/10.1038/s41556-024-01469-w"
+    },
+    "dimitrov-2022": {
+      "text": "Dimitrov D, et al. Comparison of methods and resources for cell-cell communication inference from single-cell RNA-Seq data. Nat Commun 13, 3224 (2022).",
+      "url": "https://doi.org/10.1038/s41467-022-30755-0"
+    },
+    "jin-2025": {
+      "text": "Jin S, Plikus MV, Nie Q. CellChat for systematic analysis of cell–cell communication from single-cell transcriptomics. Nat Protoc 20, 180-219 (2025).",
+      "url": "https://doi.org/10.1038/s41596-024-01045-4"
+    },
+    "noel-2021": {
+      "text": "Noël F, et al. Dissection of intercellular communication using the transcriptome-based framework ICELLNET. Nat Commun 12, 1089 (2021).",
+      "url": "https://doi.org/10.1038/s41467-021-21244-x"
+    },
+    "hou-2020": {
+      "text": "Hou R, Denisenko E, Ong HT, Ramilowski JA, Forrest ARR. Predicting cell-to-cell communication networks using NATMI. Nat Commun 11, 5011 (2020).",
+      "url": "https://doi.org/10.1038/s41467-020-18873-z"
+    },
+    "shao-2021": {
+      "text": "Shao X, Liao J, Li C, Lu X, Cheng J, Fan X. CellTalkDB: a manually curated database of ligand–receptor interactions in humans and mice. Brief Bioinform 22, bbaa269 (2021).",
+      "url": "https://doi.org/10.1093/bib/bbaa269"
+    }
+  },
+  "files": {
+    "liana-2.1.2-py3-none-any.whl": {
+      "what": "LIANA's package, version 2.1.2, whose liana/resource/omni_resource.csv holds the pairs",
+      "url": "https://files.pythonhosted.org/packages/c8/44/071a15bac401f65993586d15110375910f696b5e4f9425ba53742e86c2f6/liana-2.1.2-py3-none-any.whl",
+      "bytes": 664135,
+      "sha256": "9d14e00763d0b70f6920421db42295ba6b5ed8c55e9b6706c524c493ebeed43e"
+    }
+  },
+  "entries": [
+    {
+      "id": "liana-consensus-human",
+      "kind": "ligand-receptor",
+      "title": "LIANA consensus",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "2.1.2",
+      "recipe": "liana-pairs",
+      "resource": "consensus",
+      "inputs": {
+        "package": "liana-2.1.2-py3-none-any.whl"
+      },
+      "license": "liana-consensus",
+      "parts": [
+        "cellchatdb",
+        "icellnet",
+        "celltalkdb",
+        "cellphonedb",
+        "connectomedb2020"
+      ],
+      "cite": [
+        "dimitrov-2024",
+        "dimitrov-2022"
+      ],
+      "citeParts": [
+        "jin-2025",
+        "noel-2021",
+        "hou-2020",
+        "shao-2021",
+        "troule-2025"
+      ],
+      "source": "https://github.com/scverse/liana"
+    },
+    {
+      "id": "liana-consensus-mouse",
+      "kind": "ligand-receptor",
+      "title": "LIANA consensus",
+      "organism": "mouse",
+      "genes": "symbol",
+      "version": "2.1.2",
+      "recipe": "liana-pairs",
+      "resource": "mouseconsensus",
+      "inputs": {
+        "package": "liana-2.1.2-py3-none-any.whl"
+      },
+      "license": "liana-consensus",
+      "parts": [
+        "cellchatdb",
+        "icellnet",
+        "celltalkdb",
+        "cellphonedb",
+        "connectomedb2020"
+      ],
+      "cite": [
+        "dimitrov-2024",
+        "dimitrov-2022"
+      ],
+      "citeParts": [
+        "jin-2025",
+        "noel-2021",
+        "hou-2020",
+        "shao-2021",
+        "troule-2025"
+      ],
+      "source": "https://github.com/scverse/liana"
+    }
+  ]
+}

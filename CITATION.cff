@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: >-
+  This repository redistributes gene sets, networks, ligand and receptor pairs,
+  cell type models, gene names, gene positions and orthologs made by others. If
+  you use one of them, cite its source: each
+  library/<id>/<version>/LICENSE.txt, and the entry in library/library.json,
+  say what to cite. For Cellucid itself, cite the reference under
+  preferred-citation.
+type: dataset
+title: "Cellucid library: gene sets, networks, cell type models and gene names for the Cellucid viewer"
+# No `version:` field: each entry has versions of its own, those of its source.
+# No `license:` field: each folder under library/ has its own licence, and the
+# repository has none for all (see LICENSE).
+authors:
+  - family-names: Inecik
+    given-names: Kemal
+    email: k.inecik@gmail.com
+repository-code: "https://github.com/theislab/cellucid-library"
+url: "https://www.cellucid.com"
+# BEGIN cellucid preferred-citation
+# The single source of how Cellucid is cited. It is written only in
+# theislab/cellucid/CITATION.cff and copied verbatim into every other Cellucid
+# repository's CITATION.cff; the README citations, the documentation's
+# "Citing Cellucid" page, and the R package's inst/CITATION are generated from
+# it. Never edit a copy.
+#
+# The software is cited, with the version a person used: the web app and R fill
+# it in, so none is written here. Once the paper has a DOI it is cited instead:
+#   1. `type: article`, with its `title`, `authors`, `journal`, `doi` and `year`
+#      (and `status: preprint` while it is one), and no `url`;
+#   2. run the citation sync script, then the same with `--check`;
+#   3. commit every repository it changed.
+preferred-citation:
+  type: software
+  title: "Cellucid"
+  authors:
+    - family-names: "Inecik"
+      given-names: "Kemal"
+  url: "https://www.cellucid.com"
+# END cellucid preferred-citation

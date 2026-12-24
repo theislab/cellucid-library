@@ -1,0 +1,58 @@
+{
+  "name": "Brain Transcriptome Single-cell Atlas: a CellTypist model",
+  "site": "https://zenodo.org/records/14177002",
+  "about": "A CellTypist model of the developing human brain. A Zenodo record keeps its files.",
+  "terms": {
+    "bts": {
+      "name": "The BTS atlas",
+      "license": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "page": "https://zenodo.org/records/14177002",
+      "read": "2026-12-22",
+      "sentence": "Creative Commons Attribution 4.0 International",
+      "allows": "To copy, share and change the material for any purpose, with credit, a link to the licence and a note of what was changed.",
+      "notice": "The CellTypist model of the Brain Transcriptome Single-cell (BTS) Atlas, by Seoyeon Kim and Jihae Lee, licensed under the Creative Commons Attribution 4.0 International License (https://doi.org/10.5281/zenodo.14177002)."
+    }
+  },
+  "citations": {
+    "kim-2024": {
+      "text": "Kim S, et al. An integrative single-cell atlas for exploring the cellular and temporal specificity of genes related to neurological disorders during human brain development. Exp Mol Med 56, 2271-2282 (2024).",
+      "url": "https://doi.org/10.1038/s12276-024-01328-6"
+    },
+    "bts-models": {
+      "text": "Kim S, Lee J. Brain Transcriptome Single-cell (BTS) Atlas: Anndata, Seurat Object, CellTypist model, and Disorder Risk Geneplot. Version 1.0.1. Zenodo (2024).",
+      "url": "https://doi.org/10.5281/zenodo.14177002"
+    }
+  },
+  "files": {
+    "BTS_atlas_CellTypist_model.pkl": {
+      "what": "The model of the BTS atlas",
+      "url": "https://zenodo.org/records/14177002/files/BTS_atlas_CellTypist_model.pkl?download=1",
+      "bytes": 328657,
+      "sha256": "c2bbe896d08ded14b173efcee48799894ae11a9190daae48c29b7e5f58f02eae"
+    }
+  },
+  "entries": [
+    {
+      "id": "bts-developing-brain",
+      "kind": "celltypist-model",
+      "title": "BTS developing brain",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "1.0.1",
+      "facts": {
+        "about": "the 41 clusters of the developing human brain, called C0 to C40: their paper says what each is"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "BTS_atlas_CellTypist_model.pkl"
+      },
+      "license": "bts",
+      "cite": [
+        "bts-models",
+        "kim-2024"
+      ],
+      "source": "https://zenodo.org/records/14177002"
+    }
+  ]
+}

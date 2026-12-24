@@ -1,0 +1,246 @@
+{
+  "name": "Integrated Human Breast Cell Atlas: CellTypist models",
+  "site": "https://zenodo.org/records/13735853",
+  "about": "Seven CellTypist models, each trained on one labelled dataset of the atlas, with the cell types that dataset names. A Zenodo record keeps its files.",
+  "terms": {
+    "ihbca": {
+      "name": "The atlas's models",
+      "license": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "page": "https://zenodo.org/records/13735853",
+      "read": "2026-12-22",
+      "sentence": "Creative Commons Attribution 4.0 International",
+      "allows": "To copy, share and change the material for any purpose, with credit, a link to the licence and a note of what was changed.",
+      "notice": "A CellTypist model of the integrated Human Breast Cell Atlas, by Austin Davey Reed and the authors of the atlas, licensed under the Creative Commons Attribution 4.0 International License (https://doi.org/10.5281/zenodo.13735853)."
+    }
+  },
+  "citations": {
+    "reed-2024": {
+      "text": "Reed AD, et al. A single-cell atlas enables mapping of homeostatic cellular shifts in the adult human breast. Nat Genet 56, 652-662 (2024).",
+      "url": "https://doi.org/10.1038/s41588-024-01688-9"
+    },
+    "ihbca-models": {
+      "text": "Reed AD. Human breast cell atlas - single cell RNA cell type annotation/integration models and singularity. Zenodo (2024).",
+      "url": "https://doi.org/10.5281/zenodo.13735853"
+    },
+    "gray-2022": {
+      "text": "Gray GK, et al. A human breast atlas integrating single-cell proteomics and transcriptomics. Dev Cell 57, 1400-1420.e7 (2022).",
+      "url": "https://doi.org/10.1016/j.devcel.2022.05.003"
+    },
+    "nee-2023": {
+      "text": "Nee K, et al. Preneoplastic stromal cells promote BRCA1-mediated breast tumorigenesis. Nat Genet 55, 595-606 (2023).",
+      "url": "https://doi.org/10.1038/s41588-023-01298-x"
+    },
+    "murrow-2022": {
+      "text": "Murrow LM, et al. Mapping hormone-regulated cell-cell interaction networks in the human breast at single-cell resolution. Cell Syst 13, 644-664.e8 (2022).",
+      "url": "https://doi.org/10.1016/j.cels.2022.06.005"
+    },
+    "twigger-2022": {
+      "text": "Twigger AJ, et al. Transcriptional changes in the mammary gland during lactation revealed by single cell sequencing of cells from human milk. Nat Commun 13, 562 (2022).",
+      "url": "https://doi.org/10.1038/s41467-021-27895-0"
+    },
+    "pal-2021": {
+      "text": "Pal B, et al. A single-cell RNA expression atlas of normal, preneoplastic and tumorigenic states in the human breast. EMBO J 40, e107333 (2021).",
+      "url": "https://doi.org/10.15252/embj.2020107333"
+    }
+  },
+  "files": {
+    "model_from_reed.pkl": {
+      "what": "The model trained on the breast cells of Reed et al.",
+      "url": "https://zenodo.org/records/13735853/files/model_from_reed.pkl?download=1",
+      "bytes": 989465,
+      "sha256": "170300ef598d1f0f2a9447a68c2b9059517d3075fe2fbd244ac5bfb6033303af"
+    },
+    "model_from_kumar.pkl": {
+      "what": "The model trained on the breast cells of Kumar et al.",
+      "url": "https://zenodo.org/records/13735853/files/model_from_kumar.pkl?download=1",
+      "bytes": 1327082,
+      "sha256": "d2cab726b48b9470c6d5f0bed61d0ddbe086129d2b3b280471b0ff3f5a5964f6"
+    },
+    "model_from_gray.pkl": {
+      "what": "The model trained on the breast cells of Gray et al.",
+      "url": "https://zenodo.org/records/13735853/files/model_from_gray.pkl?download=1",
+      "bytes": 671692,
+      "sha256": "199e05c6a30462e2649a96ca10bbb886355ccf8b358bdc8bc545b76a9330091a"
+    },
+    "model_from_nee.pkl": {
+      "what": "The model trained on the breast cells of Nee et al.",
+      "url": "https://zenodo.org/records/13735853/files/model_from_nee.pkl?download=1",
+      "bytes": 311921,
+      "sha256": "2f8cff52931f4b0c13e6b799a667ef2a4957a2c573bd501a610239372dc0b6a8"
+    },
+    "model_from_murrow.pkl": {
+      "what": "The model trained on the breast cells of Murrow et al.",
+      "url": "https://zenodo.org/records/13735853/files/model_from_murrow.pkl?download=1",
+      "bytes": 248484,
+      "sha256": "ac6d3cb22c056efcd9ba7e3f96f6a73e4cbd9ea16696240fd271217506066a09"
+    },
+    "model_from_twigger.pkl": {
+      "what": "The model trained on the breast cells of Twigger et al.",
+      "url": "https://zenodo.org/records/13735853/files/model_from_twigger.pkl?download=1",
+      "bytes": 256850,
+      "sha256": "420ed2279413f930b4fac613b089e3254009bcd4f33802b5b4106f11636adfc6"
+    },
+    "model_from_pal.pkl": {
+      "what": "The model trained on the breast cells of Pal et al.",
+      "url": "https://zenodo.org/records/13735853/files/model_from_pal.pkl?download=1",
+      "bytes": 136685,
+      "sha256": "a183ab0d210502feb834095433744b0cb5d890aa1e210316d9cbfc3e01d85692"
+    }
+  },
+  "entries": [
+    {
+      "id": "ihbca-reed",
+      "kind": "celltypist-model",
+      "title": "iHBCA breast (Reed)",
+      "organism": "human",
+      "genes": "ensembl",
+      "version": "2024-03-28",
+      "facts": {
+        "about": "cell types of the adult human breast as Reed et al. name them, from the integrated Human Breast Cell Atlas"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "model_from_reed.pkl"
+      },
+      "license": "ihbca",
+      "cite": [
+        "ihbca-models",
+        "reed-2024"
+      ],
+      "source": "https://zenodo.org/records/13735853"
+    },
+    {
+      "id": "ihbca-kumar",
+      "kind": "celltypist-model",
+      "title": "iHBCA breast (Kumar)",
+      "organism": "human",
+      "genes": "ensembl",
+      "version": "2024-03-28",
+      "facts": {
+        "about": "cell types of the adult human breast as Kumar et al. name them, from the integrated Human Breast Cell Atlas"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "model_from_kumar.pkl"
+      },
+      "license": "ihbca",
+      "cite": [
+        "ihbca-models",
+        "reed-2024",
+        "kumar-2023"
+      ],
+      "source": "https://zenodo.org/records/13735853"
+    },
+    {
+      "id": "ihbca-gray",
+      "kind": "celltypist-model",
+      "title": "iHBCA breast (Gray)",
+      "organism": "human",
+      "genes": "ensembl",
+      "version": "2024-03-28",
+      "facts": {
+        "about": "cell types of the adult human breast as Gray et al. name them, from the integrated Human Breast Cell Atlas"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "model_from_gray.pkl"
+      },
+      "license": "ihbca",
+      "cite": [
+        "ihbca-models",
+        "reed-2024",
+        "gray-2022"
+      ],
+      "source": "https://zenodo.org/records/13735853"
+    },
+    {
+      "id": "ihbca-nee",
+      "kind": "celltypist-model",
+      "title": "iHBCA breast (Nee)",
+      "organism": "human",
+      "genes": "ensembl",
+      "version": "2024-03-28",
+      "facts": {
+        "about": "cell types of the adult human breast as Nee et al. name them, from the integrated Human Breast Cell Atlas"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "model_from_nee.pkl"
+      },
+      "license": "ihbca",
+      "cite": [
+        "ihbca-models",
+        "reed-2024",
+        "nee-2023"
+      ],
+      "source": "https://zenodo.org/records/13735853"
+    },
+    {
+      "id": "ihbca-murrow",
+      "kind": "celltypist-model",
+      "title": "iHBCA breast (Murrow)",
+      "organism": "human",
+      "genes": "ensembl",
+      "version": "2024-03-28",
+      "facts": {
+        "about": "cell types of the adult human breast as Murrow et al. name them, from the integrated Human Breast Cell Atlas"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "model_from_murrow.pkl"
+      },
+      "license": "ihbca",
+      "cite": [
+        "ihbca-models",
+        "reed-2024",
+        "murrow-2022"
+      ],
+      "source": "https://zenodo.org/records/13735853"
+    },
+    {
+      "id": "ihbca-twigger",
+      "kind": "celltypist-model",
+      "title": "iHBCA breast (Twigger)",
+      "organism": "human",
+      "genes": "ensembl",
+      "version": "2024-03-28",
+      "facts": {
+        "about": "cell types of the adult human breast as Twigger et al. name them, from the integrated Human Breast Cell Atlas"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "model_from_twigger.pkl"
+      },
+      "license": "ihbca",
+      "cite": [
+        "ihbca-models",
+        "reed-2024",
+        "twigger-2022"
+      ],
+      "source": "https://zenodo.org/records/13735853"
+    },
+    {
+      "id": "ihbca-pal",
+      "kind": "celltypist-model",
+      "title": "iHBCA breast (Pal)",
+      "organism": "human",
+      "genes": "ensembl",
+      "version": "2024-03-28",
+      "facts": {
+        "about": "cell types of the adult human breast as Pal et al. name them, from the integrated Human Breast Cell Atlas"
+      },
+      "recipe": "celltypist-model",
+      "inputs": {
+        "model": "model_from_pal.pkl"
+      },
+      "license": "ihbca",
+      "cite": [
+        "ihbca-models",
+        "reed-2024",
+        "pal-2021"
+      ],
+      "source": "https://zenodo.org/records/13735853"
+    }
+  ]
+}

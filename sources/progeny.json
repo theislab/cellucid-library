@@ -1,0 +1,95 @@
+{
+  "name": "PROGENy: pathway-responsive genes",
+  "site": "https://saezlab.github.io/progeny/",
+  "about": "The weight of every gene for 14 signalling pathways, from perturbation experiments. OmniPath serves the table with today's gene names, and decoupler reads it there. Its numbers are those of the authors' own file (https://github.com/saezlab/progeny, data/model_human_full.rda): on 2026-12-22 every one of the 221,407 pairs both name had the same weight and p-value. OmniPath's answer changes when OmniPath is built again, so the answer read is held here.",
+  "terms": {
+    "progeny": {
+      "name": "PROGENy",
+      "license": "Apache-2.0",
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "page": "https://github.com/saezlab/progeny/blob/master/LICENSE",
+      "read": "2026-12-22",
+      "sentence": "each Contributor hereby grants to You a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare Derivative Works of, publicly display, publicly perform, sublicense, and distribute the Work and such Derivative Works in Source or Object form.",
+      "allows": "To copy, share and change the work for any purpose, with a copy of the licence and a notice of what was changed.",
+      "notice": "PROGENy, by Michael Schubert, Bertram Klinger, Martina Klünemann, Anja Sieber, Florian Uhlitz, Sascha Sauer, Mathew J. Garnett, Nils Blüthgen and Julio Saez-Rodriguez, licensed under the Apache License, Version 2.0. The table was read from OmniPath, whose record of PROGENy names the same licence."
+    }
+  },
+  "citations": {
+    "schubert-2018": {
+      "text": "Schubert M, et al. Perturbation-response genes reveal signaling footprints in cancer gene expression. Nat Commun 9, 20 (2018).",
+      "url": "https://doi.org/10.1038/s41467-017-02391-6"
+    },
+    "holland-2020": {
+      "text": "Holland CH, Szalai B, Saez-Rodriguez J. Transfer of regulatory knowledge from human to mouse for functional genomics analysis. Biochim Biophys Acta Gene Regul Mech 1863, 194431 (2020).",
+      "url": "https://doi.org/10.1016/j.bbagrm.2019.194431"
+    },
+    "turei-2021": {
+      "text": "Türei D, et al. Integrated intra- and intercellular signaling knowledge for multicellular omics analysis. Mol Syst Biol 17, e9923 (2021).",
+      "url": "https://doi.org/10.15252/msb.20209923"
+    }
+  },
+  "files": {
+    "omnipath_progeny.tsv": {
+      "what": "PROGENy as OmniPath's web service gave it on 2026-12-22 to the request decoupler 2.3.1 makes",
+      "url": "https://omnipathdb.org/annotations?databases=PROGENy&license=academic",
+      "bytes": 40878212,
+      "sha256": "0b28ba1766d7e20ff78d5cddd440f2b28236741aa4404291117ed9d5798ebab9",
+      "held": "sources/held/omnipath_progeny.2026-12-22.tsv.xz"
+    }
+  },
+  "entries": [
+    {
+      "id": "progeny-human",
+      "kind": "network",
+      "title": "PROGENy",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "2026-12-22",
+      "recipe": "network",
+      "network": "progeny",
+      "inputs": {
+        "network": "omnipath_progeny.tsv"
+      },
+      "license": "progeny",
+      "cite": [
+        "schubert-2018",
+        "turei-2021"
+      ],
+      "source": "https://saezlab.github.io/progeny/"
+    },
+    {
+      "id": "progeny-mouse",
+      "kind": "network",
+      "title": "PROGENy",
+      "organism": "mouse",
+      "genes": "symbol",
+      "version": "2026-12-22",
+      "recipe": "network",
+      "network": "progeny",
+      "inputs": {
+        "network": "omnipath_progeny.tsv",
+        "orthologs": "human_mouse_hcop_fifteen_column.txt.gz"
+      },
+      "license": "progeny",
+      "uses": [
+        "hcop"
+      ],
+      "cite": [
+        "schubert-2018",
+        "holland-2020",
+        "turei-2021",
+        "yates-2021"
+      ],
+      "source": "https://saezlab.github.io/progeny/",
+      "madeFrom": {
+        "dataset": "The human network progeny-human, carried to mouse by the orthologs of HCOP",
+        "license": "Apache-2.0 (the network), CC0-1.0 (HCOP)",
+        "script": "scripts/build.py",
+        "versions": {
+          "progeny-human": "2026-12-22",
+          "orthologs-human-mouse": "2026-10-01"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+name: Rebuild from the sources
+
+# Downloads every source from its own address, so it runs only when something
+# that decides an entry's content has changed, or by hand.
+on:
+  push:
+    branches: ["main"]
+    paths: ["library/**", "sources/**", "scripts/*.py", "licenses/**"]
+  pull_request:
+    paths: ["library/**", "sources/**", "scripts/*.py", "licenses/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  rebuild:
+    name: The same bytes from the pinned sources
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out the library
+        uses: actions/checkout@v7
+
+      - name: Install Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Download the sources, one at a time
+        run: python scripts/build.py fetch
+
+      - name: Make every entry again and compare
+        env:
+          CELLUCID_REQUIRE_SOURCES: "1"
+        run: python -m unittest tests/test_sources.py -k Rebuild

@@ -1,0 +1,59 @@
+{
+  "name": "Gene positions: Ensembl",
+  "site": "https://www.ensembl.org/",
+  "about": "Where each gene of Ensembl release 109 lies, the release the gene names are of (sources/gene-names.json declares its annotations, its terms and what to cite), and the chromosome arm, by the bands of the same release (scripts/gene_positions.py).",
+  "terms": {},
+  "citations": {},
+  "files": {
+    "homo_sapiens_core_109_38.karyotype.txt.gz": {
+      "what": "Ensembl release 109's bands of the human chromosomes (GRCh38), a table of its database",
+      "url": "https://ftp.ensembl.org/pub/release-109/mysql/homo_sapiens_core_109_38/karyotype.txt.gz",
+      "bytes": 8878,
+      "sha256": "05449198bce8f90535cf8ee709dddd432a24a26ffa383f8d06dd49900786e05f"
+    },
+    "homo_sapiens_core_109_38.seq_region.txt.gz": {
+      "what": "Ensembl release 109's names of the human sequences the bands are of, a table of its database",
+      "url": "https://ftp.ensembl.org/pub/release-109/mysql/homo_sapiens_core_109_38/seq_region.txt.gz",
+      "bytes": 1794673,
+      "sha256": "1ba9687fb2b1d1ae9fbabe4c0fd73f23d9e83c7d3404cd3a6ee0794e3586be78"
+    }
+  },
+  "entries": [
+    {
+      "id": "gene-positions-human",
+      "kind": "gene-positions",
+      "title": "Gene positions",
+      "organism": "human",
+      "genes": "ensembl",
+      "version": "GRCh38.109",
+      "recipe": "gene-positions",
+      "inputs": {
+        "ensembl": "Homo_sapiens.GRCh38.109.chr_patch_hapl_scaff.gtf.gz",
+        "karyotype": "homo_sapiens_core_109_38.karyotype.txt.gz",
+        "regions": "homo_sapiens_core_109_38.seq_region.txt.gz"
+      },
+      "license": "ensembl",
+      "cite": [
+        "martin-2023"
+      ],
+      "source": "https://ftp.ensembl.org/pub/release-109/"
+    },
+    {
+      "id": "gene-positions-mouse",
+      "kind": "gene-positions",
+      "title": "Gene positions",
+      "organism": "mouse",
+      "genes": "ensembl",
+      "version": "GRCm39.109",
+      "recipe": "gene-positions",
+      "inputs": {
+        "ensembl": "Mus_musculus.GRCm39.109.gtf.gz"
+      },
+      "license": "ensembl",
+      "cite": [
+        "martin-2023"
+      ],
+      "source": "https://ftp.ensembl.org/pub/release-109/"
+    }
+  ]
+}

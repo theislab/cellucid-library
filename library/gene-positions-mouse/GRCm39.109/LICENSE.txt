@@ -1,0 +1,39 @@
+Gene positions, mouse, version GRCm39.109
+gene-positions-mouse/GRCm39.109/gene-positions-mouse.tsv.gz
+
+These terms hold for this folder only. Every folder of the library has its own.
+
+LICENCE: No restrictions (https://www.ensembl.org/info/about/legal/disclaimer.html)
+
+Ensembl (EMBL-EBI) sets no restriction on the use of its data.
+
+WHAT THE TERMS SAY
+
+- Ensembl release 109: No restrictions (https://www.ensembl.org/info/about/legal/disclaimer.html)
+  "Ensembl imposes no restrictions on access to, or use of, the data provided and the software used
+  to analyse and present it."
+  https://www.ensembl.org/info/about/legal/disclaimer.html, read on 2026-12-22
+  Allows: To copy, share and change the data for any purpose, without asking.
+
+PLEASE CITE
+
+- Martin FJ, et al. Ensembl 2023. Nucleic Acids Res 51, D933-D941 (2023); release 109.
+  https://doi.org/10.1093/nar/gkac958
+
+MADE FROM
+
+- Mus_musculus.GRCm39.109.gtf.gz: Ensembl release 109's mouse gene annotation (GRCm39)
+  https://ftp.ensembl.org/pub/release-109/gtf/mus_musculus/Mus_musculus.GRCm39.109.gtf.gz
+  32292133 bytes, SHA-256 f29b73b9ee2b1c32fe8a473f491f8ca07c0624c708fc13a0f9cea32973aef307
+
+WHAT WAS CHANGED
+
+- Six columns are made from the sources: the Ensembl gene; its name by the Ensembl release, empty
+  where it has none; its chromosome; its first and last base, counted from 1; and its chromosome
+  arm, which is the chromosome itself: a mouse chromosome has one arm.
+- The 94 genes that are on no chromosome (the mitochondrial genome and scaffolds without a place)
+  are left out.
+- The genes are sorted by chromosome, first base and accession.
+
+The file is given as it is, without warranty of any kind. Its authors have not reviewed it and do
+not endorse this library or Cellucid.

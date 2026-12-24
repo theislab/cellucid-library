@@ -1,0 +1,500 @@
+{
+  "name": "Molecular Signatures Database (MSigDB) 2026.2",
+  "site": "https://www.gsea-msigdb.org/gsea/msigdb/",
+  "about": "Hallmark, Reactome, WikiPathways, KEGG MEDICUS and Gene Ontology gene sets for human and mouse; KEGG MEDICUS is there for human only. MSigDB's release notes name the releases inside: Reactome 97, WikiPathways of 2026-10-10, KEGG NETWORK of 2026-07-23, the Gene Ontology of 2026-07-26 with NCBI's gene2go of 2026-09-30, Ensembl 116 (https://docs.gsea-msigdb.org/MSigDB/Release_Notes/MSigDB_2026.2.Hs/). Its older KEGG sets (KEGG_LEGACY) and its BioCarta sets are not taken: both are all rights reserved.",
+  "terms": {
+    "msigdb": {
+      "name": "MSigDB",
+      "license": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "page": "https://www.gsea-msigdb.org/gsea/msigdb_license_terms.jsp",
+      "read": "2026-12-22",
+      "sentence": "The contents of MSigDB are protected by copyright (c) 2004-2025 Broad Institute, Inc., Massachusetts Institute of Technology, and Regents of the University of California, subject to the terms and conditions of the Creative Commons Attribution 4.0 International License.",
+      "allows": "To copy, share and change the material for any purpose, with credit, a link to the licence and a note of what was changed.",
+      "notice": "The Molecular Signatures Database (MSigDB), copyright (c) 2004-2025 Broad Institute, Inc., Massachusetts Institute of Technology, and Regents of the University of California, licensed under the Creative Commons Attribution 4.0 International License."
+    },
+    "reactome": {
+      "name": "Reactome 97",
+      "license": "CC0-1.0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://reactome.org/license",
+      "read": "2026-12-22",
+      "sentence": "All data in the Reactome database and files derived from that data are licensed under the Creative Commons Public Domain Dedication (CC0). User may copy, modify, and distribute these data, even for commercial purposes, without asking for permission. Attribution is encouraged but not required.",
+      "allows": "To copy, share and change the data for any purpose, without asking.",
+      "note": "Read in the Web Archive's copy of 2026-11-09 (https://web.archive.org/web/20261109010932/https://reactome.org/license): the page itself shows no text without a browser."
+    },
+    "wikipathways": {
+      "name": "WikiPathways of 2026-10-10",
+      "license": "CC0-1.0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://www.wikipathways.org/terms.html",
+      "read": "2026-12-22",
+      "sentence": "WikiPathways content is covered by the Creative Commons CC0 Waiver, which states that you are free to share (copy, distribute and transmit) and remix (adapt) the work.",
+      "allows": "To copy, share and change the data for any purpose, without asking."
+    },
+    "kegg-medicus": {
+      "name": "MSigDB's KEGG MEDICUS sets",
+      "license": "CC-BY-SA-4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://www.gsea-msigdb.org/gsea/msigdb_license_terms.jsp",
+      "read": "2026-12-22",
+      "record": "MSigDB's licence page",
+      "sentence": "MSigDB gene sets derived from the freely available subset of KEGG MEDICUS are protected by copyright, (c) 2009-2023 Kanehisa Laboratories, all rights reserved. They are provided for use in the MSigDB collection subject to the terms and conditions of the Creative Commons Attribution-ShareAlike 4.0 International License.",
+      "allows": "To copy, share and change the sets for any purpose, with credit, a link to the licence and a note of what was changed, the changed sets under the same licence.",
+      "notice": "Gene sets derived from the freely available subset of KEGG MEDICUS, copyright (c) 2009-2023 Kanehisa Laboratories, made by the Molecular Signatures Database (MSigDB) and licensed under the Creative Commons Attribution-ShareAlike 4.0 International License. The sets of this folder, with the changes named below, are offered under the same licence."
+    },
+    "kegg-genomenet": {
+      "name": "KEGG MEDICUS, the free subset on GenomeNet",
+      "license": "CC-BY-SA-4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://www.genome.jp/ftp/kegg/medicus/LICENSE",
+      "read": "2026-12-22",
+      "sentence": "The datasets in this directory are distributed under the CC BY-SA lincense in compliance with the policy of the National Bioscience Database Center of the Japan Science and Technology Agency.",
+      "allows": "To copy, share and change the sets for any purpose, with credit, a link to the licence and a note of what was changed, the changed sets under the same licence.",
+      "note": "KEGG's own licence file, in its own spelling. It names no version of the licence; MSigDB names 4.0.",
+      "commercial": "KEGG's site asks users who are not academic to obtain a licence for KEGG (https://www.kegg.jp/kegg/legal.html), so a commercial user should ask Kanehisa Laboratories first."
+    },
+    "gene-ontology": {
+      "name": "Gene Ontology of 2026-07-26",
+      "license": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "page": "https://geneontology.org/docs/go-citation-policy/",
+      "read": "2026-12-22",
+      "sentence": "Gene Ontology Consortium data and data products are licensed under the Creative Commons Attribution 4.0 Unported License.",
+      "allows": "To copy, share and change the material for any purpose, with credit, a link to the licence and a note of what was changed.",
+      "note": "Gene Ontology data from the 2026-07-26 release is made available under the terms of the CC BY 4.0 license. The Consortium asks that the release be named with every result."
+    }
+  },
+  "citations": {
+    "subramanian-2005": {
+      "text": "Subramanian A, Tamayo P, et al. Gene set enrichment analysis: a knowledge-based approach for interpreting genome-wide expression profiles. Proc Natl Acad Sci U S A 102, 15545-15550 (2005).",
+      "url": "https://doi.org/10.1073/pnas.0506580102"
+    },
+    "liberzon-2011": {
+      "text": "Liberzon A, et al. Molecular signatures database (MSigDB) 3.0. Bioinformatics 27, 1739-1740 (2011).",
+      "url": "https://doi.org/10.1093/bioinformatics/btr260"
+    },
+    "liberzon-2015": {
+      "text": "Liberzon A, et al. The Molecular Signatures Database (MSigDB) hallmark gene set collection. Cell Syst 1, 417-425 (2015).",
+      "url": "https://doi.org/10.1016/j.cels.2015.12.004"
+    },
+    "castanza-2023": {
+      "text": "Castanza AS, et al. Extending support for mouse data in the Molecular Signatures Database (MSigDB). Nat Methods 20, 1619-1620 (2023).",
+      "url": "https://doi.org/10.1038/s41592-023-02014-7"
+    },
+    "milacic-2024": {
+      "text": "Milacic M, et al. The Reactome Pathway Knowledgebase 2024. Nucleic Acids Res 52, D672-D678 (2024).",
+      "url": "https://doi.org/10.1093/nar/gkad1025"
+    },
+    "agrawal-2024": {
+      "text": "Agrawal A, et al. WikiPathways 2024: next generation pathway database. Nucleic Acids Res 52, D679-D689 (2024).",
+      "url": "https://doi.org/10.1093/nar/gkad960"
+    },
+    "kanehisa-2027": {
+      "text": "Kanehisa M, Furumichi M, Sato Y, Matsuura Y, Ishiguro-Watanabe M. KEGG for characterizing genomes and pathways in the biosphere. Nucleic Acids Res 55, gkag1042 (2027).",
+      "url": "https://doi.org/10.1093/nar/gkag1042"
+    },
+    "kanehisa-2025": {
+      "text": "Kanehisa M, Furumichi M, Sato Y, Matsuura Y, Ishiguro-Watanabe M. KEGG: biological systems database as a model of the real world. Nucleic Acids Res 53, D672-D677 (2025).",
+      "url": "https://doi.org/10.1093/nar/gkae909"
+    },
+    "kanehisa-2000": {
+      "text": "Kanehisa M, Goto S. KEGG: Kyoto Encyclopedia of Genes and Genomes. Nucleic Acids Res 28, 27-30 (2000).",
+      "url": "https://doi.org/10.1093/nar/28.1.27"
+    },
+    "ashburner-2000": {
+      "text": "Ashburner M, et al. Gene ontology: tool for the unification of biology. Nat Genet 25, 25-29 (2000).",
+      "url": "https://doi.org/10.1038/75556"
+    },
+    "go-2026": {
+      "text": "The Gene Ontology Consortium. The Gene Ontology knowledgebase in 2026. Nucleic Acids Res 54, D1779-D1792 (2026); release of 2026-07-26.",
+      "url": "https://doi.org/10.1093/nar/gkaf1292"
+    }
+  },
+  "files": {
+    "h.all.v2026.2.Hs.symbols.gmt": {
+      "what": "MSigDB 2026.2's hallmark gene sets, by gene symbol (GMT)",
+      "url": "https://data.broadinstitute.org/gsea-msigdb/msigdb/release/2026.2.Hs/h.all.v2026.2.Hs.symbols.gmt",
+      "bytes": 48694,
+      "sha256": "56bba1300555fb6302844fc8cdca63406eb50fa1a2472ec86468747efb3fb89b"
+    },
+    "mh.all.v2026.2.Mm.symbols.gmt": {
+      "what": "MSigDB 2026.2's mouse hallmark gene sets, by gene symbol (GMT)",
+      "url": "https://data.broadinstitute.org/gsea-msigdb/msigdb/release/2026.2.Mm/mh.all.v2026.2.Mm.symbols.gmt",
+      "bytes": 48009,
+      "sha256": "a3068abd9d5cba5c4415109dbe5233de27e5e51b027ad7d1e8451251ce67491f"
+    },
+    "c2.cp.reactome.v2026.2.Hs.symbols.gmt": {
+      "what": "MSigDB 2026.2's sets of Reactome 97, by gene symbol (GMT)",
+      "url": "https://data.broadinstitute.org/gsea-msigdb/msigdb/release/2026.2.Hs/c2.cp.reactome.v2026.2.Hs.symbols.gmt",
+      "bytes": 921406,
+      "sha256": "a54f00e2016a90dfbfb33569ee45fed81633eaa2cac6da36be10ac4c3c106708"
+    },
+    "m2.cp.reactome.v2026.2.Mm.symbols.gmt": {
+      "what": "MSigDB 2026.2's mouse sets of Reactome 97, by gene symbol (GMT)",
+      "url": "https://data.broadinstitute.org/gsea-msigdb/msigdb/release/2026.2.Mm/m2.cp.reactome.v2026.2.Mm.symbols.gmt",
+      "bytes": 669787,
+      "sha256": "1b0ced661fa12a2400379a8c0c1247349414bf9b9b88f983e2f4ff795bc5c9ec"
+    },
+    "c2.cp.wikipathways.v2026.2.Hs.symbols.gmt": {
+      "what": "MSigDB 2026.2's sets of WikiPathways of 2026-10-10, by gene symbol (GMT)",
+      "url": "https://data.broadinstitute.org/gsea-msigdb/msigdb/release/2026.2.Hs/c2.cp.wikipathways.v2026.2.Hs.symbols.gmt",
+      "bytes": 365145,
+      "sha256": "7d395b64048ce34be2c77897c2d2c7ebc0fefbb90bb2f1d2f62c4f822d0031c5"
+    },
+    "m2.cp.wikipathways.v2026.2.Mm.symbols.gmt": {
+      "what": "MSigDB 2026.2's mouse sets of WikiPathways of 2026-10-10, by gene symbol (GMT)",
+      "url": "https://data.broadinstitute.org/gsea-msigdb/msigdb/release/2026.2.Mm/m2.cp.wikipathways.v2026.2.Mm.symbols.gmt",
+      "bytes": 87967,
+      "sha256": "99cfa352bee1142c0ea58c39c1bd5cca4ac45551e434c85b826d09a139b30958"
+    },
+    "c2.cp.kegg_medicus.v2026.2.Hs.symbols.gmt": {
+      "what": "MSigDB 2026.2's sets of KEGG MEDICUS (KEGG NETWORK of 2026-07-23), by gene symbol (GMT)",
+      "url": "https://data.broadinstitute.org/gsea-msigdb/msigdb/release/2026.2.Hs/c2.cp.kegg_medicus.v2026.2.Hs.symbols.gmt",
+      "bytes": 209015,
+      "sha256": "b979a38886510032f310f735b44c78545d578de7d8d3d074ece378cd6e15a906"
+    },
+    "c5.go.bp.v2026.2.Hs.symbols.gmt": {
+      "what": "MSigDB 2026.2's sets of the Gene Ontology of 2026-07-26 (NCBI gene2go of 2026-09-30), biological process, by gene symbol (GMT)",
+      "url": "https://data.broadinstitute.org/gsea-msigdb/msigdb/release/2026.2.Hs/c5.go.bp.v2026.2.Hs.symbols.gmt",
+      "bytes": 4225989,
+      "sha256": "c52dedc2e3aa722406a2a0829b29e11d22deb962714a90b763a0f8cc45c17c9e"
+    },
+    "m5.go.bp.v2026.2.Mm.symbols.gmt": {
+      "what": "MSigDB 2026.2's mouse sets of the Gene Ontology of 2026-07-26 (NCBI gene2go of 2026-09-30), biological process, by gene symbol (GMT)",
+      "url": "https://data.broadinstitute.org/gsea-msigdb/msigdb/release/2026.2.Mm/m5.go.bp.v2026.2.Mm.symbols.gmt",
+      "bytes": 5028434,
+      "sha256": "9f81390893bed8e0ad838c1c0cac8f27ff71583c99b73cc9277ab31b94fea73e"
+    },
+    "c5.go.mf.v2026.2.Hs.symbols.gmt": {
+      "what": "MSigDB 2026.2's sets of the Gene Ontology of 2026-07-26 (NCBI gene2go of 2026-09-30), molecular function, by gene symbol (GMT)",
+      "url": "https://data.broadinstitute.org/gsea-msigdb/msigdb/release/2026.2.Hs/c5.go.mf.v2026.2.Hs.symbols.gmt",
+      "bytes": 991945,
+      "sha256": "67c014068818cdbf2bc2ee9f450df761675de981b1c87279227281a739a3d719"
+    },
+    "m5.go.mf.v2026.2.Mm.symbols.gmt": {
+      "what": "MSigDB 2026.2's mouse sets of the Gene Ontology of 2026-07-26 (NCBI gene2go of 2026-09-30), molecular function, by gene symbol (GMT)",
+      "url": "https://data.broadinstitute.org/gsea-msigdb/msigdb/release/2026.2.Mm/m5.go.mf.v2026.2.Mm.symbols.gmt",
+      "bytes": 1006436,
+      "sha256": "82c6375aad9f3953acef17e97bb2a753949c2393079736bec4ac5417d49e4788"
+    },
+    "c5.go.cc.v2026.2.Hs.symbols.gmt": {
+      "what": "MSigDB 2026.2's sets of the Gene Ontology of 2026-07-26 (NCBI gene2go of 2026-09-30), cellular component, by gene symbol (GMT)",
+      "url": "https://data.broadinstitute.org/gsea-msigdb/msigdb/release/2026.2.Hs/c5.go.cc.v2026.2.Hs.symbols.gmt",
+      "bytes": 765818,
+      "sha256": "96f1e50b7c7779eaf5f2f17d5734dcf834b7eb26a8b0b4955dc37804ec2b364c"
+    },
+    "m5.go.cc.v2026.2.Mm.symbols.gmt": {
+      "what": "MSigDB 2026.2's mouse sets of the Gene Ontology of 2026-07-26 (NCBI gene2go of 2026-09-30), cellular component, by gene symbol (GMT)",
+      "url": "https://data.broadinstitute.org/gsea-msigdb/msigdb/release/2026.2.Mm/m5.go.cc.v2026.2.Mm.symbols.gmt",
+      "bytes": 807003,
+      "sha256": "2337033076858da5eb1671a20aef06d43bfaa4bc65c3cf8cd40fa09f3e1b60bf"
+    }
+  },
+  "entries": [
+    {
+      "id": "hallmark-human",
+      "kind": "gene-sets",
+      "title": "Hallmark",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "2026.2",
+      "recipe": "gene-sets",
+      "inputs": {
+        "sets": "h.all.v2026.2.Hs.symbols.gmt"
+      },
+      "license": "msigdb",
+      "cite": [
+        "liberzon-2015",
+        "subramanian-2005"
+      ],
+      "source": "https://www.gsea-msigdb.org/gsea/msigdb/human/collections.jsp"
+    },
+    {
+      "id": "hallmark-mouse",
+      "kind": "gene-sets",
+      "title": "Hallmark",
+      "organism": "mouse",
+      "genes": "symbol",
+      "version": "2026.2",
+      "recipe": "gene-sets",
+      "inputs": {
+        "sets": "mh.all.v2026.2.Mm.symbols.gmt"
+      },
+      "license": "msigdb",
+      "cite": [
+        "liberzon-2015",
+        "subramanian-2005",
+        "castanza-2023"
+      ],
+      "source": "https://www.gsea-msigdb.org/gsea/msigdb/mouse/collections.jsp"
+    },
+    {
+      "id": "reactome-human",
+      "kind": "gene-sets",
+      "title": "Reactome",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "2026.2",
+      "recipe": "gene-sets",
+      "inputs": {
+        "sets": "c2.cp.reactome.v2026.2.Hs.symbols.gmt"
+      },
+      "license": "msigdb",
+      "parts": [
+        "msigdb",
+        "reactome"
+      ],
+      "cite": [
+        "milacic-2024",
+        "liberzon-2011",
+        "subramanian-2005"
+      ],
+      "source": "https://www.gsea-msigdb.org/gsea/msigdb/human/collections.jsp"
+    },
+    {
+      "id": "reactome-mouse",
+      "kind": "gene-sets",
+      "title": "Reactome",
+      "organism": "mouse",
+      "genes": "symbol",
+      "version": "2026.2",
+      "recipe": "gene-sets",
+      "inputs": {
+        "sets": "m2.cp.reactome.v2026.2.Mm.symbols.gmt"
+      },
+      "license": "msigdb",
+      "parts": [
+        "msigdb",
+        "reactome"
+      ],
+      "cite": [
+        "milacic-2024",
+        "liberzon-2011",
+        "subramanian-2005",
+        "castanza-2023"
+      ],
+      "source": "https://www.gsea-msigdb.org/gsea/msigdb/mouse/collections.jsp"
+    },
+    {
+      "id": "wikipathways-human",
+      "kind": "gene-sets",
+      "title": "WikiPathways",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "2026.2",
+      "recipe": "gene-sets",
+      "inputs": {
+        "sets": "c2.cp.wikipathways.v2026.2.Hs.symbols.gmt"
+      },
+      "license": "msigdb",
+      "parts": [
+        "msigdb",
+        "wikipathways"
+      ],
+      "cite": [
+        "agrawal-2024",
+        "liberzon-2011",
+        "subramanian-2005"
+      ],
+      "source": "https://www.gsea-msigdb.org/gsea/msigdb/human/collections.jsp"
+    },
+    {
+      "id": "wikipathways-mouse",
+      "kind": "gene-sets",
+      "title": "WikiPathways",
+      "organism": "mouse",
+      "genes": "symbol",
+      "version": "2026.2",
+      "recipe": "gene-sets",
+      "inputs": {
+        "sets": "m2.cp.wikipathways.v2026.2.Mm.symbols.gmt"
+      },
+      "license": "msigdb",
+      "parts": [
+        "msigdb",
+        "wikipathways"
+      ],
+      "cite": [
+        "agrawal-2024",
+        "liberzon-2011",
+        "subramanian-2005",
+        "castanza-2023"
+      ],
+      "source": "https://www.gsea-msigdb.org/gsea/msigdb/mouse/collections.jsp"
+    },
+    {
+      "id": "kegg-medicus-human",
+      "kind": "gene-sets",
+      "title": "KEGG MEDICUS",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "2026.2",
+      "recipe": "gene-sets",
+      "inputs": {
+        "sets": "c2.cp.kegg_medicus.v2026.2.Hs.symbols.gmt"
+      },
+      "license": "kegg-medicus",
+      "parts": [
+        "kegg-medicus",
+        "kegg-genomenet",
+        "msigdb"
+      ],
+      "cite": [
+        "kanehisa-2027",
+        "kanehisa-2025",
+        "kanehisa-2000",
+        "liberzon-2011",
+        "subramanian-2005"
+      ],
+      "source": "https://www.gsea-msigdb.org/gsea/msigdb/human/collections.jsp"
+    },
+    {
+      "id": "go-process-human",
+      "kind": "gene-sets",
+      "title": "GO biological process",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "2026.2",
+      "recipe": "gene-sets",
+      "inputs": {
+        "sets": "c5.go.bp.v2026.2.Hs.symbols.gmt"
+      },
+      "license": "msigdb",
+      "parts": [
+        "msigdb",
+        "gene-ontology"
+      ],
+      "cite": [
+        "ashburner-2000",
+        "go-2026",
+        "liberzon-2011",
+        "subramanian-2005"
+      ],
+      "source": "https://www.gsea-msigdb.org/gsea/msigdb/human/collections.jsp"
+    },
+    {
+      "id": "go-process-mouse",
+      "kind": "gene-sets",
+      "title": "GO biological process",
+      "organism": "mouse",
+      "genes": "symbol",
+      "version": "2026.2",
+      "recipe": "gene-sets",
+      "inputs": {
+        "sets": "m5.go.bp.v2026.2.Mm.symbols.gmt"
+      },
+      "license": "msigdb",
+      "parts": [
+        "msigdb",
+        "gene-ontology"
+      ],
+      "cite": [
+        "ashburner-2000",
+        "go-2026",
+        "liberzon-2011",
+        "subramanian-2005",
+        "castanza-2023"
+      ],
+      "source": "https://www.gsea-msigdb.org/gsea/msigdb/mouse/collections.jsp"
+    },
+    {
+      "id": "go-function-human",
+      "kind": "gene-sets",
+      "title": "GO molecular function",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "2026.2",
+      "recipe": "gene-sets",
+      "inputs": {
+        "sets": "c5.go.mf.v2026.2.Hs.symbols.gmt"
+      },
+      "license": "msigdb",
+      "parts": [
+        "msigdb",
+        "gene-ontology"
+      ],
+      "cite": [
+        "ashburner-2000",
+        "go-2026",
+        "liberzon-2011",
+        "subramanian-2005"
+      ],
+      "source": "https://www.gsea-msigdb.org/gsea/msigdb/human/collections.jsp"
+    },
+    {
+      "id": "go-function-mouse",
+      "kind": "gene-sets",
+      "title": "GO molecular function",
+      "organism": "mouse",
+      "genes": "symbol",
+      "version": "2026.2",
+      "recipe": "gene-sets",
+      "inputs": {
+        "sets": "m5.go.mf.v2026.2.Mm.symbols.gmt"
+      },
+      "license": "msigdb",
+      "parts": [
+        "msigdb",
+        "gene-ontology"
+      ],
+      "cite": [
+        "ashburner-2000",
+        "go-2026",
+        "liberzon-2011",
+        "subramanian-2005",
+        "castanza-2023"
+      ],
+      "source": "https://www.gsea-msigdb.org/gsea/msigdb/mouse/collections.jsp"
+    },
+    {
+      "id": "go-component-human",
+      "kind": "gene-sets",
+      "title": "GO cellular component",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "2026.2",
+      "recipe": "gene-sets",
+      "inputs": {
+        "sets": "c5.go.cc.v2026.2.Hs.symbols.gmt"
+      },
+      "license": "msigdb",
+      "parts": [
+        "msigdb",
+        "gene-ontology"
+      ],
+      "cite": [
+        "ashburner-2000",
+        "go-2026",
+        "liberzon-2011",
+        "subramanian-2005"
+      ],
+      "source": "https://www.gsea-msigdb.org/gsea/msigdb/human/collections.jsp"
+    },
+    {
+      "id": "go-component-mouse",
+      "kind": "gene-sets",
+      "title": "GO cellular component",
+      "organism": "mouse",
+      "genes": "symbol",
+      "version": "2026.2",
+      "recipe": "gene-sets",
+      "inputs": {
+        "sets": "m5.go.cc.v2026.2.Mm.symbols.gmt"
+      },
+      "license": "msigdb",
+      "parts": [
+        "msigdb",
+        "gene-ontology"
+      ],
+      "cite": [
+        "ashburner-2000",
+        "go-2026",
+        "liberzon-2011",
+        "subramanian-2005",
+        "castanza-2023"
+      ],
+      "source": "https://www.gsea-msigdb.org/gsea/msigdb/mouse/collections.jsp"
+    }
+  ]
+}

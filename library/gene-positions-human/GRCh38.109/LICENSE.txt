@@ -1,0 +1,48 @@
+Gene positions, human, version GRCh38.109
+gene-positions-human/GRCh38.109/gene-positions-human.tsv.gz
+
+These terms hold for this folder only. Every folder of the library has its own.
+
+LICENCE: No restrictions (https://www.ensembl.org/info/about/legal/disclaimer.html)
+
+Ensembl (EMBL-EBI) sets no restriction on the use of its data.
+
+WHAT THE TERMS SAY
+
+- Ensembl release 109: No restrictions (https://www.ensembl.org/info/about/legal/disclaimer.html)
+  "Ensembl imposes no restrictions on access to, or use of, the data provided and the software used
+  to analyse and present it."
+  https://www.ensembl.org/info/about/legal/disclaimer.html, read on 2026-12-22
+  Allows: To copy, share and change the data for any purpose, without asking.
+
+PLEASE CITE
+
+- Martin FJ, et al. Ensembl 2023. Nucleic Acids Res 51, D933-D941 (2023); release 109.
+  https://doi.org/10.1093/nar/gkac958
+
+MADE FROM
+
+- Homo_sapiens.GRCh38.109.chr_patch_hapl_scaff.gtf.gz: Ensembl release 109's human gene annotation
+  (GRCh38.p13), with patches and alternative haplotypes
+  https://ftp.ensembl.org/pub/release-109/gtf/homo_sapiens/Homo_sapiens.GRCh38.109.chr_patch_hapl_scaff.gtf.gz
+  58454526 bytes, SHA-256 a53c93d9f1f74f8b72b8b8fde555b9db90b02f0d96ad5839a5b2f311066fa9bf
+- homo_sapiens_core_109_38.karyotype.txt.gz: Ensembl release 109's bands of the human chromosomes
+  (GRCh38), a table of its database
+  https://ftp.ensembl.org/pub/release-109/mysql/homo_sapiens_core_109_38/karyotype.txt.gz
+  8878 bytes, SHA-256 05449198bce8f90535cf8ee709dddd432a24a26ffa383f8d06dd49900786e05f
+- homo_sapiens_core_109_38.seq_region.txt.gz: Ensembl release 109's names of the human sequences the
+  bands are of, a table of its database
+  https://ftp.ensembl.org/pub/release-109/mysql/homo_sapiens_core_109_38/seq_region.txt.gz
+  1794673 bytes, SHA-256 1ba9687fb2b1d1ae9fbabe4c0fd73f23d9e83c7d3404cd3a6ee0794e3586be78
+
+WHAT WAS CHANGED
+
+- Six columns are made from the sources: the Ensembl gene; its name by the Ensembl release, empty
+  where it has none; its chromosome; its first and last base, counted from 1; and its chromosome
+  arm, that of the karyotype band its first base is in.
+- The 6,680 genes that are on no chromosome (the mitochondrial genome, patches, alternative
+  haplotypes and scaffolds without a place) are left out.
+- The genes are sorted by chromosome, first base and accession.
+
+The file is given as it is, without warranty of any kind. Its authors have not reviewed it and do
+not endorse this library or Cellucid.

@@ -1,0 +1,169 @@
+{
+  "name": "Gene names: HGNC, MGI and Ensembl",
+  "site": "https://www.genenames.org/",
+  "about": "The names of every gene: the one in use, by HGNC for human and by MGI for mouse, else by Ensembl release 109, and the names it had before (scripts/gene_names.py). MGI writes its reports again each week at the same addresses, so the two that were read are held here.",
+  "terms": {
+    "hgnc": {
+      "name": "HGNC",
+      "license": "CC0-1.0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://www.genenames.org/about/license/",
+      "read": "2026-12-22",
+      "sentence": "all data is released under the Creative Commons Public Domain (CC0) License. This means that any form of reuse of the content is permitted.",
+      "allows": "To copy, share and change the data for any purpose, without asking.",
+      "notice": "HGNC (RRID:SCR_002827), the HUGO Gene Nomenclature Committee, has dedicated its data to the public domain (CC0 1.0). Names it does not give are from Ensembl release 109, which sets no restriction."
+    },
+    "ensembl": {
+      "name": "Ensembl release 109",
+      "license": "No restrictions",
+      "url": "https://www.ensembl.org/info/about/legal/disclaimer.html",
+      "page": "https://www.ensembl.org/info/about/legal/disclaimer.html",
+      "read": "2026-12-22",
+      "sentence": "Ensembl imposes no restrictions on access to, or use of, the data provided and the software used to analyse and present it.",
+      "allows": "To copy, share and change the data for any purpose, without asking.",
+      "notice": "Ensembl (EMBL-EBI) sets no restriction on the use of its data."
+    },
+    "mgi": {
+      "name": "Mouse Genome Informatics (MGI)",
+      "license": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "page": "https://www.informatics.jax.org/mgihome/other/copyright.shtml",
+      "read": "2026-12-22",
+      "sentence": "MGI data and annotations are licensed under a Creative Commons Attribution 4.0 International License (CC-BY).",
+      "allows": "To copy, share and change the material for any purpose, with credit, a link to the licence and a note of what was changed.",
+      "notice": "The symbols of mouse genes are those of Mouse Genome Informatics (MGI), copyright (c) The Jackson Laboratory, licensed under the Creative Commons Attribution 4.0 International License. Names MGI does not give are from Ensembl release 109, which sets no restriction."
+    }
+  },
+  "citations": {
+    "seal-2026": {
+      "text": "Seal RL, et al. Genenames.org: the HGNC and PGNC resources in 2026. Nucleic Acids Res 54, D1098-D1107 (2026).",
+      "url": "https://doi.org/10.1093/nar/gkaf1229"
+    },
+    "martin-2023": {
+      "text": "Martin FJ, et al. Ensembl 2023. Nucleic Acids Res 51, D933-D941 (2023); release 109.",
+      "url": "https://doi.org/10.1093/nar/gkac958"
+    },
+    "baldarelli-2024": {
+      "text": "Baldarelli RM, et al. Mouse Genome Informatics: an integrated knowledgebase system for the laboratory mouse. Genetics 227, iyae031 (2024); reports of 2026-12-21.",
+      "url": "https://doi.org/10.1093/genetics/iyae031"
+    }
+  },
+  "files": {
+    "hgnc_complete_set_2026-12-01.txt": {
+      "what": "HGNC's complete set of approved human gene symbols, monthly release of 2026-12-01",
+      "url": "https://storage.googleapis.com/public-download-files/hgnc/archive/archive/monthly/tsv/hgnc_complete_set_2026-12-01.txt",
+      "bytes": 17062111,
+      "sha256": "93072525b78fe9af096a1ce20faf94aaa2f82344ee45bf690bd7111cf8937d6f"
+    },
+    "MRK_List1.rpt": {
+      "what": "MGI's list of its mouse markers, the withdrawn names with the marker's name today, of 2026-12-21",
+      "url": "https://www.informatics.jax.org/downloads/reports/MRK_List1.rpt",
+      "bytes": 86332185,
+      "sha256": "b6d3c453191b25d1e354f0bc8123361004a63ae5a73ef9ce40d043400de98bfd",
+      "held": "sources/held/mgi_MRK_List1.2026-12-21.rpt.xz"
+    },
+    "Homo_sapiens.GRCh38.109.chr_patch_hapl_scaff.gtf.gz": {
+      "what": "Ensembl release 109's human gene annotation (GRCh38.p13), with patches and alternative haplotypes",
+      "url": "https://ftp.ensembl.org/pub/release-109/gtf/homo_sapiens/Homo_sapiens.GRCh38.109.chr_patch_hapl_scaff.gtf.gz",
+      "bytes": 58454526,
+      "sha256": "a53c93d9f1f74f8b72b8b8fde555b9db90b02f0d96ad5839a5b2f311066fa9bf"
+    },
+    "MRK_ENSEMBL.rpt": {
+      "what": "MGI's report of its mouse genes with their Ensembl genes, of 2026-12-21",
+      "url": "https://www.informatics.jax.org/downloads/reports/MRK_ENSEMBL.rpt",
+      "bytes": 16190394,
+      "sha256": "0fa297ba71c97a6f48f8b22c86a70dc9dc81d94bfb83bb8258dab9a65cd1b079",
+      "held": "sources/held/mgi_MRK_ENSEMBL.2026-12-21.rpt.xz"
+    },
+    "Mus_musculus.GRCm39.109.gtf.gz": {
+      "what": "Ensembl release 109's mouse gene annotation (GRCm39)",
+      "url": "https://ftp.ensembl.org/pub/release-109/gtf/mus_musculus/Mus_musculus.GRCm39.109.gtf.gz",
+      "bytes": 32292133,
+      "sha256": "f29b73b9ee2b1c32fe8a473f491f8ca07c0624c708fc13a0f9cea32973aef307"
+    }
+  },
+  "entries": [
+    {
+      "id": "gene-names-human",
+      "kind": "gene-names",
+      "title": "Gene names",
+      "organism": "human",
+      "genes": "ensembl",
+      "version": "2026-12-01",
+      "recipe": "gene-names",
+      "inputs": {
+        "hgnc": "hgnc_complete_set_2026-12-01.txt",
+        "ensembl": "Homo_sapiens.GRCh38.109.chr_patch_hapl_scaff.gtf.gz"
+      },
+      "license": "hgnc",
+      "parts": [
+        "hgnc",
+        "ensembl"
+      ],
+      "cite": [
+        "seal-2026",
+        "martin-2023"
+      ],
+      "source": "https://www.genenames.org/download/"
+    },
+    {
+      "id": "gene-names-mouse",
+      "kind": "gene-names",
+      "title": "Gene names",
+      "organism": "mouse",
+      "genes": "ensembl",
+      "version": "2026-12-21",
+      "recipe": "gene-names",
+      "inputs": {
+        "mgi": "MRK_List1.rpt",
+        "mgi-ensembl": "MRK_ENSEMBL.rpt",
+        "ensembl": "Mus_musculus.GRCm39.109.gtf.gz"
+      },
+      "license": "mgi",
+      "parts": [
+        "mgi",
+        "ensembl"
+      ],
+      "cite": [
+        "baldarelli-2024",
+        "martin-2023"
+      ],
+      "source": "https://www.informatics.jax.org/downloads/reports/index.html"
+    },
+    {
+      "id": "gene-aliases-human",
+      "kind": "gene-aliases",
+      "title": "Common names of genes",
+      "organism": "human",
+      "genes": "symbol",
+      "version": "2026-12-01",
+      "recipe": "gene-aliases",
+      "inputs": {
+        "hgnc": "hgnc_complete_set_2026-12-01.txt"
+      },
+      "license": "hgnc",
+      "cite": [
+        "seal-2026"
+      ],
+      "source": "https://www.genenames.org/download/"
+    },
+    {
+      "id": "gene-aliases-mouse",
+      "kind": "gene-aliases",
+      "title": "Common names of genes",
+      "organism": "mouse",
+      "genes": "symbol",
+      "version": "2026-12-21",
+      "recipe": "gene-aliases",
+      "inputs": {
+        "mgi": "MRK_List1.rpt",
+        "mgi-ensembl": "MRK_ENSEMBL.rpt"
+      },
+      "license": "mgi",
+      "cite": [
+        "baldarelli-2024"
+      ],
+      "source": "https://www.informatics.jax.org/downloads/reports/index.html"
+    }
+  ]
+}

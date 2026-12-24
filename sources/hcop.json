@@ -1,0 +1,52 @@
+{
+  "name": "HCOP: orthologs",
+  "site": "https://www.genenames.org/tools/hcop/",
+  "about": "HGNC's comparison of twelve orthology predictions. HGNC puts each new file at the same address, so the file read is held here.",
+  "terms": {
+    "hcop": {
+      "name": "HCOP of 2026-10-01",
+      "license": "CC0-1.0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://www.genenames.org/about/license/",
+      "read": "2026-12-22",
+      "sentence": "all data is released under the Creative Commons Public Domain (CC0) License. This means that any form of reuse of the content is permitted.",
+      "allows": "To copy, share and change the data for any purpose, without asking.",
+      "notice": "HCOP, the HGNC Comparison of Orthology Predictions, by the HUGO Gene Nomenclature Committee, has been dedicated to the public domain (CC0 1.0)."
+    }
+  },
+  "citations": {
+    "yates-2021": {
+      "text": "Yates B, Gray KA, Jones TEM, Bruford EA. Updates to HCOP: the HGNC comparison of orthology predictions tool. Brief Bioinform 22, bbab155 (2021).",
+      "url": "https://doi.org/10.1093/bib/bbab155"
+    }
+  },
+  "files": {
+    "human_mouse_hcop_fifteen_column.txt.gz": {
+      "what": "HCOP's human and mouse orthologs, the file of 2026-10-01",
+      "url": "https://storage.googleapis.com/public-download-files/hcop/human_mouse_hcop_fifteen_column.txt.gz",
+      "bytes": 3454647,
+      "sha256": "0cfb78e4eb273751e0557e8230445a60e844bfaf958e32740d4a266fb41cdb35",
+      "held": "sources/held/human_mouse_hcop_fifteen_column.2026-10-01.txt.gz"
+    }
+  },
+  "entries": [
+    {
+      "id": "orthologs-human-mouse",
+      "kind": "orthologs",
+      "title": "Orthologs (HCOP)",
+      "organism": "human-mouse",
+      "genes": "symbol",
+      "version": "2026-10-01",
+      "recipe": "orthologs",
+      "inputs": {
+        "orthologs": "human_mouse_hcop_fifteen_column.txt.gz"
+      },
+      "license": "hcop",
+      "cite": [
+        "yates-2021",
+        "seal-2026"
+      ],
+      "source": "https://www.genenames.org/tools/hcop/"
+    }
+  ]
+}
