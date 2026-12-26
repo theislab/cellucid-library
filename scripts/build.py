@@ -1,7 +1,7 @@
 """Make every entry of the library from its sources, and the catalog from what was made.
 
 ``sources/<source>.json`` says everything about a source: the files with their address, byte count and SHA-256, the
-terms read at its own site, what to cite, and the entries made of it (README, "Add a source"). From these:
+terms read at its own site, what to cite, and the entries made of it (CONTRIBUTING.md, "Add a source"). From these:
 
     python scripts/build.py fetch      # download what is not there yet, one file at a time, each checked
     python scripts/build.py build      # make the entries, their LICENSE.txt, library.json and the README's table

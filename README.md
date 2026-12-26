@@ -292,6 +292,23 @@ Genomics' 2020-A references lack 59 and 86 by name. The table finds 53 and 68 of
 them, by id or by another name; the other 6 and 18 are not in those references
 under any name the table has.
 
+### Common names
+
+People write PD-1, CD20 and HER2 for PDCD1, MS4A1 and ERBB2. `gene-aliases-human` and
+`gene-aliases-mouse` are for such a name, typed or pasted: beside each `symbol`
+stand the gene's full `name` and its `aliases`, every other name HGNC or MGI gives
+it, with `|` between them.
+
+**Several genes may have one of these names** (CD25 is IL2RA, and ISG20 too), so a
+reader tells the person all of them and takes none. That is why these tables are
+apart from `gene-names-*`: a set, a network or a model is matched by those alone,
+where a name leads to one gene.
+
+A gene is found by the name as it is written, else ignoring case, else by its
+letters and digits alone (`PD1`, `HER-2`). "PD-1" is a name of PDCD1; "PD1" is one
+of PDCD1, SNCA and SPATA2. Genes that make no protein and have no other name are
+left out.
+
 ## Gene positions
 
 A method that reads expression along the genome, such as copy number, needs to
@@ -311,22 +328,6 @@ take the row with the gene's id, else the row with its name as `symbol`, else th
 of another of its names by [Matching genes](#matching-genes). A few names belong
 to several genes of the file. Where those lie on one arm, take the first; where
 they do not, as for `Y_RNA`, the name has no position.
-### Common names
-
-People write PD-1, CD20 and HER2 for PDCD1, MS4A1 and ERBB2. `gene-aliases-human` and
-`gene-aliases-mouse` are for such a name, typed or pasted: beside each `symbol`
-stand the gene's full `name` and its `aliases`, every other name HGNC or MGI gives
-it, with `|` between them.
-
-**Several genes may have one of these names** (CD25 is IL2RA, and ISG20 too), so a
-reader tells the person all of them and takes none. That is why these tables are
-apart from `gene-names-*`: a set, a network or a model is matched by those alone,
-where a name leads to one gene.
-
-A gene is found by the name as it is written, else ignoring case, else by its
-letters and digits alone (`PD1`, `HER-2`). "PD-1" is a name of PDCD1; "PD1" is one
-of PDCD1, SNCA and SPATA2. Genes that make no protein and have no other name are
-left out.
 
 ## Build it yourself
 
